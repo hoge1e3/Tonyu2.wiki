@@ -1,0 +1,13 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[BaseActor]]
+
+*playSEメソッド
+
+音楽を演奏しますが，[[play]]メソッドと異なり，演奏が終了するのを待ちません．
+
+書式はplayメソッドと同じです．
+
+**参照
+
+[[play]]メソッド

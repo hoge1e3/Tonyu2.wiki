@@ -1,0 +1,8 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[api]]
+
+*カーネル
+
+Tonyu2の標準ライブラリです．
+[[ファイルシステム>fs]]上の/Tonyu/Kernel/ で定義されています．

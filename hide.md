@@ -1,0 +1,15 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[BaseActor]]
+
+*hideメソッド
+
+オブジェクトを非表示にします．
+[[die]]メソッドと異なり，動作は続きます．再び表示するときは[[show]]メソッドを用います．
+
+**書式
+
+<<code
+hide();
+>>
+

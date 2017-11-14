@@ -1,0 +1,18 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[Panel]]
+
+*clearRectメソッド
+
+パネルから指定した四角形の範囲を消します．
+
+<<code
+panel.clearRect(x,y,clearW,clearH);
+>>
+
+
+
+-x : パネル内から消す左上のx座標をあらわします
+-y : パネル内から消す左上のy座標をあらわします
+-clearW : パネルから消す範囲の横幅をあらわします
+-clearH : パネルから消す範囲の縦幅をあらわします

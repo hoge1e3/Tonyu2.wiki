@@ -1,0 +1,18 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[lang]]
+
+*super
+
+**親クラスのコンストラクタを呼ぶ
+
+<<code
+super(引数)
+>>
+
+**親クラスと子クラスに同じ名前のメソッドがある場合，親クラスのメソッドを呼ぶ
+
+<<code
+super.メソッド名(引数)
+>>
+

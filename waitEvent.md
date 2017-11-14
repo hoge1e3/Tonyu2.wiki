@@ -1,0 +1,47 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[BaseActor]] / [[EventMod]]
+
+* waitEventメソッド
+
+オブジェクトにイベントが送られてくるまで処理を中断します。
+
+**書式
+
+<<code
+e=waitEvent(オブジェクト, イベント名,[イベント引数...])
+>>
+
+-オブジェクト には、イベントを受け取る対象のオブジェクトを指定します。
+-- 省略した(つまり、第1引数にイベント名を書いた)場合、このオブジェクト自身が対象になります。
+-イベント名には、[[イベントの種類>eventTypes]]をあらわす文字列か、[[EventHandler]]クラスを継承したクラスの名前を指定します。
+-イベントの種類によっては、イベント引数を指定します。
+-オブジェクトにイベントが送られると、イベント変数 e にイベントの内容（[[sendEvent]]の第2引数）が送られ、処理が再開されます
+
+[[イベントの種類一覧>eventTypes]]
+
+**例1
+
+※[[sendEvent]]の例と組み合わせて使ってください。
+
+<<code Receiver.tonyu
+e=waitEvent("foo");
+print ("fooイベントが送られました: " + e);
+>>
+
+**例2
+
+<<code WaitDie.tonyu
+p=new Player;
+print ("Wait until player is dead");
+waitEvent(p,"die");
+print ("Player is Dead!");
+>>
+
+*その他
+
+このメソッドは待機系メソッドです．待機不能モードでは何も動作を行いません．（詳細は[[動作モード>waitmode]]を参照してください）
+
+
+
+.

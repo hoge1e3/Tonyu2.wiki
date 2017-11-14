@@ -1,0 +1,17 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[waitmode]]
+
+*スレッド
+
+[[待機可能モード>waitmode]]で実行されている場合、現在の実行状態を格納しているオブジェクトです。
+
+次のメソッドが用意されています
+
+-killメソッド
+--このスレッドの実行を終了させます。
+
+*参照
+-[[parallel]]
+-[[waitFor]]
+.

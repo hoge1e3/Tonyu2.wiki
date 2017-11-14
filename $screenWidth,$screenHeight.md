@@ -1,0 +1,7 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[api](api)
+# $screenWidth,$screenHeight
+それぞれ画面の右端と下端の座標を返します。
+
+使用例は[オブジェクトに動きを追加](オブジェクトに動きを追加)などにあります。

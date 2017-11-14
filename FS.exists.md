@@ -1,0 +1,15 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[file]]
+
+*FS.exitsメソッド
+
+ファイルまたはディレクトリが存在するかどうかを返します
+
+**書式
+
+<<code
+fs.exits()
+>>
+
+[[@arg fs]]があらわすファイルまたはディレクトリが存在すれば[[@cfrag true]]を，なければ[[@cfrag false]]を返します

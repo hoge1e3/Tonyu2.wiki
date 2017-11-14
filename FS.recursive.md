@@ -1,0 +1,16 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[file]]
+
+*FS.recursiveメソッド
+
+ディレクトリとそのサブディレクトリ内にあるすべてのファイルに対して処理を行います．
+
+**書式
+
+<<code
+fs.recursive(func)
+>>
+
+[[@arg fs]]があらわすディレクトリ内とそのサブディレクトリ内にあるすべてのファイルに対して，[[@arg func]]を実行します．[[@arg func]]の第１引数に各ファイルのFSオブジェクトが渡されます．（ディレクトリに対しては[[@arg func]]を実行しません）
+

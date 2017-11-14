@@ -1,0 +1,23 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[api]]
+*Padクラス
+
+パッドのクラスです．
+
+newでパッドを表示することができます．表示させた時の画面サイズに準拠して画面下部に自動的に表示されます．
+
+
+例： 
+<<code
+pad=new Pad();
+>>
+
+*メソッド
+
+-[[getUp]]
+-[[getDown]]
+-[[getLeft]]
+-[[getRight]]
+-[[getButton]]
+

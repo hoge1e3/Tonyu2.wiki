@@ -1,0 +1,20 @@
+<!-- Converted from Tonyu2 non-md document -->
+
+[[Panel]]
+*resizeメソッド/ setPanelメソッド
+
+パネルのサイズを設定します．resizeもsetPanelも同じ動作をします．
+
+<<code
+panel.setPanel(width,height);
+//パネルのサイズをwidth*heightに設定します．
+>>
+
+<<code
+panel.resize(width,height);
+//パネルのサイズをwidth*heightに設定します．
+>>
+
+
+-width : パネルの横幅をあらわします
+-height : パネルの縦幅をあらわします
