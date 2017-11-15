@@ -1,27 +1,26 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[Screen>ScaledCanvas]]
+[Screen](ScaledCanvas)
 
-*convertメソッド
+# convertメソッド
 
-ある[[レイヤー>座標系とレイヤー]]における座標を、見た目の位置を変えずに別のレイヤーの座標に変換します。
+ある[レイヤー](座標系とレイヤー)における座標を、見た目の位置を変えずに別のレイヤーの座標に変換します。
 
-<<code
+~~~JS
 $Screen.convert(obj, toLayer)
->>
+~~~
 
--[[@cfrag obj]] には、次の3つのフィールドをもつオブジェクトを指定します。なお、[[Actor]]オブジェクトはこれら3つのフィールドをもっているので、そのまま渡すことができます
--- [[@cfrag layer]]: 変換元のレイヤー
--- [[@cfrag x]]: [[@cfrag layer]]におけるx座標
--- [[@cfrag y]]: [[@cfrag layer]]におけるy座標
--[[@cfrag toLayer]]には、変換先のレイヤーを指定します。
--[[@cfrag obj.layer]] および[[@cfrag toLayer]]に指定できる値は次のいずれかです
--- [[@cfrag $uiLayer]]
--- [[@cfrag $Screen]]
---[[@cfrag $frontLayer]]
--- [[@cfrag $mainLayer]]
---[[@cfrag $backLayer]]
-
--戻り値は、変換後のx,y座標を含んだオブジェクトになります。
+- `obj` には、次の3つのフィールドをもつオブジェクトを指定します。なお、[Actor](Actor)オブジェクトはこれら3つのフィールドをもっているので、そのまま渡すことができます
+ -  `layer`: 変換元のレイヤー
+ -  `x`: `layer`におけるx座標
+ -  `y`: `layer`におけるy座標
+- `toLayer`には、変換先のレイヤーを指定します。
+- `obj.layer` および`toLayer`に指定できる値は次のいずれかです
+ -  `$uiLayer`
+ -  `$Screen`
+ - `$frontLayer`
+ -  `$mainLayer`
+ - `$backLayer`
+- 戻り値は、変換後のx,y座標を含んだオブジェクトになります。
 
 .

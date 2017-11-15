@@ -1,13 +1,15 @@
 <!-- Converted from Tonyu2 non-md document -->
 
-[[BodyActor]]
+[BodyActor](BodyActor)
 
-*allContactsメソッド
+# allContactsメソッド
 
 このオブジェクトに衝突しているすべての物理オブジェクトを返します。
 
-<<code
+~~~JS
 allContacts(Class)
->>
+~~~
 
-[[@cfrag Class]]で指定されるクラスのうち、このオブジェクトに衝突しているオブジェクトを配列で返します。
+*Class*で指定されるクラスのうち、このオブジェクトに衝突しているオブジェクトを配列で返します。
+
+※自分の属するクラスが指定された場合，自分自身が結果に含まれることはありません．

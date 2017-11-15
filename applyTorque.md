@@ -1,13 +1,13 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BodyActor]]
+[BodyActor](BodyActor)
 
-*applyTorqueメソッド
+# applyTorqueメソッド
 
 物体に回転力を加えます。
 
 書式
-<<code
+~~~JS
 applyTorque(t)
->>
--tに回転力を指定します
+~~~
+- tに回転力を指定します

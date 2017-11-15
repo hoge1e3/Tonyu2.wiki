@@ -1,15 +1,15 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BodyActor]]
+[BodyActor](BodyActor)
 
-*applyForceメソッド
+# applyForceメソッド
 
 オブジェクトに継続的な力を加えます
 
-<<code
+~~~JS
 applyForce(fx, fy)
->>
--fx: 力のx方向
--fy: 力のy方向
+~~~
+- fx: 力のx方向
+- fy: 力のy方向
 
 .

@@ -1,48 +1,63 @@
 <!-- Converted from Tonyu2 non-md document -->
 
-[[index]]
+[index](index)
 
-*標準クラス
+# 標準クラス
 
-Tonyu2で最初から使えるクラス群です．[[ファイルシステム>fs]]上の/Tonyu/Kernel/ で定義されています．
+Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 
-※ほとんどのオブジェクトは、[[BaseActor]]に定義されている命令を利用できます。
+※ほとんどのオブジェクトは、[BaseActor](BaseActor)に定義されている命令を利用できます。
 
-**基本クラス
--[[Actor]]
--[[BaseActor]]
--[[Boot]]
--[[TQuery]]
--[[MathMod]]
--[[Button]]
--[[Label]]
-**物理運動
--[[BodyActor]]
-**グラフィックス
--[[Map]]
--[[Screen>ScaledCanvas]]
--[[Sprites]]
--[[Panel]]
-**ユーザインタフェース
--[[Pad]]
--[[APad]]
-**サウンド
--[[T2MediaPlayer]]
-**イベント
--[[EventHandler]]
--[[EventMod]]
-**[[Tonyu1互換クラス>t1compats]]
+## 基本クラス
+-  [Actor](Actor)
+-  [BaseActor](BaseActor)
+-  [Boot](Boot)
+-  [TQuery](TQuery)
+-  [MathMod](MathMod)
+-  [Button](Button)
+-  [Label](Label)
 
-*グローバル変数
+## 物理運動
+-  [BodyActor](BodyActor)
 
--[[$Boot>Boot]]
--[[$Screen>ScaledCanvas]]
--[[$mouseX, $mouseY]]
--[[$touches]]
--[[$screenWidth,$screenHeight]]
--[[$sound>T2MediaPlayer]]
--[[$WebPage]]
--[[$Navigator]]
--[[$imageList]]
+## グラフィックス
+-  [Map](Map)
+-  [Screen](ScaledCanvas)
+-  [Sprites](Sprites)
+-  [Panel](Panel)
 
-標準クラスの具体的な使い方は、[[用途別リファレンス]]を参照してください。
+## ユーザインタフェース
+-  [Pad](Pad)
+-  [APad](APad)
+
+## サウンド
+-  [T2MediaPlayer](T2MediaPlayer)
+
+## イベント
+-  [EventHandler](EventHandler)
+-  [EventMod](EventMod)
+
+## [Tonyu1互換クラス](t1compats)
+
+- [PlainChar](PlainChar)
+- [SpriteChar](SpriteChar)
+- [DxChar](DxChar)
+- [TextChar](TextChar)
+- [SecretChar](SecretChar)
+- [T1Map](T1Map)
+- [T1Page](T1Page)
+- [MediaPlayer](MediaPlayer)
+
+# グローバル変数
+
+-  [$Boot](Boot)
+-  [$Screen](ScaledCanvas)
+-  [$mouseX, $mouseY]($mouseX, $mouseY)
+-  [$touches]($touches)
+-  [$screenWidth,$screenHeight]($screenWidth,$screenHeight)
+-  [$sound](T2MediaPlayer)
+-  [$WebPage]($WebPage)
+-  [$Navigator]($Navigator)
+-  [$imageList]($imageList)
+
+標準クラスの具体的な使い方は、[用途別リファレンス](用途別リファレンス)を参照してください。

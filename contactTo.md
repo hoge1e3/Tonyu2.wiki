@@ -1,28 +1,30 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BodyActor]]
+[BodyActor](BodyActor)
 
-*contactToメソッド
+# contactToメソッド
 
 他の物理オブジェクトと衝突しているかを判定します。
 
-<<code
+~~~JS
 contactTo(obj)
->>
+~~~
 
-特定のオブジェクト[[@cfrag obj]]に衝突しているかを判定し、衝突していればそのオブジェクトを、衝突していなければ[[@cfrag undefined]]を返します
+特定のオブジェクト`obj`に衝突しているかを判定し、衝突していればそのオブジェクトを、衝突していなければ`undefined`を返します
 
 
-<<code
+~~~JS
 contactTo(Class)
->>
+~~~
 
-特定のクラスの[[@cfrag Class]]のオブジェクトのうちどれかに衝突しているかを判定し、衝突していればそれらのオブジェクトのどれか１つを、衝突していなければ[[@cfrag undefined]]を返します。
+特定のクラスの`Class`のオブジェクトのうちどれかに衝突しているかを判定し、衝突していればそれらのオブジェクトのどれか１つを、衝突していなければ`undefined`を返します。
 
-※当たった点を含めて判定するには[[contactPoint]]メソッドを用います．
+※自分の属するクラスが指定された場合，自分自身が結果に含まれることはありません．
 
-*例
+※当たった点を含めて判定するには[contactPoint](contactPoint)メソッドを用います．
 
-[[ジャンプする]]
+# 例
 
-.
+[ジャンプする](ジャンプする)
+
+.

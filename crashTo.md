@@ -1,38 +1,41 @@
 <!-- Converted from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*crashToメソッド
+# crashToメソッド
 
 他のオブジェクトと衝突しているかを判定します．
 
-**書式1
+## 書式1
 
-<<code
+~~~JS
 crashTo(obj)
->>
+~~~
 
-このオブジェクトが[[@arg obj]]と衝突していれば[[@cfrag true]]，そうでなければ[[@cfrag false]]を返します．
+このオブジェクトが*obj*と衝突していれば`true`，そうでなければ`false`を返します．
 
-*書式2
+# 書式2
 
-<<code
+~~~JS
 crashTo(Class)
->>
+~~~
 
-このオブジェクトが[[@arg Class]]で指定されるクラスのオブジェクトのうちどれかと衝突していれば，そのうちどれか1つのオブジェクトを返します．そうでなければ[[@cfrag null]]を返します
+このオブジェクトが*Class*で指定されるクラスのオブジェクトのうちどれかと衝突していれば，そのうちどれか1つのオブジェクトを返します．そうでなければ`null`を返します
 
-*例
+※自分の属するクラスが指定された場合，自分自身が結果に含まれることはありません．
 
-<<code
+# 例
+
+~~~JS
 // $playerというオブジェクトにぶつかっていたら，$playerを消します
 if (crashTo($player)) {
    $player.die();
 }
->>
+~~~
 
-*参考
+# 参考
 
--[[crashTo1]]
--[[allCrash]]
--[[getCrashRect]]
+-    [crashTo1](crashTo1)
+-    [allCrash](allCrash)
+-    [getCrashRect](getCrashRect)
+-   [例](当たり判定で敵に当たったらプレイヤーを消す)

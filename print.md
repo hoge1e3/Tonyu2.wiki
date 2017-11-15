@@ -1,15 +1,15 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*printメソッド
+# printメソッド
 
-[[コンソール>console]]に値を表示します．(JavaScriptのconsole.logと同じ)
+[コンソール](console)に値を表示します．(JavaScriptのconsole.logと同じ)
 
-**書式
+## 書式
 
-<<code
-print(value...);
->>
+~~~JS
+print(value1,value2...);
+~~~
 value（複数指定可）の値をコンソールに表示します．
-
+

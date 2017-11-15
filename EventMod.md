@@ -1,13 +1,13 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*EventModクラス
+# EventModクラス
 イベント処理に関連するメソッドを集めたモジュールクラスです
 
--[[on]]
--[[waitEvent]]
--[[sendEvent]]
--[[registerEventHandler]]
+- [on](on)
+- [waitEvent](waitEvent)
+- [sendEvent](sendEvent)
+- [registerEventHandler](registerEventHandler)
 
 .

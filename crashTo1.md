@@ -1,15 +1,15 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*crashTo1メソッド
+# crashTo1メソッド
 
-[[crashTo]]メソッドと同様，衝突判定を行います．引数にはオブジェクトのみを指定ことができ，クラスは指定できません．引数の種類判定がない分，[[crashTo]]より若干処理速度が速くなります
+[crashTo](crashTo)メソッドと同様，衝突判定を行います．引数にはオブジェクトのみを指定ことができ，クラスは指定できません．引数の種類判定がない分，[crashTo](crashTo)より若干処理速度が速くなります
 
-**書式
+## 書式
 
-<<code
+~~~JS
 crashTo1(obj)
->>
+~~~
 
-このオブジェクトが[[@arg obj]]と衝突していれば[[@cfrag true]]，そうでなければ[[@cfrag false]]を返します．
+このオブジェクトが*obj*と衝突していれば`true`，そうでなければ`false`を返します．
