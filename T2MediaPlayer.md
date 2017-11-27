@@ -1,58 +1,68 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[api]]
+[api](api)
 
-*T2MediaPlayerクラス
+# T2MediaPlayerクラス
 
 サウンドを再生するためのクラスです。
 グローバル変数$soundに自動的に設定されます。
 
-**サウンドの追加
+## サウンドの追加
 
-メニューのウィンドウ→[[音声リスト>sndres]]から追加します。
+メニューのウィンドウ→[音声リスト](sndres)から追加します。
 
-**対応している音声ファイル形式
+## 対応している音声ファイル形式
 
--MP3 (.mp3)
--- ほとんどの環境で再生可能な音声ファイルです。
--AAC (.mp4 .m4a)
--- ほとんどの環境で再生可能な音声ファイルです。MP3より音質が良いです。
--Ogg Vorbis (.ogg)
--- iOS等で再生不可です。MP3より音質が良いです。
--MIDIファイル (.mid .midi)
--- ほとんどの環境で再生可能です。音の鳴らし方などの情報が入った楽譜のようなファイルです。Tonyu2ではPicoAudio.jsというライブラリを用いてピコピコ音で再生します。
--WAV (.wav)
--- 通常未圧縮のため音質劣化はありませんが、ファイルサイズが大きいです。
+- MP3 (.mp3)
+  -  よく使われている音声ファイルです。
+  -  Chromiumベースのブラウザで再生不可なブラウザがあります。
+- AAC (.mp4 .m4a)
+  -  MP3より新しい音声ファイルです。MP3より音質が良いです。
+  -  Chromiumベースのブラウザで再生不可なブラウザがあります。
+- Ogg Vorbis (.ogg)
+  -  MP3より音質が良いです。
+  -  iOS等で再生不可です。
+- MIDIファイル (.mid .midi)
+  -  音の鳴らし方などの情報が入った楽譜のようなファイルです。Tonyu2ではPicoAudio.jsというライブラリを用いてピコピコ音で再生します。
+  -  ほとんどの環境で再生可能です。
+- WAV (.wav)
+  -  通常未圧縮のため音質劣化はありませんが、ファイルサイズが大きいです。
+  -  ほとんどの環境で再生可能です。
 ※()内は対応している拡張子
 
-**フィールド
+## フィールド
 
--available
---サウンドが鳴らせる環境であれば[[@cfrag true]]を返します
--mute
---[[@cfrag true]]に設定すると、playSEとplayBGM、resumeBGMを無効にします
+- available
+  - サウンドが鳴らせる環境であれば`true`を返します
+- mute
+  - `true`に設定すると、playSEとplayBGM、resumeBGMを無効にします
 
-**メソッド
+## メソッド
 
--[[playSE>T2MediaPlayer.playSE]]
--[[playBGM>T2MediaPlayer.playBGM]]
--[[stopBGM>T2MediaPlayer.stopBGM]]
--[[pauseBGM>T2MediaPlayer.pauseBGM]]
--[[resumeBGM>T2MediaPlayer.resumeBGM]]
--setBGMVolume(vol)
--- BGMの音量を設定します。範囲(0-128-∞)
----0：消音
----128：もとの音量(100%)
----128より大きい：100%より大きい音量
--setBGMTempo(tempo)
--- BGMの再生速度を設定します。1がもとの速さです
--getBGMCurrentTime()
--- 再生中のBGMの現在再生位置を取得します（単位：秒）
--getBGMLength()
--- 再生中のBGMの長さを取得します（単位：秒）
--getPlayingBGMName()
--- 再生中のBGMの名前を取得します（"$se_bgm1"のように文字列が返ります）
+- [playSE](T2MediaPlayer.playSE)
+  -  SE(効果音)を再生します
+- [playBGM](T2MediaPlayer.playBGM)
+  -  BGM(背景音)を再生します
+- [stopBGM](T2MediaPlayer.stopBGM)
+  -  BGMを停止します
+- [pauseBGM](T2MediaPlayer.pauseBGM)
+  -  BGMを一時停止します
+- [resumeBGM](T2MediaPlayer.resumeBGM)
+  -  一時停止したBGMを再び再生します
+- setBGMVolume(vol)
+  -  BGMの音量を設定します。範囲(0-128-∞)
+    - 0：消音
+    - 128：もとの音量(100%)
+    - 128より大きい：100%より大きい音量
+- setBGMTempo(tempo)
+  -  BGMの再生速度を設定します。1がもとの速さです
+- getBGMCurrentTime()
+  -  再生中のBGMの現在再生位置を取得します（単位：秒）
+- getBGMLength()
+  -  再生中のBGMの長さを取得します（単位：秒）
+- getPlayingBGMName()
+  -  再生中のBGMの名前を取得します（"$se_bgm1"のように文字列が返ります）
 
-**[[T2MediaPlayerクラスの詳細→>T2MediaPlayer_detail]]
+## [T2MediaPlayerクラスの詳細→](T2MediaPlayer_detail)
 
 .
