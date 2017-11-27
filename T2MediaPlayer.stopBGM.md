@@ -1,22 +1,22 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[T2MediaPlayer]] | [[T2MediaPlayer(詳細)>T2MediaPlayer_detail]]
+[T2MediaPlayer](T2MediaPlayer) | [T2MediaPlayer(詳細)](T2MediaPlayer_detail)
 
-*stopBGMメソッド
+# stopBGMメソッド
 
 BGMの再生を停止します
 
-<<code
+~~~JS
 stopBGM()
->>
+~~~
 
 例：
 
-あらかじめbgm.mp3などの音声ファイルを[[音声リスト>sndres]]から追加しておきます。（以下の例では１０秒～１分程度の音声ファイルを想定しています）
-<<code
+あらかじめbgm.mp3などの音声ファイルを[音声リスト](sndres)から追加しておきます。（以下の例では１０秒～１分程度の音声ファイルを想定しています）
+~~~JS
 $sound.playBGM($se_bgm);
 updateEx(150); // ５秒待つ（30で１秒）
 $sound.stopBGM(); // ５秒後に停止
->>
+~~~
 
-.
+.
