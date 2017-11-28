@@ -1,15 +1,15 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[file]]
+[file](file)
 
-*FS.existsメソッド
+# FS.existsメソッド
 
 ファイルまたはディレクトリが存在するかどうかを返します
 
-**書式
+## 書式
 
-<<code
+~~~JS
 fs.exists()
->>
+~~~
 
-[[@arg fs]]があらわすファイルまたはディレクトリが存在すれば[[@cfrag true]]を，なければ[[@cfrag false]]を返します
+*fs*があらわすファイルまたはディレクトリが存在すれば`true`を，なければ`false`を返します

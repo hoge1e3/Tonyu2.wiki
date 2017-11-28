@@ -1,18 +1,18 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[Panel]]
+[Panel](Panel)
 
-*fillRectメソッド
+# fillRectメソッド
 
 パネルに四角形を描画します．
 
-<<code
+~~~JS
 panel.fillRect(x,y,rectWidth,rectHeight);
->>
+~~~
 
 
 
--x : 四角形の左上の座標のx座標（[[パネルの座標系>panelCoord]]）をあらわします
--y : 四角形の左上の座標のy座標（[[パネルの座標系>panelCoord]]）をあらわします
--rectWidth : 描画する四角形の横幅をあらわします
--rectHeight : 描画する四角形の縦幅をあらわします
+- x : 四角形の左上の座標のx座標（[パネルの座標系](panelCoord)）をあらわします
+- y : 四角形の左上の座標のy座標（[パネルの座標系](panelCoord)）をあらわします
+- rectWidth : 描画する四角形の横幅をあらわします
+- rectHeight : 描画する四角形の縦幅をあらわします

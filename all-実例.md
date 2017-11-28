@@ -1,4 +1,4 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
 [用途別リファレンス](用途別リファレンス)
 

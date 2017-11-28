@@ -1,25 +1,25 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*extendメソッド
+# extendメソッド
 
 オブジェクトを受け取り，それらの属性値を書き込みます．
 
-**書式
-<<code
+## 書式
+~~~JS
 extend(obj)
->>
-[[@arg obj]]（通常はオブジェクトリテラルを用いる）のもつ値をすべて自分自身に書き込みます．
+~~~
+*obj*（通常はオブジェクトリテラルを用いる）のもつ値をすべて自分自身に書き込みます．
 
 
-**例
+## 例
 
-<<code
+~~~JS
 extend{x:5, y:10, score:20};
 // x=5 y=10 score=20 になる
 print (x);
 print (y);
 print (score);
->>
+~~~
 

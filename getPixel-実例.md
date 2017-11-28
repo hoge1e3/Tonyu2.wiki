@@ -1,10 +1,13 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[用途別リファレンス]]
+[用途別リファレンス](用途別リファレンス)
 
-*パネル内の指定された座標の色を取得
+# パネル内の指定された座標の色を取得
 
-<<code Main
+[panel.getPixel](getPixel)を用いると，パネル内の指定された座標の色を取得を取得できます．次の例では，クリックされた位置のパネルの色を表示させています．
+
+Main
+~~~JS
 $panel.setFillStyle("red");
 $panel.fillRect(100,100,100,100);
 $panel.setFillStyle("black");
@@ -23,6 +26,4 @@ while(true){
     update();
 }
 
->>
-
-これは、マウスでクリックした場所の色の値を表示させている。
+~~~

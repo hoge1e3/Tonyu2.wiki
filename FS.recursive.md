@@ -1,16 +1,16 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[file]]
+[file](file)
 
-*FS.recursiveメソッド
+# FS.recursiveメソッド
 
 ディレクトリとそのサブディレクトリ内にあるすべてのファイルに対して処理を行います．
 
-**書式
+## 書式
 
-<<code
+~~~JS
 fs.recursive(func)
->>
+~~~
 
-[[@arg fs]]があらわすディレクトリ内とそのサブディレクトリ内にあるすべてのファイルに対して，[[@arg func]]を実行します．[[@arg func]]の第１引数に各ファイルのFSオブジェクトが渡されます．（ディレクトリに対しては[[@arg func]]を実行しません）
-
+*fs*があらわすディレクトリ内とそのサブディレクトリ内にあるすべてのファイルに対して，*func*を実行します．*func*の第１引数に各ファイルのFSオブジェクトが渡されます．（ディレクトリに対しては*func*を実行しません）
+

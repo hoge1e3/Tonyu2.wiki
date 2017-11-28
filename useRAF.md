@@ -1,16 +1,16 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[Boot]]
+[Boot](Boot)
 
-*useRAFプロパティ
+# useRAFプロパティ
 
--この値を[[@cfrag true]]にすると、フレームの制御にrequestAnimationFrameを用います。
--この値を[[@cfrag false]]にすると、フレームの制御にsetTimeoutを用います。
--デフォルト値は[[@cfrag true]]です
+- この値を`true`にすると、フレームの制御にJavaScriptのrequestAnimationFrameを用います。
+- この値を`false`にすると、フレームの制御にJavaScriptのsetTimeoutを用います。
+- デフォルト値は`true`です
 
-**書式
+## 書式
 
-<<code
+~~~JS
 $Boot.useRAF=true;
->>
+~~~
 .
