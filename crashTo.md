@@ -35,7 +35,7 @@ if (crashTo($player)) {
 
 # 参考
 
--    [crashTo1](crashTo1)
--    [allCrash](allCrash)
--    [getCrashRect](getCrashRect)
--   [例](当たり判定で敵に当たったらプレイヤーを消す)
+- [crashTo1](crashTo1)
+- [allCrash](allCrash)
+- [getCrashRect](getCrashRect)
+- [例](当たり判定で敵に当たったらプレイヤーを消す)

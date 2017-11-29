@@ -61,20 +61,20 @@ decodeSoundメソッドで再生する前にあらかじめデコードするこ
 
 ## SE のメソッド
 - [playSE](T2MediaPlayer.playSE)
-  -  SE(効果音)を再生します
+  - SE(効果音)を再生します
 
 ## BGMプレイヤー番号省略版メソッド
 
 ※0番目のBGMプレイヤーに対するメソッドになります
 
 - [playBGM](T2MediaPlayer.playBGM)
-  -  BGMを再生します
+  - BGMを再生します
 - [stopBGM](T2MediaPlayer.stopBGM)
-  -  BGMを停止します
+  - BGMを停止します
 - [pauseBGM](T2MediaPlayer.pauseBGM)
-  -  BGMを一時停止します
+  - BGMを一時停止します
 - [resumeBGM](T2MediaPlayer.resumeBGM)
-  -  一時停止したBGMを再び再生します
+  - 一時停止したBGMを再び再生します
 
 - getBGMVolume()
   - BGMプレイヤーの音量を取得します
@@ -94,9 +94,9 @@ decodeSoundメソッドで再生する前にあらかじめデコードするこ
   - BGMプレイヤーのパン(音の位置)を取得します。
 - setBGMPan(pan) `*1`
   - BGMプレイヤーのパン(音の位置)を設定します。範囲(-1.0 ～ 1.0)
-    -  -1.0 : 最も左から音が鳴ります
-    -  0.0 : 中央から音が鳴ります
-    -  1.0 : 最も右から音が鳴ります
+    - -1.0 : 最も左から音が鳴ります
+    - 0.0 : 中央から音が鳴ります
+    - 1.0 : 最も右から音が鳴ります
   - 設定するとそれ以降その設定値を使い続けます。BGM再生時は即座にパンが反映されます
 
 - isBGMLoop()
@@ -115,14 +115,14 @@ decodeSoundメソッドで再生する前にあらかじめデコードするこ
   - 再生中のBGMのループ終端位置を変更します。（単位：秒）
 
 - getBGMCurrentTime()
-  -  再生中のBGMの現在再生位置を取得します（単位：秒）
-  -  BGMを停止している場合、nullが返ります
+  - 再生中のBGMの現在再生位置を取得します（単位：秒）
+  - BGMを停止している場合、nullが返ります
 - getBGMLength()
-  -  再生中のBGMの長さを取得します（単位：秒）
-  -  BGMを停止している場合、nullが返ります
+  - 再生中のBGMの長さを取得します（単位：秒）
+  - BGMを停止している場合、nullが返ります
 - getPlayingBGMName()
-  -  再生中のBGMの名前を取得します（"$se_bgm1"のように文字列が返ります）
-  -  BGMを停止している場合、nullが返ります
+  - 再生中のBGMの名前を取得します（"$se_bgm1"のように文字列が返ります）
+  - BGMを停止している場合、nullが返ります
 
 ## BGMプレイヤー番号指定版メソッド
 

@@ -14,6 +14,7 @@ while(1) {
 			s#\[\[img (([^\]]|\][^\]])+)\]\]#[$1](https://raw.githubusercontent.com/hoge1e3/Tonyu2/master/fs/Tonyu/doc/images/$1)#g;
 			s/\[\[\@cfrag (([^\]]|\][^\]])+)\]\]/`$1`/g;
 			s/^-+/("  " x (length($&)-1))."- "/ge;
+			s/-  +/- /ge;
 			s/^\*+/"#" x length($&)." "/ge;
 			s/\[\[\@arg (([^\]]|\][^\]])+)\]\]/*$1*/g;
 			s/\[\[([^\]]+)\]\]/&link($1)/ge;

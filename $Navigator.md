@@ -10,8 +10,8 @@
   - Javascriptの`navigator.userAgent`の値を返します
 
 次のメソッドは、対応するプラットフォームかどうかを`true`または`false`で返します
--   `isTablet`   タブレット
--   `isMobile`   スマートフォン
--   `isWindows`   Windows
--   `isAndroid`   Android
--   `isIOS`   iOS
+- `isTablet`   タブレット
+- `isMobile`   スマートフォン
+- `isWindows`   Windows
+- `isAndroid`   Android
+- `isIOS`   iOS

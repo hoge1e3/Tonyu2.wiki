@@ -10,10 +10,10 @@
 
 - `extends` は省略可能です。省略すると[Actor](Actor)クラスを継承します。
 - Tonyu1 の SpriteChar, DxChar, TextChar, SecretChar はActorクラスで代用可能です
-  -  Actorクラスのオブジェクトのフィールド`x`, `y` に値を設定するとSpriteCharと同等
-  -  `alpha`, `rotation`, `scaleX`, `scaleY`に値を設定すると DxCharと同等
-  -  `text`に値を設定すると TextCharと同等
-  -  いずれも設定しないか，`p`に-1を設定すると SecretCharと同等
+  - Actorクラスのオブジェクトのフィールド`x`, `y` に値を設定するとSpriteCharと同等
+  - `alpha`, `rotation`, `scaleX`, `scaleY`に値を設定すると DxCharと同等
+  - `text`に値を設定すると TextCharと同等
+  - いずれも設定しないか，`p`に-1を設定すると SecretCharと同等
 
 - PanelCharクラスは，Actorクラスのオブジェクトに[Panel](Panel)クラスのオブジェクトを作成させることで代用します．
 - FrameManagerは未実装です．最初に実行させるクラス（たいてい「Main」などの名前をもつクラス）に，フレームが実行されるごとの処理を記述してください．
@@ -82,7 +82,7 @@ appear(new Player(100,220,12));
 - [getkey](getkey)メソッド
   - 上位互換）引数に数値以外にキー名をあらわす文字列が渡せます
 - [フィールド]angle → `rotation`
-  -  （名称変更）
+  - （名称変更）
 - [メソッド]angle(x,y) → `atanxy`
   - （名称変更）
 - 画面の大きさ変更

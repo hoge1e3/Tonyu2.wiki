@@ -18,8 +18,8 @@
 ## 準備
 
 - [画像リスト](cpats)に $pat_mapchip を追加されていることを確認
-  -  次の画像が標準で用意されていますhttp://tonyuedit.appspot.com/images/mapchip.png
-  -  他の画像を利用する場合、画像リストに利用したい画像を追加し、名前を $pat_mapchipにします
+  - 次の画像が標準で用意されていますhttp://tonyuedit.appspot.com/images/mapchip.png
+  - 他の画像を利用する場合、画像リストに利用したい画像を追加し、名前を $pat_mapchipにします
 - メニューの「ツール」から「マップエディタ」を選択して起動します
 
 ## 新しいマップを作る
