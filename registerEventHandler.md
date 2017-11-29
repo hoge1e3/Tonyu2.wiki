@@ -13,9 +13,9 @@ registerEventHandler(eventType, handler)
 ~~~
 
 - eventType
- - イベントの種類を表す文字列（[on](on)や[sendEvent](sendEvent)の第一引数に指定される値）を指定します
+  - イベントの種類を表す文字列（[on](on)や[sendEvent](sendEvent)の第一引数に指定される値）を指定します
 - handler
- - このイベントを処理するための[EventHandler](EventHandler)クラスを継承したオブジェクトを指定します
- - handler.target がこのオブジェクト自身を指します
+  - このイベントを処理するための[EventHandler](EventHandler)クラスを継承したオブジェクトを指定します
+  - handler.target がこのオブジェクト自身を指します
 
 

@@ -9,11 +9,11 @@
 デフォルトでは$Screen（$Screenの左上が(0,0)、右下が($screenWidth, $screenHeight)）になっています。
 
 - $InputDevice.defaultLayerに代入できる値は次のいずれかです
- - `$uiLayer`
- - `$Screen`
- - `$frontLayer`
- - `$mainLayer`
- - `$backLayer`
+  - `$uiLayer`
+  - `$Screen`
+  - `$frontLayer`
+  - `$mainLayer`
+  - `$backLayer`
 
 
 .

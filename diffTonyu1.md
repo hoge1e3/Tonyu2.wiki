@@ -10,10 +10,10 @@
 
 - `extends` は省略可能です。省略すると[Actor](Actor)クラスを継承します。
 - Tonyu1 の SpriteChar, DxChar, TextChar, SecretChar はActorクラスで代用可能です
- -  Actorクラスのオブジェクトのフィールド`x`, `y` に値を設定するとSpriteCharと同等
- -  `alpha`, `rotation`, `scaleX`, `scaleY`に値を設定すると DxCharと同等
- -  `text`に値を設定すると TextCharと同等
- -  いずれも設定しないか，`p`に-1を設定すると SecretCharと同等
+  -  Actorクラスのオブジェクトのフィールド`x`, `y` に値を設定するとSpriteCharと同等
+  -  `alpha`, `rotation`, `scaleX`, `scaleY`に値を設定すると DxCharと同等
+  -  `text`に値を設定すると TextCharと同等
+  -  いずれも設定しないか，`p`に-1を設定すると SecretCharと同等
 
 - PanelCharクラスは，Actorクラスのオブジェクトに[Panel](Panel)クラスのオブジェクトを作成させることで代用します．
 - FrameManagerは未実装です．最初に実行させるクラス（たいてい「Main」などの名前をもつクラス）に，フレームが実行されるごとの処理を記述してください．
@@ -65,14 +65,14 @@ appear(new Player(100,220,12));
 ## 当たり判定の機能拡張
 
 -  [crashTo](crashTo)メソッドにクラスを渡すことが可能になりました
- - 画面中の特定のクラスのオブジェクトのうちどれか１つ以上に衝突しているかどうかが判定できます
- - 戻り値は衝突したオブジェクトのうちどれか１つになります．
+  - 画面中の特定のクラスのオブジェクトのうちどれか１つ以上に衝突しているかどうかが判定できます
+  - 戻り値は衝突したオブジェクトのうちどれか１つになります．
 
 ##  オブジェクトの一括操作機能の追加
 
 -  複数のオブジェクトに同じ操作を適用させる命令が追加されました
- - [all](all)メソッド ： 画面上のすべてのオブジェクトや，特定のクラスのすべてのオブジェクトに対して操作を行う
- - [allCrash](allCrash)メソッド： 衝突しているすべてのオブジェクトに対して操作を行う
+  - [all](all)メソッド ： 画面上のすべてのオブジェクトや，特定のクラスのすべてのオブジェクトに対して操作を行う
+  - [allCrash](allCrash)メソッド： 衝突しているすべてのオブジェクトに対して操作を行う
 
 ## タッチパネル・マルチタッチ対応
 
@@ -81,15 +81,15 @@ appear(new Player(100,220,12));
 ## メソッド・フィールドの変更点
 
 -  [getkey](getkey)メソッド
- - （上位互換）引数に数値以外にキー名をあらわす文字列が渡せます
+  - （上位互換）引数に数値以外にキー名をあらわす文字列が渡せます
 -  [フィールド]angle → `rotation`
- -  （名称変更）
+  -  （名称変更）
 -  [メソッド]angle(x,y) → `atanxy`
- -  （名称変更）
+  -  （名称変更）
 -  画面の大きさ変更
- -  （仕様変更）Tonyu1では，$screenWidth,$screenHeightに代入することで画面の大きさを変更していましたが，Tonyu2 では[$Screen.resize](resize)を用います
+  -  （仕様変更）Tonyu1では，$screenWidth,$screenHeightに代入することで画面の大きさを変更していましたが，Tonyu2 では[$Screen.resize](resize)を用います
 -  ファイルアクセス
- -  （仕様変更）Tonyu1では，FileReader, FileWriterクラスを用いてファイルにアクセスしましたが，Tonyu2では[file](file)メソッドを用います．
+  -  （仕様変更）Tonyu1では，FileReader, FileWriterクラスを用いてファイルにアクセスしましたが，Tonyu2では[file](file)メソッドを用います．
 
 
 

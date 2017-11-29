@@ -11,16 +11,16 @@ $Screen.convert(obj, toLayer)
 ~~~
 
 - `obj` には、次の3つのフィールドをもつオブジェクトを指定します。なお、[Actor](Actor)オブジェクトはこれら3つのフィールドをもっているので、そのまま渡すことができます
- -  `layer`: 変換元のレイヤー
- -  `x`: `layer`におけるx座標
- -  `y`: `layer`におけるy座標
+  -  `layer`: 変換元のレイヤー
+  -  `x`: `layer`におけるx座標
+  -  `y`: `layer`におけるy座標
 - `toLayer`には、変換先のレイヤーを指定します。
 - `obj.layer` および`toLayer`に指定できる値は次のいずれかです
- -  `$uiLayer`
- -  `$Screen`
- - `$frontLayer`
- -  `$mainLayer`
- - `$backLayer`
+  -  `$uiLayer`
+  -  `$Screen`
+  - `$frontLayer`
+  -  `$mainLayer`
+  - `$backLayer`
 - 戻り値は、変換後のx,y座標を含んだオブジェクトになります。
 
 .
