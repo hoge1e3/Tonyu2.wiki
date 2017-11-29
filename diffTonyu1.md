@@ -32,30 +32,29 @@ new Actor{text:"タイトル", x:200, y:200}; // タイトルのテキスト
 
 ## オブジェクトの生成と出現
 
-Tonyu1ではオブジェクトの生成は[@plistref t1new](@plistref t1new)のように，オブジェクトの種類によって指定されたフィールド（SpriteCharならx,y,p）の値を渡して生成していました．
+Tonyu1ではオブジェクトの生成は次のように，オブジェクトの種類によって指定されたフィールド（SpriteCharならx,y,p）の値を渡して生成していました．
 
 Main
 ~~~JS
 new Player(100,220,12);
 ~~~
 
-指定されたフィールド以外の値を渡す場合，[@plistref t1new2](@plistref t1new2)のように，生成したオブジェクトを一旦変数に入れ，別の文を追加する必要がありました．
+指定されたフィールド以外の値を渡す場合，次のように，生成したオブジェクトを一旦変数に入れ，別の文を追加する必要がありました．
 Main
 ~~~JS
 $player=new Player(100,220,12);
 $player.life=5;
 ~~~
 
-Tonyu2では，[@plistref t2new](@plistref t2new)のようにすべてのフィールドをオブジェクト生成時に一文で渡せるようになりました．
+Tonyu2では，次のようにすべてのフィールドをオブジェクト生成時に一文で渡せるようになりました．
+なお，Tonyu2でも，Tonyu1と同じ方法でx,y,pを渡すことも可能です．
 
 Main
 ~~~JS
 new Player{x:100, y:220,p:12, life:5};
 ~~~
 
-※Tonyu2でも，[@plistref t1new](@plistref t1new)のようにx,y,pを渡すことは可能です．
-
-また，Tonyu1ではオブジェクトを実際に出現させるには[@plistref t1appear](@plistref t1appear)のようにappearメソッドを呼び出す必要がありましたが，Tonyu2では不要になっています．
+また，Tonyu1ではオブジェクトを実際に出現させるには次のように[appearメソッド](appear)を呼び出す必要がありましたが，Tonyu2では不要になっています．なお，Tonyu2でも互換性のためにこの書き方も許容されています．
 
 Main
 ~~~JS
@@ -64,13 +63,13 @@ appear(new Player(100,220,12));
 
 ## 当たり判定の機能拡張
 
--  [crashTo](crashTo)メソッドにクラスを渡すことが可能になりました
+- [crashTo](crashTo)メソッドにクラスを渡すことが可能になりました
   - 画面中の特定のクラスのオブジェクトのうちどれか１つ以上に衝突しているかどうかが判定できます
   - 戻り値は衝突したオブジェクトのうちどれか１つになります．
 
 ##  オブジェクトの一括操作機能の追加
 
--  複数のオブジェクトに同じ操作を適用させる命令が追加されました
+- 複数のオブジェクトに同じ操作を適用させる命令が追加されました
   - [all](all)メソッド ： 画面上のすべてのオブジェクトや，特定のクラスのすべてのオブジェクトに対して操作を行う
   - [allCrash](allCrash)メソッド： 衝突しているすべてのオブジェクトに対して操作を行う
 
@@ -80,16 +79,16 @@ appear(new Player(100,220,12));
 
 ## メソッド・フィールドの変更点
 
--  [getkey](getkey)メソッド
-  - （上位互換）引数に数値以外にキー名をあらわす文字列が渡せます
--  [フィールド]angle → `rotation`
+- [getkey](getkey)メソッド
+  - 上位互換）引数に数値以外にキー名をあらわす文字列が渡せます
+- [フィールド]angle → `rotation`
   -  （名称変更）
--  [メソッド]angle(x,y) → `atanxy`
-  -  （名称変更）
--  画面の大きさ変更
-  -  （仕様変更）Tonyu1では，$screenWidth,$screenHeightに代入することで画面の大きさを変更していましたが，Tonyu2 では[$Screen.resize](resize)を用います
--  ファイルアクセス
-  -  （仕様変更）Tonyu1では，FileReader, FileWriterクラスを用いてファイルにアクセスしましたが，Tonyu2では[file](file)メソッドを用います．
+- [メソッド]angle(x,y) → `atanxy`
+  - （名称変更）
+- 画面の大きさ変更
+  - （仕様変更）Tonyu1では，$screenWidth,$screenHeightに代入することで画面の大きさを変更していましたが，Tonyu2 では[$Screen.resize](resize)を用います
+- ファイルアクセス
+  - （仕様変更）Tonyu1では，FileReader, FileWriterクラスを用いてファイルにアクセスしましたが，Tonyu2では[file](file)メソッドを用います．
 
 
 
