@@ -16,11 +16,12 @@ $Screen.convert(obj, toLayer)
   -  `y`: `layer`におけるy座標
 - `toLayer`には、変換先のレイヤーを指定します。
 - `obj.layer` および`toLayer`に指定できる値は次のいずれかです
-  -  `$uiLayer`
-  -  `$Screen`
+  - `$uiLayer`
+  - `$Screen`
   - `$frontLayer`
-  -  `$mainLayer`
+  - `$mainLayer`
   - `$backLayer`
+  - TODO: これ以外のレイヤーを動的に作成した場合，それらも指定できるはず．
 - 戻り値は、変換後のx,y座標を含んだオブジェクトになります。
 
 .
