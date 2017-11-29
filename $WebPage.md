@@ -8,10 +8,10 @@
 
 - $WebPage.openPage(url)
   - 指定したアドレスに移動します。
--  $WebPage.openNewWindow(url)
+- $WebPage.openNewWindow(url)
   - 指定したアドレスを別ウィンドウで開きます。
   - クリック動作に反応して呼び出してください。（ポップアップブロックを避けるためです）
--  $WebPage.openShareTweet(text, url, hashtags, via, related, tl)
+- $WebPage.openShareTweet(text, url, hashtags, via, related, tl)
   -  Twitterへの投稿フォームを開きます。
   -  (2017/11/09 引数を(url, text)から変更。なお後方互換性あり)
   - クリック動作に反応して呼び出してください。（ポップアップブロックを避けるためです）
@@ -21,8 +21,8 @@
   -  `via (省略可)` ：ツイートに「@～さんより」を含めます。Twitterアカウント名を指定します。
   -  `related (省略可)` ：ツイート後、関連アカウントを表示します。Twitterアカウント名を指定します。複数含める場合はカンマ(,)で区切ります。（投稿したTwitterアカウントで既にフォローしている場合、下記`tl`を`true`にした場合は表示されません）
   -  `tl(省略可)` ：`true`にするとツイート後、Twitterのトップページ(タイムライン)に遷移します。省略すると、ツイート後自動的にウィンドウが閉じられるか、または`related`で指定した場合はツイートを投稿した旨のページが表示されます。
--  $WebPage.openTweet(text, url, hashtags, via, related, tl)
-  -  $WebPage.openShareTweetとほぼ同じですが、urlを省略するとツイートにURLを埋め込みません。
+- $WebPage.openTweet(text, url, hashtags, via, related, tl)
+  - $WebPage.openShareTweetとほぼ同じですが、urlを省略するとツイートにURLを埋め込みません。
 
 Twitter投稿の例1：
 
