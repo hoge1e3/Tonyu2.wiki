@@ -1,14 +1,14 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[api]]
+[api](api)
 
-*Labelクラス
+# Labelクラス
 
-文字列の表示に特化した[[Actor]]です。
-[[@cfrag template]]を設定することで、グローバル変数の内容を常に更新しながら表示することができます。
+文字列の表示に特化した[Actor](Actor)です。
+`template`を設定することで、グローバル変数の内容を常に更新しながら表示することができます。
 
 例
-<<code
+~~~JS
 //$scoreの内容を表示
 new Label{x:200,y:200,template:"Score=$score" };
 $score=0;
@@ -17,4 +17,8 @@ while(true) {
     update();
 }
 
->>
+~~~
+
+## 注意
+
+このオブジェクトはデフォルトでは[$frontLayer]($frontLayer) に配置されます．

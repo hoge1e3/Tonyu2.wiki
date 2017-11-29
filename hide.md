@@ -1,15 +1,15 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*hideメソッド
+# hideメソッド
 
 オブジェクトを非表示にします．
-[[die]]メソッドと異なり，動作は続きます．再び表示するときは[[show]]メソッドを用います．
+[die](die)メソッドと異なり，動作は続きます．再び表示するときは[show](show)メソッドを用います．
 
-**書式
+## 書式
 
-<<code
+~~~JS
 hide();
->>
+~~~
 

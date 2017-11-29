@@ -1,14 +1,14 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*isDeadメソッド
+# isDeadメソッド
 
-オブジェクトに[[die]]メソッドが呼ばれたかどうかを返します
+オブジェクトに[dieメソッド](die)が呼ばれたかどうかを返します
 
-<<code
+~~~JS
 b=isDead();
->>
+~~~
 
-このオブジェクトにdieメソッドが呼ばれていれば，[[@arg b]]に[[@cfrag true]]を，そうでなければ[[@cfrag false]]を返します．
-
+このオブジェクトにdieメソッドが呼ばれていれば，*b*に`true`を，そうでなければ`false`を返します．
+

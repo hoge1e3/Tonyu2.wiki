@@ -1,19 +1,19 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[トップへ>../index]]
+[トップへ](../index)
 
-*始めてみよう
+# 始めてみよう
 
--[[チュートリアル]]
--[[用途別リファレンス>用途別リファレンス]]
+- [チュートリアル](チュートリアル)
+- [用途別リファレンス](用途別リファレンス)
 
-*リファレンス
+# リファレンス
 
--[[標準ライブラリ>api]]
--[[言語仕様>lang]]
--[[開発環境>ide]]
--[[ファイルシステム>fs]]
--[[Tonyu1 と Tonyu2 の違い>diffTonyu1]]
+- [標準ライブラリ](api)
+- [言語仕様](lang)
+- [開発環境](ide)
+- [ファイルシステム](fs)
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)
 
 
 .
