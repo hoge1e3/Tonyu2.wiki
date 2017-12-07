@@ -1,35 +1,35 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[TQuery]]
+[TQuery](TQuery)
 
-*TQuery.withins
+# TQuery.withins
 
 このTQueryオブジェクトが格納しているオブジェクトのうち，特定の位置からの距離が指定された値以内のものだけを残した新しいTQueryオブジェクトを作成します．
 
-*書式1
+# 書式1
 
-<<code
+~~~JS
 t.withins(x,y,d)
->>
+~~~
 
-([[@cfrag x]],[[@cfrag y]]) からの距離が[[@cfrag d]]以内のものからなる新しいTQueryオブジェクトを返します．
+(`x`,`y`) からの距離が`d`以内のものからなる新しいTQueryオブジェクトを返します．
 
-*書式2
+# 書式2
 
-<<code
+~~~JS
 t.withins(obj,d)
->>
+~~~
 
-オブジェクト [[@cfrag obj]] からの距離が[[@cfrag d]]以内のものからなる新しいTQueryオブジェクトを返します．
-
-
-*書式3
+オブジェクト `obj` からの距離が`d`以内のものからなる新しいTQueryオブジェクトを返します．
 
 
-<<code
+# 書式3
+
+
+~~~JS
 t.withins(d)
->>
+~~~
 
-[[@cfrag t]]を作成したオブジェクト([[all]]などが呼び出されたオブジェクト)からの距離が[[@cfrag d]]以内のものからなる新しいTQueryオブジェクトを返します．
+`t`を作成したオブジェクト([all](all)などが呼び出されたオブジェクト)からの距離が`d`以内のものからなる新しいTQueryオブジェクトを返します．
 
 .

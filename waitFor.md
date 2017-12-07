@@ -1,27 +1,27 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*waitForメソッド
+# waitForメソッド
 
 指定した動作が終わるまで待機します
 
 
-**書式
+## 書式
 
-※必ず[[待機可能モード>waitmode]]で呼び出して下さい
-<<code
+※必ず[待機可能モード](waitmode)で呼び出して下さい
+~~~JS
 r=waitFor(promise);
->>
+~~~
 
-[[@cfrag promise]]には，[[スレッド>thread]]またはJavaScript/jQueryのPromiseオブジェクトを指定します（例：[[@cfrag $.get(...)]]など )．
+`promise`には，[スレッド](thread)またはJavaScript/jQueryのPromiseオブジェクトを指定します（例：`$.get(...)`など )．
 
-[[@cfrag promise]]が結果を返す（スレッドが正常終了する，または[[@cfrag promise.done(f)]] の関数[[@cfrag f]]が呼び出される）と，waitForメソッドは終了し，スレッドの戻り値または[[@cfrag f]]に渡された第1引数の値が戻り値として返されます．
+`promise`が結果を返す（スレッドが正常終了する，または`promise.done(f)` の関数`f`が呼び出される）と，waitForメソッドは終了し，スレッドの戻り値または`f`に渡された第1引数の値が戻り値として返されます．
 
-[[@cfrag promise]]が失敗する（スレッドが例外を投げるか，killメソッドで停止させられる，[[@cfrag promise.fail(f)]] の関数[[@cfrag f]]が呼び出される）と，waitForメソッドは例外を投げます．例外オブジェクト[[@cfrag e]]の[[@cfrag e.original]]に，[[@cfrag f]]に渡された第1引数が格納されます
+`promise`が失敗する（スレッドが例外を投げるか，killメソッドで停止させられる，`promise.fail(f)` の関数`f`が呼び出される）と，waitForメソッドは例外を投げます．例外オブジェクト`e`の`e.original`に，`f`に渡された第1引数が格納されます
 
 例
-<<code
+~~~JS
 native $;
 try {
     // $.getの結果がrに入る
@@ -31,9 +31,9 @@ try {
     //エラーの場合
     print(e.original.statusText);
 }
->>
+~~~
 
-<<code
+~~~JS
 try {
     // okを実行し，その結果がrに入る
     r=waitFor(parallel("ok"));
@@ -47,6 +47,6 @@ try {
     updateEx(30);
     return "OK";
 }
->>
+~~~
 
 .

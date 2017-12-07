@@ -1,18 +1,19 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[lang]]
+[lang](lang)
 
-*super
+# super
 
-**親クラスのコンストラクタを呼ぶ
+## 親クラスのコンストラクタを呼ぶ
 
-<<code
+~~~JS
 super(引数)
->>
+~~~
 
-**親クラスと子クラスに同じ名前のメソッドがある場合，親クラスのメソッドを呼ぶ
+## 親クラスと子クラスに同じ名前のメソッドがある場合，親クラスのメソッドを呼ぶ
 
-<<code
+~~~JS
 super.メソッド名(引数)
->>
+~~~
 
+## その他

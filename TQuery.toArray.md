@@ -1,19 +1,19 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[TQuery]]
+[TQuery](TQuery)
 
-*TQuery.toArrayメソッド
+# TQuery.toArrayメソッド
 
 このTQueryオブジェクトがもつすべての要素からなる配列（JavaScriptのArrayオブジェクト）を返します．
 
-*書式
+# 書式
 
-<<code
+~~~JS
 t.toArray()
->>
+~~~
 
-* 戻り値
+#  戻り値
 
-[[@cfrag t]]がもつすべての要素からなる配列（JavaScriptのArrayオブジェクト）
+`t`がもつすべての要素からなる配列（JavaScriptのArrayオブジェクト）
 
 .

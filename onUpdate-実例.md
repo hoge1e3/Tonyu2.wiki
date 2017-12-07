@@ -1,8 +1,9 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[用途別リファレンス]]
+[用途別リファレンス](用途別リファレンス)
 
-<<code Chara1
+Chara1
+~~~JS
 x=100;
 y=100;
 while(true){
@@ -14,7 +15,7 @@ function onUpdate(){
     x++;
 }
 
->>
+~~~
 
-[[onUpdate]]()は[[update]]・[[updateEx]]が呼び出されたときにしたい処理をユーザが定義するメソッド。
--上の命令はupdate();が呼びたされるたびにxを加算しオブジェクトが右に動きます。
+[onUpdate](onUpdate)()は[update](update)・[updateEx](updateEx)が呼び出されたときにしたい処理をユーザが定義するメソッド。
+- 上の命令はupdate();が呼びたされるたびにxを加算しオブジェクトが右に動きます。

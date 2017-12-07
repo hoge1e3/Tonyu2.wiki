@@ -1,8 +1,8 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[TQuery]]
+[TQuery](TQuery)
 
-*TQuery.sort メソッド
+# TQuery.sort メソッド
 
 このTQueryオブジェクトがもつオブジェクトを並べ替えます
 

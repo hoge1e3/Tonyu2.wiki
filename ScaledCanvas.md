@@ -1,23 +1,22 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[api]]
+[api](api)
 
-*Screenクラス
+# Screenクラス
 
-ゲーム画面をあらわすオブジェクトです．[[Boot]]クラスで[[@cfrag $Screen]] というオブジェクトで初期化されます．
+ゲーム画面をあらわすオブジェクトです．[Boot](Boot)クラスで`$Screen` というオブジェクトで初期化されます．
 
-[[@cfrag $Screen]]は、画面の手前から順に [[$frontLayer]]、 [[$mainLayer]]、 [[$backLayer]]という3つの[[レイヤー>座標系とレイヤー]]
-からなります。これらの3つのレイヤーは独立して [[スクロール>Screen.scrollTo]]
+`$Screen`は、画面の手前から順に [$frontLayer]($frontLayer)、 [$mainLayer]($mainLayer)、 [$backLayer]($backLayer)という3つの[レイヤー](座標系とレイヤー)
+からなります。これらの3つのレイヤーは独立して [スクロール](Screen.scrollTo)
 （平行移動・回転・伸縮）が可能です
 
-**メソッド
+## メソッド
 
--[[resize]]
--[[setBGColor]]
--[[scrollTo>Screen.scrollTo]]
--[[setPivot]]
--[[selectLayer]]
--[[convert]]
+- [resize](resize)
+- [setBGColor](setBGColor)
+- [scrollTo](Screen.scrollTo)
+- [setPivot](setPivot)
+- [selectLayer](selectLayer)
+- [convert](convert)
 
 .
- 

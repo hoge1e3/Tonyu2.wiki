@@ -1,40 +1,40 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*withinメソッド
+# withinメソッド
 
 他のオブジェクトとの距離が一定以内かを判定します．
 
-**書式1
+## 書式1
 
-<<code
+~~~JS
 within(obj,d)
->>
+~~~
 
-このオブジェクトと[[@arg obj]]との距離が[[@arg d]]以下であれば[[@cfrag true]]，そうでなければ[[@cfrag false]]を返します．
+このオブジェクトと*obj*との距離が*d*以下であれば`true`，そうでなければ`false`を返します．
 
-*書式2
+# 書式2
 
-<<code
+~~~JS
 crashTo(Class,d)
->>
+~~~
 
-このオブジェクトが[[@arg Class]]で指定されるクラスのオブジェクトのうちどれかとの距離が[[@arg d]]以下であれば，そのうちどれか1つのオブジェクトを返します．そうでなければ[[@cfrag null]]を返します
+このオブジェクトが*Class*で指定されるクラスのオブジェクトのうちどれかとの距離が*d*以下であれば，そのうちどれか1つのオブジェクトを返します．そうでなければ`null`を返します
 
-*例
+# 例
 
-<<code
+~~~JS
 // $playerというオブジェクトとの距離が10以下なら，$playerを消します
 if (within($player,10)) {
    $player.die();
 }
->>
+~~~
 
-*参考
+# 参考
 
--[[allWithin]]
--[[allCrash]]
--[[getCrashRect]]
+- [allWithin](allWithin)
+- [allCrash](allCrash)
+- [getCrashRect](getCrashRect)
 
 .

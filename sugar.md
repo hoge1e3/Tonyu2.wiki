@@ -1,57 +1,59 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[lang]]
+[lang](lang)
 
-*拡張構文
+# 拡張構文
 
-** \ による関数・メソッド定義
+##  \ による関数・メソッド定義
 
--[[@cfrag function]] と書く代わりに [[@cfrag \]] と書くことができます．[[@plistref fun]]と[[@plistref back]]は等価です．
+- `function` と書く代わりに `\` と書くことができます．次の２つのコードは等価です．
 
-<<code functionでメソッド定義 fun
+`function`を使った例：
+~~~JS
 function a(x,y) {
    return x+y;
 }
->>
-<<code \でメソッド定義 back
+~~~
+`\`を使った例：
+~~~JS
 \a(x,y) {
    return x+y;
 }
->>
+~~~
 
--無名関数にも使えます．
+- 無名関数にも使えます．
 
-<<code
+~~~JS
 onComplete=\(evt) { alert("Complete") };
->>
+~~~
 
-**引数渡しにおける()の省略
+## 引数渡しにおける()の省略
 
 関数・メソッド呼び出し時に，引数がオブジェクトリテラルまたは関数リテラルのみで構成される場合，()を省略できます．
 
-<<code
+~~~JS
 $("a").attr{target:"_top"};
 // $("a").attr({target:"_top"}); と等価
 
 $("a").click \(e) { alert("click"); };
 // $("a").click(\(e) { alert("click"); }); と等価
 
->>
+~~~
 
 また，通常の引数リスト＋オブジェクトリテラルまたは関数リテラルのみで構成される引数リストを組み合わせて書くこともできます
 
-<<code
+~~~JS
 sh.cp("src.txt","dst.txt") {v:true};
 // sh.cp("src.txt","dst.txt",{v:true}); と等価
->>
+~~~
 
 
 
-**オブジェクトリテラルの省略記法
+## オブジェクトリテラルの省略記法
 
-[[@cfrag {x:x}]]のように，属性名と値が同じ場合，[[@cfrag {x}]]と記述できます．
+`{x:x}`のように，属性名と値が同じ場合，`{x}`と記述できます．
 
-**オブジェクトリテラル内での= の使用
+## オブジェクトリテラル内での= の使用
 
-[[@cfrag {x:0,y:0}]] の代わりに [[@cfrag {x=0,y=0}]]と記述できます．
-
+`{x:0,y:0}` の代わりに `{x=0,y=0}`と記述できます．
+

@@ -1,16 +1,16 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[Screen]]
+[Screen](Screen)
 
-*selectLayerメソッド
+# selectLayerメソッド
 
-[[$Screen.scrollTo>Screen.scrollTo]]メソッドでスクロールさせるレイヤーを指定します。
-デフォルトでは[[@cfrag $mainLayer]]です。
+[$Screen.scrollTo](Screen.scrollTo)メソッドでスクロールさせるレイヤーを指定します。
+デフォルトでは`$mainLayer`です。
 
-<<code
-$Screen.selectLayer(l);
->>
+~~~JS
+$Screen.selectLayer(layer);
+~~~
 
--[[@cfrag l]]には、[[@cfrag $frontLayer]]、[[@cfrag $mainLayer]]、[[@cfrag $backLayer]]のいずれかを指定します。
+- *layer*には、`$frontLayer`、`$mainLayer`、`$backLayer`のいずれかを指定します。
 
 .

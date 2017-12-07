@@ -1,21 +1,21 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*updateExメソッド
+# updateExメソッド
 
 現在の処理を中断し，描画などの処理を行うupdateメソッドを複数フレームにわたり行います．
 
 
-*書式
+# 書式
 
-<<code
-// 5フレーム待機
-updateEx(5);
->>
+~~~JS
+updateEx(n);
+~~~
+*n*フレーム待機します．
 
-*その他
+# その他
 
-このメソッドは待機系メソッドです．待機不能モードでは何も動作を行いません．（詳細は[[動作モード>waitmode]]を参照してください）
+このメソッドは待機系メソッドです．待機不能モードでは何も動作を行いません．（詳細は[動作モード](waitmode)を参照してください）
 
-[[実例>UpdateEx-実例]]
+[実例](UpdateEx-実例)

@@ -1,23 +1,23 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[ScaledCanvas]]
+[ScaledCanvas](ScaledCanvas)
 
-*$Screen.resizeメソッド
+# $Screen.resizeメソッド
 
 ゲーム画面のサイズを変更します．
 
-<<code
+~~~JS
 $Screen.resize(w,h);
->>
+~~~
 
 wとh に画面幅と高さを指定します．
 
 
-*例
+# 例
 
-<<code
+~~~JS
 $Screen.resize(500,300);
->>
+~~~
 
 
-※実際の画面（Canvas）の大きさが変わるのではなく，画面内に表示される仮想画面の大きさが変わります．
+※実際の画面（Canvas）の大きさが変わるのではなく，画面内に表示される仮想画面の大きさが変わります．

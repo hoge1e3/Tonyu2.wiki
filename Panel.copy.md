@@ -1,25 +1,27 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[Panel]]
+[Panel](Panel)
 
-*copyメソッド
+# copyメソッド
 
 画像を、このパネルにコピーします
 
-**書式
+## 書式
 
 次のいずれかの引数をとります
-<<code
+~~~JS
 panel.copy(sx,sy,sw,sh,dx,dy);
 panel.copy(sx,sy,sw,sh,dx,dy,dw,dh);
 panel.copy(src,dx,dy);
 panel.copy(src,dx,dy,dw,dh);
 panel.copy(src,sx,sy,sw,sh,dx,dy);
 panel.copy(src,sx,sy,sw,sh,dx,dy,dw,dh);
->>
--srcはコピー元のパネルです。省略すると、このパネル自身がコピー元になります
--- srcに$Screenを指定すると，現在のゲーム画面をこのパネルにコピーします．
--sx,sy,sw,shはコピー元の領域（横位置・縦位置・幅・高さ）です。省略すると、コピー元のパネルの全領域の画像がコピー元になります。
--dx,dy,dw,dhはコピー先の領域（横位置・縦位置・幅・高さ）です。dw,dhを省略すると、コピー元の領域と同じ大きさでコピーします
+~~~
+- srcはコピー元のパネルです。省略すると、このパネル自身がコピー元になります
+  - srcに$Screenを指定すると，現在のゲーム画面をこのパネルにコピーします．
+- sx,sy,sw,shはコピー元の領域（横位置・縦位置・幅・高さ）です。
+  - 省略すると、コピー元のパネルの全領域の画像がコピー元になります。
+- dx,dy,dw,dhはコピー先の領域（横位置・縦位置・幅・高さ）です。
+  - dw,dhを省略すると、コピー元の領域と同じ大きさでコピーします
 
-.
+.

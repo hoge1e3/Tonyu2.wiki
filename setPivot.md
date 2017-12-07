@@ -1,18 +1,18 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[Screen>ScaledCanvas]]
+[Screen](ScaledCanvas)
 
-*setPivotメソッド
+# setPivotメソッド
 
-[[Screen.scrollTo]]メソッドのスクロール基準点を指定します。デフォルトでは画面の左上です。
+[Screen.scrollTo](Screen.scrollTo)メソッドのスクロール基準点を指定します。デフォルトでは画面の左上です。
 
-<<code
+~~~JS
 $Screen.setPivot(sx,sy);
->>
+~~~
 
 スクロール基準点の座標を(sx,sy)で指定します。(0,0)が画面左上、($screenWidth, $screenHeight)が画面左下です。
 
 
--[[画面全体をスクロールさせる>ScreenscrollTo-実例]]
+- [画面全体をスクロールさせる](ScreenscrollTo-実例)
 
 .

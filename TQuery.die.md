@@ -1,21 +1,21 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[TQuery]]
+[TQuery](TQuery)
 
-*TQuery.dieメソッド
+# TQuery.dieメソッド
 
-このTQueryオブジェクトが格納しているすべての「生きている」Actorに対して，[[die]]メソッドを呼びます．
+このTQueryオブジェクトが格納しているすべての「生きている」Actorに対して，[die](die)メソッドを呼びます．
 
 ※「生きている」Actorとは，dieメソッドが一度も呼ばれていないActorを指す
 
-**書式
+## 書式
 
-<<code
+~~~JS
 t.die()
->>
+~~~
 
-**戻り値
+## 戻り値
 
-このTQueryオブジェクトが格納しているすべてのActorのうち，少なくとも1つが「生きている」Actorであれば [[@cfrag true]] ，そうでなければ[[@cfrag false]]
+このTQueryオブジェクトが格納しているすべてのActorのうち，少なくとも1つが「生きている」Actorであれば `true` ，そうでなければ`false`
 
-
+

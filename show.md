@@ -1,15 +1,16 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*showメソッド
+# showメソッド
 
 オブジェクトを表示します．
 
-*書式
+# 書式
 
-<<code
+~~~JS
 show(x,y,p)
->>
+~~~
 
-
+- x,y,p はそれぞれ同名のフィールドに格納されます．
+

@@ -1,19 +1,19 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[Map]]
-*scrollToメソッド
+[Map](Map)
+# scrollToメソッド
 
 マップだけをスクロールさせます．
 
-※マップ以外のキャラクタも含めて画面全体をスクロールさせるときは[[$Screen.scrollTo>Screen.scrollTo]]を使用してください。
+※マップ以外のキャラクタも含めて画面全体をスクロールさせるときは[$Screen.scrollTo](Screen.scrollTo)を使用してください。
 
 
-<<code
+~~~JS
 map.scrollTo(scrollX, scrollY);
->>
+~~~
 
--scrollX : 最初の位置からずらすx座標をあらわします
--scrollY : 最初の位置からずらすy座標をあらわします
+- scrollX : 最初の位置からずらすx座標をあらわします
+- scrollY : 最初の位置からずらすy座標をあらわします
 
 最初の位置から右方向にscrollXドット，下方向にscrollYドットずらして表示します．左や上にずらす場合はscrollXとscrollYを負の値にします．
-
+

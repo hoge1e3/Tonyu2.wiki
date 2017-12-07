@@ -1,43 +1,47 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-* loadPageメソッド
+#  loadPageメソッド
 
 それまで動いていたオブジェクトをすべて消して、新しいページを読み込みます。
 
-**書式
+## 書式
 
-<<code
+~~~JS
 loadPage(Class, args);
->>
+~~~
 
 - Class には、ページオブジェクト（後述）のクラスを指定します。
 - args （省略可）には ページオブジェクトを生成するときに渡す引数を指定します。
 
-**ページオブジェクトの作り方
+## ページオブジェクトの作り方
 
 ページオブジェクトとは、通常のオブジェクトと同じものですが、主に他のオブジェクトを生成する働きをもったオブジェクトのことを指します。
 
 ページオブジェクトの例：
 
-<<code Stage1.tonyu
+Stage1
+~~~JS
 //プレイヤーを生成
 new Player{x:200,y:400};
 //敵を10体生成
 for (i=0 ;i<10; i++) {
    new Enemy{x:rnd(300),y:rnd(300)};
 }
->>
+~~~
 
 例えば、上で作成したStage1 をloadPageを用いて呼び出すには次のようにします：
 
-<<code Title.tonyu
+Title
+~~~JS
 new Actor{x:230,y:50, text:"Press Space Key"};
 while(true) {
   if(getkey("space")==1) loadPage(Stage1);
   update();
 }
->>
+~~~
+## 例
 
-[[実例>loadPage-実例]]
+- [場面の切り替え](loadPage-実例)
+- [リトライする](リトライする)

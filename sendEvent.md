@@ -1,32 +1,33 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]] / [[EventMod]]
+[BaseActor](BaseActor) / [EventMod](EventMod)
 
-* sendEventメソッド
+#  sendEventメソッド
 
 このオブジェクトにイベントを送ります
 
-**書式
+## 書式
 
-<<code
+~~~JS
 sendEvent(イベント名,イベントオブジェクト)
->>
+~~~
 
--イベント名には、イベントの種類をあらわす文字列か、[[EventHandler]]クラスを継承したクラスの名前を指定します。
--イベントオブジェクトには、イベントの送付先（[[on]]メソッドまたは[[waitEvent]]メソッド）で受けとる値を指定します。
+- イベント名には、イベントの種類をあらわす文字列か、[EventHandler](EventHandler)クラスを継承したクラスの名前を指定します。
+- イベントオブジェクトには、イベントの送付先（[on](on)メソッドまたは[waitEvent](waitEvent)メソッド）で受けとる値を指定します。
 
-[[イベントの種類一覧>eventTypes]]
+[イベントの種類一覧](eventTypes)
 
-**例
+## 例
 
-※[[waitEvent]]の例と組み合わせて使ってください。
+※[waitEvent](waitEvent)の例と組み合わせて使ってください。
 
-<<code Sender.tonyu
+Sender
+~~~JS
 receiver=new Receiver;
 updateEx(60);
 print ("fooイベントを送信します...");
 receiver.sendEvent("foo","hello");
->>
+~~~
 
 
 

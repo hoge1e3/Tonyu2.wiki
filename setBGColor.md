@@ -1,29 +1,29 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[ScaledCanvas]]
+[ScaledCanvas](ScaledCanvas)
 
-*$Screen.setBGColor メソッド
+# $Screen.setBGColor メソッド
 
 画面の背景色を変更します．
 
-**書式
+## 書式
 
-<<code
+~~~JS
 $Screen.setBGColor(c)
->>
+~~~
 
-[[@arg c]]は，画面の背景色をあらわす文字列（HTMLの色指定方法に準ずる）を指定します．
+*c*は，画面の背景色をあらわす文字列（HTMLの色指定方法に準ずる）を指定します．
 
-**例
+## 例
 
-<<code
+~~~JS
 $Screen.setBGColor("black");
->>
+~~~
 
-<<code
+~~~JS
 $Screen.setBGColor("#ffeedd");
->>
+~~~
 
-<<code
+~~~JS
 $Screen.setBGColor("rgb(200,100,50)");
->>
+~~~

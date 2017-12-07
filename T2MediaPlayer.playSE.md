@@ -35,7 +35,7 @@ playSE(name, vol, pan, rate, offset, loop, loopStart, loopEnd, start, duration)
 - loopEnd (省略可)
   - ループ終端位置を指定します。繰り返し再生時に有効となります（省略時：再生する音声データの長さ）
 - start (省略可)
-  - 再生開始を遅らせる秒数を指定します。（省略時：0）
+  - 再生を遅らせるときに指定します．getCurrentTime() の値に，遅らせる秒数を足した値を指定してください．
 - duration (省略可)
   - 再生時間を指定します。（省略時：再生する音声データの長さ）
 

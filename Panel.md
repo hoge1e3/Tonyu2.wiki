@@ -1,49 +1,54 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[api]]
-*Panelクラス
+[api](api)
+# Panelクラス
 
 パネルの表示クラスです．Bootクラスで$panelがスクリーン幅に合わせて初期化されています．
 
-[[実例>ゲージの表示]]
+[実例](ゲージの表示)
 
 
-* コンストラクタ
+#  コンストラクタ
 
-<<code
+~~~JS
 \new(param)
->>
+~~~
 
 paramでパネルの横幅と縦幅を設定します．paramに何も与えずにresizeメソッドを使用してサイズを設定することもできます．
 
-例： 
-<<code
+例：
+~~~JS
 panel=new Panel();
->>
+~~~
 
-[[パネルの座標系について>panelCoord]]
+[パネルの座標系について](panelCoord)
 
-*フィールド
+# フィールド
 
--x,y
---パネルの中心のx,y座標（ゲーム画面内の座標）をあらわします．
--fillStyle
---値[[@cfrag f]]を代入することで，[[setFillStyle]]([[@cfrag f]])と同じ効果があります
--context
---Canvasオブジェクトのコンテキストに直接アクセスします．（パネルはHTML5のCanvasオブジェクトで実装しています．）
--その他，[[BaseActor]]クラスのフィールドも利用できます．
+- x,y
+  - パネルの中心のx,y座標（ゲーム画面内の座標）をあらわします．
+- fillStyle
+  - 値`f`を代入することで，[setFillStyle](setFillStyle)(`f`)と同じ効果があります
+- context
+  - Canvasオブジェクトのコンテキストに直接アクセスします．（パネルはHTML5のCanvasオブジェクトで実装しています．）
+- その他，[BaseActor](BaseActor)クラスのフィールドも利用できます．
 
-*メソッド
+# メソッド
 
--[[setPanel]]
--[[resize>setPanel]]
--[[setFillStyle]]
--[[fillRect]]
--[[fillCircle]]
--[[fillText]]
--[[clearRect]]
--[[getPixel]]
--[[drawSprite]]
--[[copy>Panel.copy]]
+- [setPanel](setPanel)
+- [resize](setPanel)
+- [setFillStyle](setFillStyle)
+- [fillRect](fillRect)
+- [fillCircle](fillCircle)
+- [fillText](fillText)
+- [clearRect](clearRect)
+- [getPixel](getPixel)
+- [drawSprite](drawSprite)
+- [copy](Panel.copy)
+- [save](Panel.save)
+- [load](Panel.load)
+- [addPattern](Panel.addPattern)
+- getImageData, putImageData
+  - このパネルで使用されているCanvasオブジェクトのcontextの同名メソッドと同じ動作をします．
 
 .

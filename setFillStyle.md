@@ -1,27 +1,29 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[Panel]]
-*setFillStyleメソッド
+[Panel](Panel)
+# setFillStyleメソッド
 
 パネルの色を設定します．
 
 
-<<code
+~~~JS
 panel.setFillStyle(color)
->>
+~~~
 
-[[@arg color]]は，画面の背景色をあらわす文字列（HTMLの色指定方法に準ずる）を指定します．
+*color*は，色をあらわす文字列（HTMLの色指定方法に準ずる）を指定します．
 
-**例
+なお，fillStyle に代入することでも同じ動作になります．
 
-<<code
+## 例
+
+~~~JS
 panel.setFillStyle("green");
->>
+~~~
 
-<<code
+~~~JS
 panel.setFillStyle("#ffeedd");
->>
+~~~
 
-<<code
+~~~JS
 panel.setFillStyle("rgb(200,100,50)");
->>
+~~~

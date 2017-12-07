@@ -62,6 +62,8 @@
   - 再生中のBGMの長さを取得します（単位：秒）
 - getPlayingBGMName()
   - 再生中のBGMの名前を取得します（"$se_bgm1"のように文字列が返ります）
+- getCurrentTime()
+  - T2MediaPlayerが生成されからの時間を返します（単位：秒）．なお，再度実行された場合でもリセットされないことがあります．
 
 ## [T2MediaPlayerクラスの詳細→](T2MediaPlayer_detail)
 

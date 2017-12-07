@@ -1,60 +1,60 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[TQuery]]
+[TQuery](TQuery)
 
-*TQuery.min / TQuery.max メソッド
+# TQuery.min / TQuery.max メソッド
 
 このTQueryオブジェクトが格納しているすべてのActorのうち，指定された値の最小（最大）値を返します．
 
-** 書式1
+##  書式1
 
-<<code
+~~~JS
 t.min(key)
->>
-<<code
+~~~
+~~~JS
 t.max(key)
->>
+~~~
 
 このTQueryオブジェクトが格納しているすべてのActorにおける，
-[[@arg key]](文字列)で指定された名前をもつフィールドの値の最小（最大）値
+*key*(文字列)で指定された名前をもつフィールドの値の最小（最大）値
 
-** 書式2
+##  書式2
 
-<<code
+~~~JS
 t.min(func)
->>
-<<code
+~~~
+~~~JS
 t.max(func)
->>
+~~~
 
 このTQueryオブジェクトが格納しているすべてのActorについて，そえｒぞれ
-そのActorを第1引数に渡して[[@arg func]](関数)を呼び出した結果の最小（最大）値
+そのActorを第1引数に渡して*func*(関数)を呼び出した結果の最小（最大）値
 
-**例
-<<code
+## 例
+~~~JS
 all(Enemy).min("x")  //すべてのEnemyオブジェクトにおけるxの値の最小値
->>
+~~~
 
 ※min,maxメソッドで返される値は最小値，最大値そのもの（数値等）であり，最小値，最大値をもつオブジェクトではありません．オブジェクトを返す場合は次のminObj, maxObjメソッドを使います．
 
-*TQuery.minObj / TQuery.maxObj メソッド
+# TQuery.minObj / TQuery.maxObj メソッド
 
 このTQueryオブジェクトが格納しているすべてのActorのうち，指定された値の最小（最大）値をもつオブジェクトを返します．
 
 書式はmin, maxと同じです．返されるのはオブジェクト（Actor)です．
 
-**例
-<<code
+## 例
+~~~JS
 all(Enemy).minObj("x")  //すべてのEnemyオブジェクトにおける，xの値が最小のオブジェクト（一番左にいるEnemy）
->>
+~~~
 
 
-**最小値，最大値をもつオブジェクトが複数ある場合
+## 最小値，最大値をもつオブジェクトが複数ある場合
 
--min,maxメソッドは格納順で先頭のもの（添字[0]でアクセスできるもの）を返します．
--最小値，最大値をもつすべてのオブジェクトを調べたい場合，次のmins,maxメソッドを使います．
+- min,maxメソッドは格納順で先頭のもの（添字[0]でアクセスできるもの）を返します．
+- 最小値，最大値をもつすべてのオブジェクトを調べたい場合，次のmins, maxsメソッドを使います．
 
-*TQuery.min / TQuery.max メソッド
+# TQuery.mins / TQuery.maxs メソッド
 
 このTQueryオブジェクトが格納しているすべてのActorのうち，指定された値の最小（最大）値をもつオブジェクトだけからなるTQueryオブジェクトを返します．
 
@@ -62,8 +62,8 @@ all(Enemy).minObj("x")  //すべてのEnemyオブジェクトにおける，xの
 
 最小値，最大値をもつオブジェクトからランダムに1つ返すには次のようにします．
 
-**例
-<<code
-all(Enemy).min("x").random()  //すべてのEnemyオブジェクトにおける，xの値が最小のオブジェクト（一番左にいるEnemy）
+## 例
+~~~JS
+all(Enemy).mins("x").random()  //すべてのEnemyオブジェクトにおける，xの値が最小のオブジェクト（一番左にいるEnemy）
 //一番左にいるEnemyが複数の場合，その中からランダムに1つ選ぶ
->>
+~~~

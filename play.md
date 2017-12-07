@@ -1,19 +1,19 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[BaseActor]]
+[BaseActor](BaseActor)
 
-*playメソッド
+# playメソッド
 
 音楽の演奏または停止を行います．
 
-**書式
+## 書式
 
-<<code
+~~~JS
 play(mml1, mml2, ...)
->>
+~~~
 
 mml に，音楽を演奏するための文字列を指定します．
-書き方は，[[timbre.jsのMML>http://mohayonao.github.io/timbre.js/ja/mml.html]]
+書き方は，[timbre.jsのMML](http://mohayonao.github.io/timbre.js/ja/mml.html)
 を参照してください．
 
 playメソッドを連続して実行すると，
@@ -22,60 +22,62 @@ playメソッドを連続して実行すると，
 
 例：
 
-<<code
+~~~JS
 // ドレミとミファソの和音を演奏し，それが終わったら
 play("cde","efg");
 // ミレドとソファミの和音を演奏する
 play("edc","gfe");
->>
+~~~
 
-**音楽の停止
+## 音楽の停止
 
 自分が鳴らしている音楽を止めるには次のようにします．
 
-<<code
+~~~JS
 play().stop()
->>
+~~~
 
-あるいは，[[die]]メソッドを呼び出すと停止します．
+あるいは，[die](die)メソッドを呼び出すと停止します．
 
 注意：音楽は，それぞれのオブジェクトが独立に鳴らすことができます．
 そのため，音楽を鳴らしているオブジェクトを指定して止める必要があります．
-例えば，自分以外のオブジェクト[[@cfrag a]]が演奏中であれば，次のようにします．
+例えば，自分以外のオブジェクト`a`が演奏中であれば，次のようにします．
 
-<<code
+~~~JS
 a.play().stop()
->>
+~~~
 あるいは
-<<code
+~~~JS
 a.die()
->>
+~~~
 
-**演奏時間の取得
+## 演奏時間の取得
 
 演奏開始からの経過時間を取得するには，次のcurrentTimeメソッドを使います．
-<<code
+~~~JS
 c.play().currentTime()
->>
+~~~
 ここで，cは演奏中のオブジェクトを指します．
 
 例：
-<<code BGMObj
+BGMObj
+~~~JS
 while (true) {
     play("cdefgfedc");
 }
->>
-<<code CurTimeDisp
+~~~
+CurTimeDisp
+~~~JS
 c=new BGMObj;
 while (true) {
     print(c.play().currentTime());
     update();
 }
->>
+~~~
 
 
-**参照
+## 参照
 
-[[playSE]] 　[[用途別リファレンス]]
+[playSE](playSE) 　[用途別リファレンス](用途別リファレンス)
 
-
+

@@ -1,17 +1,17 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[waitmode]]
+[waitmode](waitmode)
 
-*スレッド
+# スレッド
 
-[[待機可能モード>waitmode]]で実行されている場合、現在の実行状態を格納しているオブジェクトです。
+現在の実行状態を格納しているオブジェクトです。
+[待機可能モード](waitmode)で実行されている場合、`_thread` で取得できます．
 
 次のメソッドが用意されています
 
--killメソッド
---このスレッドの実行を終了させます。
+- killメソッド
+  - このスレッドの実行を終了させます。
 
-*参照
--[[parallel]]
--[[waitFor]]
-.
+# 参照
+- [parallel](parallel)
+- [waitFor](waitFor)

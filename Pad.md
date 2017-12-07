@@ -1,23 +1,23 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[api]]
-*Padクラス
+[api](api)
+# Padクラス
 
-パッドのクラスです．
+スマートフォン用のバーチャルパッドのクラスです．
 
 newでパッドを表示することができます．表示させた時の画面サイズに準拠して画面下部に自動的に表示されます．
 
 
-例： 
-<<code
+例：
+~~~JS
 pad=new Pad();
->>
+~~~
 
-*メソッド
+# メソッド
 
--[[getUp]]
--[[getDown]]
--[[getLeft]]
--[[getRight]]
--[[getButton]]
-
+- [getUp](getUp)
+- [getDown](getDown)
+- [getLeft](getLeft)
+- [getRight](getRight)
+- [getButton](getButton)
+

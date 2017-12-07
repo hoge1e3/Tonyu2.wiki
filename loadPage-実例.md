@@ -1,15 +1,16 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[用途別リファレンス]]
+[用途別リファレンス](用途別リファレンス)
 
-*場面の切り替え(loadPage)
+# 場面の切り替え(loadPage)
 
-[[loadPage]]はそれまで動いていたオブジェクトをすべて消して、新しいページを読み込む命令です。
+[loadPage](loadPage)はそれまで動いていたオブジェクトをすべて消して、新しいページを読み込む命令です。
 
--上の二つの命令は、オブジェクトを左クリックすることでPage1からPage2に、又はPage2からPage1行くものです。
+- 上の二つの命令は、オブジェクトを左クリックすることでPage1からPage2に、又はPage2からPage1行くものです。
 
 
-<<code Page1
+Page1
+~~~JS
 x=100;
 y=100;
 new Label{x:200,y:10,text:"Page1"};
@@ -21,9 +22,10 @@ while(true){
     }
     update();
 }
->>
+~~~
 
-<<code Page2
+Page2
+~~~JS
 x=200;
 y=200;
 new Label{x:200,y:10,text:"Page2"};
@@ -35,6 +37,4 @@ while(true){
     }
     update();
 }
->>
-
-
+~~~

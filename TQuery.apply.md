@@ -1,24 +1,24 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[TQuery]]
+[TQuery](TQuery)
 
-*TQuery.applyメソッド
+# TQuery.applyメソッド
 
 このTQueryオブジェクトが指すすべてのActorに対して，指定されたメソッドを呼びます．
 
-**書式
+## 書式
 
-<<code
+~~~JS
 t.apply(name, args)
->>
+~~~
 
 すべてのActorについて，
-[[@arg name]]で指定されたをメソッドを，配列[[@arg args]]で指定された引数を渡して呼び出します．
+*name*で指定されたをメソッドを，配列*args*で指定された引数を渡して呼び出します．
 
-**戻り値
+## 戻り値
 
-一番最後にメソッドが呼び出されたActorに対するメソッドの戻り値．メソッドが呼ばれたActorがなければ[[@cfrag undefined]]．
-
-
+一番最後にメソッドが呼び出されたActorに対するメソッドの戻り値．メソッドが呼ばれたActorがなければ`undefined`．
 
 
+
+

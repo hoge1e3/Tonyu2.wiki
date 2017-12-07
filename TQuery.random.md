@@ -1,19 +1,19 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[TQuery]]
+[TQuery](TQuery)
 
-*TQuery.randomメソッド
+# TQuery.randomメソッド
 
 このTQueryオブジェクトに格納されているオブジェクトのうちどれか1つをランダムに返します．
 
-*書式
-<<code
+# 書式
+~~~JS
 t.random()
->>
+~~~
 
-*戻り値
+# 戻り値
 
-[[@cfrag t]] に格納されているオブジェクトのうちランダムに選ばれたオブジェクト．
-[[@cfrag t]]が何も格納していない場合は[[@cfrag null]]
+`t` に格納されているオブジェクトのうちランダムに選ばれたオブジェクト．
+`t`が何も格納していない場合は`null`
 
 .

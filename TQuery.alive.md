@@ -1,18 +1,18 @@
-<!-- Converted from Tonyu2 non-md document -->
+<!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[[TQuery]]
+[TQuery](TQuery)
 
-* TQuery.alive メソッド
+#  TQuery.alive メソッド
 
-このTQueryオブジェクトが格納しているActorのうち，生きている（[[die]]メソッドが1回も呼ばれていない）ものだけを格納した新しいTQueryオブジェクトを返します．
+このTQueryオブジェクトが格納しているActorのうち，生きている（[die](die)メソッドが1回も呼ばれていない）ものだけを格納した新しいTQueryオブジェクトを返します．
 
-**書式
+## 書式
 
-<<code
+~~~JS
 t.alive()
->>
+~~~
 
-**戻り値
+## 戻り値
 
 このTQueryオブジェクトが格納しているActorのうち，生きているものだけを格納した新しいTQueryオブジェクト
-
+
