@@ -4,7 +4,7 @@
 
 # $InputDevice.defaultLayer
 
-[$touches]($touches)および、[$mouseX, $mouseY]($mouseX,-$mouseY)の座標系を指定します。
+[$touches]($touches)および、[$mouseX, $mouseY]($mouseX,$mouseY)の座標系を指定します。
 
 デフォルトでは$Screen（$Screenの左上が(0,0)、右下が($screenWidth, $screenHeight)）になっています。
 
