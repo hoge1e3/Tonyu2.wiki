@@ -74,53 +74,50 @@ x,y,pの値をフィールドに書き込みます
 
 #  メソッド
 
-入力
-- [getkey](getkey)
-- [findTouch](findTouch)
-動作制御
-- [update](update)
-- [updateEx](updateEx)
-- [onUpdate](onUpdate)
-- [die](die)
-- [isDead](isDead)
-- [parallel](parallel)
-- [asyncResult](asyncResult)
-- [runAsync](runAsync)
-- [waitFor](waitFor)
-衝突判定
-- [crashTo](crashTo)
-- [crashTo1](crashTo1)
-- [allCrash](allCrash)
-- [all](all)
-- [getCrashRect](getCrashRect)
-- [within](within)
-- [allWithin](allWithin)
-
-表示
-- [hide](hide)
-- [show](show)
-- [draw](draw)
-- [print](print)
-- [color](color)
-- [drawLine](drawLine)
-- [drawText](drawText)
-音声
-- [play](play)
-- [playSE](playSE)
-数学関数
-- [rnd](rnd)
-- [rndFloat](rndFloat)
-- [MathMod](MathMod)モジュールクラスがもつメソッド
-[イベント](EventMod)
-- [on](on)
-- [waitEvent](waitEvent)
-- [sendEvent](sendEvent)
-- [registerEventHandler](registerEventHandler)
-その他
-- [loadPage](loadPage)
-- [file](file)
-- [extend](extend)
-- [appear](appear)
-- [screenOut](screenOut)
-
-.
+- 入力
+  - [getkey](getkey)
+  - [findTouch](findTouch)
+- 動作制御
+  - [update](update)
+  - [updateEx](updateEx)
+  - [onUpdate](onUpdate)
+  - [die](die)
+  - [isDead](isDead)
+  - [parallel](parallel)
+  - [asyncResult](asyncResult)
+  - [runAsync](runAsync)
+  - [waitFor](waitFor)
+- 衝突判定
+  - [crashTo](crashTo)
+  - [crashTo1](crashTo1)
+  - [allCrash](allCrash)
+  - [all](all)
+  - [getCrashRect](getCrashRect)
+  - [within](within)
+  - [allWithin](allWithin)
+- 表示
+  - [hide](hide)
+  - [show](show)
+  - [draw](draw)
+  - [print](print)
+  - [color](color)
+  - [drawLine](drawLine)
+  - [drawText](drawText)
+- 音声
+  - [play](play)
+  - [playSE](playSE)
+- 数学関数
+  - [rnd](rnd)
+  - [rndFloat](rndFloat)
+  - [MathMod](MathMod)モジュールクラスがもつメソッド
+- [イベント](EventMod)
+  - [on](on)
+  - [waitEvent](waitEvent)
+  - [sendEvent](sendEvent)
+  - [registerEventHandler](registerEventHandler)
+- その他
+  - [loadPage](loadPage)
+  - [file](file)
+  - [extend](extend)
+  - [appear](appear)
+  - [screenOut](screenOut)
