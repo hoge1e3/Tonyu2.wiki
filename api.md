@@ -52,7 +52,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 
 - [$Boot](Boot)
 - [$Screen](ScaledCanvas)
-- [$mouseX, $mouseY]($mouseX, $mouseY)
+- [$mouseX,$mouseY]($mouseX,$mouseY)
 - [$touches]($touches)
 - [$screenWidth,$screenHeight]($screenWidth,$screenHeight)
 - [$sound](T2MediaPlayer)
