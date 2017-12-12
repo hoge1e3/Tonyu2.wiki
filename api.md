@@ -16,6 +16,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [MathMod](MathMod)
 - [Button](Button)
 - [Label](Label)
+- [Vec3](Vec3)
 
 ## 物理運動
 - [BodyActor](BodyActor)
@@ -25,6 +26,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [Screen](ScaledCanvas)
 - [Sprites](Sprites)
 - [Panel](Panel)
+- [Color](Color)
 
 ## ユーザインタフェース
 - [Pad](Pad)
