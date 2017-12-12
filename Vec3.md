@@ -14,9 +14,9 @@ new Vec3(x,y,z)
 ~~~JS
 new Vec3View(target, keys)
 ~~~
-- オブジェクトtarget の3つのフィールドをx,y,zを要素としてVec3Viewオブジェクトを作成します．
+- オブジェクト*target* の3つのフィールドをx,y,zを要素としてVec3Viewオブジェクトを作成します．
   - *keys* にはx,y,z要素となるフィールド名を {x:*x_key*, y:*y_key*,z:*z_key*}という形式で渡します．
-    - *x_key*, y:*y_key*,z:*z_key*はそれぞれx,y,z成分をあらわすフィールド名です
+    - *x_key*, *y_key*, *z_key*はそれぞれx,y,z成分をあらわす，*target*オブジェクトのフィールド名です
     - *keys*を省略すると `{x:"x",y:"y",z:"z"}` です．
   - Vec3ViewオブジェクトはVec3オブジェクトと同様に操作できます．
   - Vec3Viewオブジェクトに対して変更を行うとtargetオブジェクトの該当フィールドが変更されます．
