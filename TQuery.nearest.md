@@ -17,7 +17,7 @@ t.nearest(x,y)
 ## 書式2
 
 ~~~JS
-t.nearest(obj,d)
+t.nearest(obj)
 ~~~
 
 オブジェクト `obj` からの距離がもっとも近いオブジェクトを返します
@@ -27,7 +27,7 @@ t.nearest(obj,d)
 
 
 ~~~JS
-t.nearest(d)
+t.nearest()
 ~~~
 
 `t`を作成したオブジェクト([all](all)などが呼び出されたオブジェクト)からの距離がもっとも近いものを返します
@@ -46,5 +46,5 @@ t.nearest(d)
 
 もっとも近いオブジェクトが複数ある場合で，その中からランダムに1つ選ぶ場合は次のようにします
 ~~~JS
-t.nearests(d).random()
+t.nearests().random()
 ~~~
