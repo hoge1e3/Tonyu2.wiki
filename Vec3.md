@@ -16,7 +16,8 @@ new Vec3View(target, keys)
 ~~~
 - オブジェクトtarget の3つのフィールドをx,y,zを要素としてVec3Viewオブジェクトを作成します．
   - *keys* にはx,y,z要素となるフィールド名を {x:*x_key*, y:*y_key*,z:*z_key*}という形式で渡します．
-    - 省略すると `{x:"x",y:"y",z:"z"}` です．
+    - *x_key*, y:*y_key*,z:*z_key*はそれぞれx,y,z成分をあらわすフィールド名です
+    - *keys*を省略すると `{x:"x",y:"y",z:"z"}` です．
   - Vec3ViewオブジェクトはVec3オブジェクトと同様に操作できます．
   - Vec3Viewオブジェクトに対して変更を行うとtargetオブジェクトの該当フィールドが変更されます．
   - [BaseActorオブジェクト](BaseActor)のpositionフィールドはそのBaseActorオブジェクトのx,y,zを変更できるVec3Viewオブジェクトとして自動的に初期化されます．
@@ -77,3 +78,7 @@ new Vec3View(target, keys)
 - rotateX(deg, axis)
     - このベクトルをaxisを軸にdeg度破壊的に回転させ，このベクトルを返します．
     - axisを省略すると(0,0,1)になり，x,y成分の回転を行います
+- set(x,y,z)
+    - このベクトルに(x,y,z)の内容を破壊的にコピーします．
+- set(v)
+    - このベクトルにvの内容を破壊的にコピーします．

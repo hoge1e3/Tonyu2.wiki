@@ -10,7 +10,7 @@
 panel.setFillStyle(color)
 ~~~
 
-*color*は，色をあらわす文字列（HTMLの色指定方法に準ずる）を指定します．
+*color*は，色をあらわす文字列（HTMLの色指定方法に準ずる）または[Color](Color)オブジェクトを指定します．
 
 なお，fillStyle に代入することでも同じ動作になります．
 

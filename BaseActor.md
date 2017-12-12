@@ -46,7 +46,7 @@ x,y,pの値をフィールドに書き込みます
 - text : 表示される文字
 - size : 文字の大きさ
 - align: "center" "left" "right"のいずれかを指定します．xの値であらわされる横位置がそれぞれ文字の中央，左端，右端になるように表示します．
-- fillStyle : 文字の色(JavascriptのCanvasにおけるfillStyleと同じ書式です）．
+- fillStyle : 文字の色を表す文字列(JavascriptのCanvasにおけるfillStyleと同じ書式）．または[Color](Color)オブジェクト．
 
 ## 「図形」におけるフィールド
 
