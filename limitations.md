@@ -1,3 +1,5 @@
+[APIリファレンス](api)
+
 # 無限ループストップ対策
 
 - $Boot.newLimit
