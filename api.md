@@ -61,5 +61,6 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [$WebPage]($WebPage)
 - [$Navigator]($Navigator)
 - [$imageList]($imageList)
+- [無限ループストップに関する設定](limitations)
 
 標準クラスの具体的な使い方は、[用途別リファレンス](用途別リファレンス)を参照してください。
