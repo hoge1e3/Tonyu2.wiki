@@ -12,11 +12,6 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [Actor](Actor)
 - [BaseActor](BaseActor)
 - [Boot](Boot)
-- [TQuery](TQuery)
-- [MathMod](MathMod)
-- [Button](Button)
-- [Label](Label)
-- [Vec3](Vec3)
 
 ## 物理運動
 - [BodyActor](BodyActor)
@@ -29,6 +24,8 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [Color](Color)
 
 ## ユーザインタフェース
+- [Button](Button)
+- [Label](Label)
 - [Pad](Pad)
 - [APad](APad)
 
@@ -38,6 +35,11 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 ## イベント
 - [EventHandler](EventHandler)
 - [EventMod](EventMod)
+
+## ユーティリティ
+- [TQuery](TQuery)
+- [MathMod](MathMod)
+- [Vec3](Vec3)
 
 ## [Tonyu1互換クラス](t1compats)
 
