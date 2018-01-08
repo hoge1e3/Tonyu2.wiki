@@ -68,3 +68,7 @@ while(y<$screenHeight) {
     update();
 }
 ~~~
+
+# 例3 - プログラムで生成した画像を追加する
+
+[Panel.addPatternメソッド](Panel.addPattern)を参照．
