@@ -36,10 +36,11 @@ apad=new APad{x=100,y=100};
 - `keySpeed`  キーボードで操作したときの倒れる速度(0から1まで)．省略すると0.3
 - `leftKey`, `rightKey`, `upKey`, `downKey`  キーボードで操作するときに使用する上下左右のキー名（[getkey](getkey)の引数と同じ文字列）．省略すると矢印キー．
 - `keys`  キーボードで操作するときに使用する上下左右のキー名を属性 `left` `right` `up`  `down` をもつオブジェクトで指定．
-  - `{leftKey:L, rightKey:R, upKey:U, downKey:D} と `{ keys:{left:L,right:R,up:U, down:D}}`は等価
+  - `{leftKey:L, rightKey:R, upKey:U, downKey:D}` と `{ keys:{left:L, right:R, up:U, down:D}}` は等価
 - `touchRadius`  タッチが反応する距離（パッドを中心とした半径*touchRadius*までの範囲で反応）．
   - 省略すると画面のどこをタッチしても反応します．
   - ボタンなど，他のクリック可能なものがある場合は距離を指定することをおすすめします．
+- `auto`  trueにすると，ユーザからの操作を禁止し，`vx`，`vy`をプログラムで書き換えることでパッドを動かすモードになります．主にCOMプレイヤーの動作を作るときに使います
 
 ※色には文字列または[Color](Color)オブジェクトを指定します．
 
