@@ -48,6 +48,7 @@ panel=new Panel();
 - [save](Panel.save)
 - [load](Panel.load)
 - [addPattern](Panel.addPattern)
+- [convert](Panel.convert)
 - getImageData, putImageData
   - このパネルで使用されているCanvasオブジェクトのcontextの同名メソッドと同じ動作をします．
 

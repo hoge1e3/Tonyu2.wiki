@@ -33,5 +33,6 @@ panel.fillRect(10,20,30,30);//★3
 ![panel.png](https://raw.githubusercontent.com/hoge1e3/Tonyu2/master/fs/Tonyu/doc/images/panel.png)
 
 - パネルの座標系は，[fillRect](fillRect),[fillCircle](fillCircle),[copy](Panel.copy)などの各メソッドで描画位置を指定するのに用いられます
+- パネルの座標系と画面の座標系間で変換を行うには[Panel.convert](Panel.convert)メソッドを使います．
 
 .
