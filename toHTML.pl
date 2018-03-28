@@ -1,23 +1,39 @@
+use strict;
+sub mod {
+    my $f=shift;
+    my @r=stat($f);
+    return $r[9];
+}
 
-@mds=glob("*.md");
-for $md (@mds) {
-    $html=$md;
+my @mds=glob("*.md");
+my @htmls=();
+for my $md (@mds) {
+    my $html=$md;
     $html=~s/\.md$/.html/;
     $html="html/$html";
-    system "markdown \"$md\" > \"$html\" \n";
-    $c++;
+    my $mdm=&mod($md);
+    my $htmlm=&mod($html);
+    #print "$md($mdm) $html($htmlm)\n";
+    if ($mdm>$htmlm) {
+        my $cmd="markdown \"$md\" > \"$html\" \n";
+        print $cmd;
+        system $cmd;
+        push @htmls,$html;
+    }
+    #$c++;
     #last if ($c>10);
 }
 
 #exit;
 
-@htmls=glob("html/*.html");
-for $html (@htmls) {
-    @buf=();
+#@htmls=glob("html/*.html");
+for my $html (@htmls) {
+    print "process $html\n";
+    my @buf=();
     open IN,$html;
     push @buf,$_ while(<IN>);
     close IN;
-    $con=join "",@buf;
+    my $con=join "",@buf;
     $con=~s/&lt;!--/<!--/g;
     $con=~s/--&gt;/-->/g;
     open OUT,">$html";
