@@ -23,14 +23,15 @@ getkey(code)
 - `"right"`,`"left"`,`"down"`,`"up"` : 矢印キー
 - `"space"`: スペースキー
 - `"0"`～`"9"`, `"A"`～`"Z"`, `"a"`～`"z"`: それぞれの英数字キー
-- `"mouseleft"`, `"moueright"`: マウスの左右ボタン
+- `"mouseleft"`, `"moueright"`, `"mousewheel"`: マウスの左右ボタン，ホイールボタン
 - `"shift"`, `"ctrl"`, `"alt"`, `"enter"` : それぞれ対応するキー
 
 # キーコード一覧
 ~~~JS
 left: 37 , up:38 , right: 39, down:40,
 space:32, enter:13, shift:16, ctrl:17, alt:18,
-A-Z: 65-90,  0-9: 48-57,  mouseleft: 1
+A-Z: 65-90,  0-9: 48-57,  mouseleft: 1, mouseright:2,
+mousewheel: 4
 ~~~
 
 例：
