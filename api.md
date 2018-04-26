@@ -41,6 +41,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [TQuery](TQuery)
 - [MathMod](MathMod)
 - [Vec3](Vec3)
+- [Matrix](Matrix)
 
 ## [Tonyu1互換クラス](t1compats)
 

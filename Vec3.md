@@ -20,7 +20,7 @@ new Vec3View(target, keys)
     - *keys*を省略すると `{x:"x",y:"y",z:"z"}` です．
   - Vec3ViewオブジェクトはVec3オブジェクトと同様に操作できます．
   - Vec3Viewオブジェクトに対して変更を行うとtargetオブジェクトの該当フィールドが変更されます．
-  - [BaseActorオブジェクト](BaseActor)のpositionフィールドはそのBaseActorオブジェクトのx,y,zを変更できるVec3Viewオブジェクトとして自動的に初期化されます．
+  - [BaseActorオブジェクト](BaseActor)の`position`フィールドはそのBaseActorオブジェクトのx,y,zを変更できるVec3Viewオブジェクトとして自動的に初期化されます．
 
 ## プロパティ
 
