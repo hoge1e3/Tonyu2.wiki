@@ -9,6 +9,6 @@
 - `$imageList[p]` で，p番目のキャラクタの情報を取得します
   - `$imageList[p].width`  :  キャラクタの幅
   - `$imageList[p].height`  :  キャラクタの高さ
-  - `$imageList[p].image` : このキャラクタを定義しているImage要素またはCanvas要素
-  - `$imageList[p].x` : このキャラクタのImage要素内の左上の位置（横）
-  - `$imageList[p].y` : このキャラクタのImage要素内の左上の位置（縦）
+  - `$imageList[p].image` : このキャラクタを定義している要素（ImageまたはCanvas）
+  - `$imageList[p].x` : このキャラクタの要素内の左上の位置（横）
+  - `$imageList[p].y` : このキャラクタの要素内の左上の位置（縦）
