@@ -38,9 +38,9 @@ on("die") \{
 
 例：
 ~~~
-r=on("interval",interval);
-updateEx(60);
-r.remove();
+r=on("crashTo",Enemy,die); //Enemyに当たったら消えるようにする
+updateEx(60);//が，60フレーム経過した後は...
+r.remove();// Enemyに当たっても消えないようになる
 ~~~
 
 ## 実行モードについて
