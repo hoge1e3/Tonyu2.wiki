@@ -23,6 +23,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [Panel](Panel)
 - [Color](Color)
 - [FadeEffect](FadeEffect)
+- [GIFWriter](GIFWriter)
 
 ## ユーザインタフェース
 - [Button](Button)
