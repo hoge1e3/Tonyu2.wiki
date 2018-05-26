@@ -11,7 +11,7 @@
 ## 書式
 
 ~~~JS
-runAsync \(success,error) {
+runPromise \(success,error) {
     処理
 };
 ~~~
