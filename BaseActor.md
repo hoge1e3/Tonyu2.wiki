@@ -88,6 +88,7 @@ x,y,pの値をフィールドに書き込みます
   - [parallel](parallel)
   - [asyncResult](asyncResult)
   - [runAsync](runAsync)
+  - [runPromise](runPromise)
   - [waitFor](waitFor)
 - 衝突判定
   - [crashTo](crashTo)
