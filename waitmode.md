@@ -83,6 +83,8 @@ nowait \method2() {
 - [updateEx](updateEx)
 - [waitEvent](waitEvent)
 - [waitFor](waitFor)
+- [runAsync](runAsync)
+- [runPromise](runPromise)
 
 
 
