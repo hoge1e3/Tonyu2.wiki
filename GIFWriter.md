@@ -45,7 +45,7 @@ paramには，次の値をもつオブジェクトを渡します．
 
 ## 注意
 
-- save, download, encode1, encodeAllの各メソッドは，呼び出しが完了してもそれぞれの動作は完了しません．動作の完了を待つには[waitFor](waitFor)を利用してください．
+- save, download の各メソッドは，呼び出しが完了してもそれぞれの動作は完了しません．動作の完了を待つには[waitFor](waitFor)を利用してください．
 
 例：
 ~~~JS
