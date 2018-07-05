@@ -24,6 +24,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [Color](Color)
 - [FadeEffect](FadeEffect)
 - [GIFWriter](GIFWriter)
+- [ActorSprite](ActorSprite)
 
 ## ユーザインタフェース
 - [Button](Button)

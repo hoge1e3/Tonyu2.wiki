@@ -10,6 +10,10 @@
 からなります。これらの3つのレイヤーは独立して [スクロール](Screen.scrollTo)
 （平行移動・回転・伸縮）が可能です
 
+## フィールド
+
+- clearBG  背景を透過色で消去したい場合は`true`を指定します．[setBGColor](setBGColor)も参照してください．
+
 ## メソッド
 
 - [resize](resize)

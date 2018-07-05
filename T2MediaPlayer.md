@@ -49,6 +49,8 @@
   - BGMを一時停止します
 - [resumeBGM](T2MediaPlayer.resumeBGM)
   - 一時停止したBGMを再び再生します
+- stopAllSE
+  - 現在鳴っている効果音をすべて停止します
 - setBGMVolume(vol)
   - BGMの音量を設定します。範囲(0-128-∞)
     - 0：消音
@@ -63,7 +65,7 @@
 - getPlayingBGMName()
   - 再生中のBGMの名前を取得します（"$se_bgm1"のように文字列が返ります）
 - getCurrentTime()
-  - T2MediaPlayerが生成されからの時間を返します（単位：秒）．なお，再度実行された場合でもリセットされないことがあります．
+  - T2MediaPlayerが生成されてからの時間を返します（単位：秒）．なお，再度実行された場合でもリセットされないことがあります．
 
 ## [T2MediaPlayerクラスの詳細→](T2MediaPlayer_detail)
 
