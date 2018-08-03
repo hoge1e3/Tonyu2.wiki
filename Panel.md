@@ -33,7 +33,7 @@ panel=new Panel();
 - context
   - Canvasオブジェクトのコンテキストに直接アクセスします．（パネルはHTML5のCanvasオブジェクトで実装しています．）
 - imageSmoothingEnabled
-  - 描画したイメージにぼかし効果を入れる場合は `true` を指定します．規定値はグローバル変数`$imageSmoothingDisabled` の否定になります．バージョン2018-0705以降，作成されるプロジェクトでは`$imageSmoothingDisabled`の値は`true`になります（つまりデフォルトではぼかし効果は入りません）
+  - 描画したイメージにぼかし効果を入れる場合は `true` を指定します．規定値はグローバル変数`$imageSmoothingDisabled` の否定になります．バージョン2018-0708以降，作成されるプロジェクトでは`$imageSmoothingDisabled`の値は`true`になります（つまりデフォルトではぼかし効果は入りません）
 - その他，[BaseActor](BaseActor)クラスのフィールドも利用できます．
 
 # メソッド
