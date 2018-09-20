@@ -10,6 +10,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 
 ## 基本クラス
 - [Actor](Actor)
+- [Actor3D](Actor3D)
 - [BaseActor](BaseActor)
 - [Boot](Boot)
 
@@ -17,8 +18,10 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [BodyActor](BodyActor)
 
 ## グラフィックス
+
 - [Map](Map)
 - [Screen](ScaledCanvas)
+- [Camera3D](Camera3D)
 - [Sprites](Sprites)
 - [Panel](Panel)
 - [Color](Color)
@@ -60,6 +63,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 
 - [$Boot](Boot)
 - [$Screen](ScaledCanvas)
+- [$camera3D](Camera3D)
 - [$mouseX,$mouseY]($mouseX,$mouseY)
 - [$touches]($touches)
 - [$screenWidth,$screenHeight]($screenWidth,$screenHeight)
