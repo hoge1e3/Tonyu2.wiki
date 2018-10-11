@@ -67,11 +67,20 @@ for my $md (@mds) {
     my $name=$md;
     $name=~s/\.md$//;
     $name=decode("Shift_JIS",$name);
+    my $bls=0;
     for my $n (keys %{$backlink{$name}}) {
         if (!$fwdlink{$name}->{$n}) {
             my $ca=$name2title{$n};
             &out("add new link  $name -> [$ca]($n)\n");
+            if ($bls==0) { $c.="\n# Backlink\n\n";}
+            $bls++;
+            $c.="- [$ca]($n)\n";
         }
+    }
+    if ($bls) {
+        open OUT, ">", "bled-$md";
+        print OUT encode("UTF-8",$c);
+        close OUT;
     }
 }
 
