@@ -14,3 +14,7 @@
 $Boot.useRAF=true;
 ~~~
 .
+
+# Backlink
+
+- [setFrameRateメソッド](setFrameRate)

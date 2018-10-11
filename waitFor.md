@@ -50,3 +50,9 @@ try {
 ~~~
 
 .
+
+# Backlink
+
+- [runAsyncメソッド](runAsync)
+- [GIFWriterクラス](GIFWriter)
+- [asyncResultメソッド](asyncResult)

@@ -32,3 +32,10 @@ allCrash(Class)
     // そのオブジェクトを消す
     allCrash(Target).die();
 ~~~
+
+# Backlink
+
+- [withinメソッド](within)
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)
+- [crashToメソッド](crashTo)
+- [getCrashRect](getCrashRect)

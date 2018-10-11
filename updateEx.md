@@ -19,3 +19,8 @@ updateEx(n);
 このメソッドは待機系メソッドです．待機不能モードでは何も動作を行いません．（詳細は[動作モード](waitmode)を参照してください）
 
 [実例](UpdateEx-実例)
+
+# Backlink
+
+- [onUpdate - 例](onUpdate-実例)
+- [onUpdateメソッド](onUpdate)

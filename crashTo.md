@@ -39,3 +39,9 @@ if (crashTo($player)) {
 - [allCrash](allCrash)
 - [getCrashRect](getCrashRect)
 - [例： 敵に当たったらプレイヤーを消す](当たり判定で敵に当たったらプレイヤーを消す)
+
+# Backlink
+
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)
+- [Actorが処理できるイベントの種類一覧](eventTypes)
+- [当たり判定で当たったオブジェクトを消す](当たり判定で当たったオブジェクトを消す)

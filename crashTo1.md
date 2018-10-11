@@ -13,3 +13,7 @@ crashTo1(obj)
 ~~~
 
 このオブジェクトが*obj*と衝突していれば`true`，そうでなければ`false`を返します．
+
+# Backlink
+
+- [getCrashRect](getCrashRect)

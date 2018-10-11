@@ -45,3 +45,9 @@ try {
     print(e.args[0].statusText);
 }
 ~~~
+
+# Backlink
+
+- [runPromiseメソッド](runPromise)
+- [asyncResultメソッド](asyncResult)
+- [動作モード](waitmode)

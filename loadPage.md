@@ -45,3 +45,7 @@ while(true) {
 
 - [場面の切り替え](loadPage-実例)
 - [リトライする](リトライする)
+
+# Backlink
+
+- [FadeEffectクラス](FadeEffect)

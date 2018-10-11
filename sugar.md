@@ -57,3 +57,7 @@ sh.cp("src.txt","dst.txt") {v:true};
 
 `{x:0,y:0}` の代わりに `{x=0,y=0}`と記述できます．
 
+
+# Backlink
+
+- [クラス定義](classDef)

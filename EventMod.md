@@ -11,3 +11,8 @@
 - [registerEventHandler](registerEventHandler)
 
 .
+
+# Backlink
+
+- [EventHandlerクラス](EventHandler)
+- [標準クラス](api)

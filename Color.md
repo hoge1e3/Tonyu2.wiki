@@ -68,3 +68,12 @@ new Color(imageData, x, y);
 - distHSLA(c)
     - 他のColorオブジェクト*c*との距離をHSL値と透明度を用いて計算します．
     - 距離の範囲は0から1までです．
+
+# Backlink
+
+- [replaceColorメソッド](Panel.replaceColor)
+- [APadクラス](APad)
+- [$Screen.setBGColor メソッド](setBGColor)
+- [setFillStyleメソッド](setFillStyle)
+- [BaseActor](BaseActor)
+- [Buttonクラス](Button)

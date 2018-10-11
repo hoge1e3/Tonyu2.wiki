@@ -28,3 +28,7 @@ drawメソッドをオーバーライドすると，オブジェクトの表示�
 }
 ~~~
 
+
+# Backlink
+
+- [ActorSprite](ActorSprite)

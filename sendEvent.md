@@ -33,3 +33,7 @@ receiver.sendEvent("foo","hello");
 
 
 .
+
+# Backlink
+
+- [registerEventHandlerメソッド](registerEventHandler)

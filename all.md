@@ -24,3 +24,11 @@ all(Class)
 - [敵が全滅したかどうか調べる](all-実例)
 - [出現するオブジェクトの個数を制限する](出現するオブジェクトの個数を制限する)
 .
+
+# Backlink
+
+- [TQuery.within](TQuery.within)
+- [TQuery.nearest メソッド](TQuery.nearest)
+- [TQuery.withins](TQuery.withins)
+- [すべてのオブジェクトを消す](すべてのオブジェクトを消す)
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)

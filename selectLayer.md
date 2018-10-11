@@ -14,3 +14,8 @@ $Screen.selectLayer(layer);
 - *layer*には、`$frontLayer`、`$mainLayer`、`$backLayer`のいずれかを指定します。
 
 .
+
+# Backlink
+
+- [Screenクラス](ScaledCanvas)
+- [座標系とレイヤー](座標系とレイヤー)

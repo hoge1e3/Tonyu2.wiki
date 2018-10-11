@@ -31,3 +31,7 @@ new Class(params)
 ~~~JS
 appear(o)
 ~~~
+
+# Backlink
+
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)

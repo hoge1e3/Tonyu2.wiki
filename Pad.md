@@ -21,3 +21,8 @@ pad=new Pad();
 - [getRight](getRight)
 - [getButton](getButton)
 
+
+# Backlink
+
+- [上下左右に移動させる](上下左右に移動させる)
+- [オブジェクトを動かす](オブジェクトを動かす)

@@ -19,3 +19,8 @@ registerEventHandler(eventType, handler)
   - handler.target がこのオブジェクト自身を指します
 
 
+
+# Backlink
+
+- [BaseActor](BaseActor)
+- [Actorが処理できるイベントの種類一覧](eventTypes)

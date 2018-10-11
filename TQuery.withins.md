@@ -33,3 +33,7 @@ t.withins(d)
 `t`を作成したオブジェクト([all](all)などが呼び出されたオブジェクト)からの距離が`d`以内のものからなる新しいTQueryオブジェクトを返します．
 
 .
+
+# Backlink
+
+- [TQuery.within](TQuery.within)

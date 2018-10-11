@@ -36,3 +36,7 @@ try {
     print("例外が発生しました",e);
 }
 ~~~
+
+# Backlink
+
+- [FS.text メソッド](FS.text)

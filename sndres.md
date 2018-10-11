@@ -13,3 +13,13 @@ $se_xxxxx という名前で追加されます
 
 演奏するのは[$sound](T2MediaPlayer)オブジェクトを用います。
 
+
+# Backlink
+
+- [playBGMメソッド](T2MediaPlayer.playBGM)
+- [stopBGMメソッド](T2MediaPlayer.stopBGM)
+- [T2MediaPlayerクラス（詳細）](T2MediaPlayer_detail)
+- [resumeBGMメソッド](T2MediaPlayer.resumeBGM)
+- [playSEメソッド](T2MediaPlayer.playSE)
+- [pauseBGMメソッド](T2MediaPlayer.pauseBGM)
+- [MP3やMIDIファイルを用いたBGM・効果音の演奏](MP3やMIDIファイルを用いたBGM・効果音の演奏)

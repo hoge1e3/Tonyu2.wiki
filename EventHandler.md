@@ -54,3 +54,7 @@ on("intervalMsec",500) \{
 ~~~
 
 .
+
+# Backlink
+
+- [標準クラス](api)

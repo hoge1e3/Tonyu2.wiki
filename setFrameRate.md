@@ -27,3 +27,9 @@ setFrameRate(fps,frameSkipMax)
 $Boot.setFrameRate(60);
 // FPSを60に設定します
 ~~~
+
+# Backlink
+
+- [フレーム数から経過時間を計算する](フレーム数を計り、そこから時間を計算する)
+- [$defaultFPS]($defaultFPS)
+- [フレーム](frame)

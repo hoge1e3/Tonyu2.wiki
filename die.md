@@ -26,3 +26,17 @@ print("DEAD");//★
 update();//ここで処理が終了
 print("This is never shown.");
 ~~~
+
+# Backlink
+
+- [Buttonクラス](Button)
+- [オブジェクトを消す](オブジェクトを消す)
+- [Actorが処理できるイベントの種類一覧](eventTypes)
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)
+- [自分自身を消す](自分自身を消す)
+- [isDeadメソッド](isDead)
+- [playメソッド](play)
+- [オブジェクトプール](オブジェクトプール)
+- [TQuery.dieメソッド](TQuery.die)
+- [hideメソッド](hide)
+- [TQuery.alive メソッド](TQuery.alive)

@@ -33,3 +33,7 @@ allWithin(Class,d)
     // そのオブジェクトを消す
     allWithin(Target,10).die();
 ~~~
+
+# Backlink
+
+- [withinメソッド](within)

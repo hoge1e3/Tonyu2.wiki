@@ -21,3 +21,7 @@ $Screen.resize(500,300);
 
 
 ※実際の画面（Canvas）の大きさが変わるのではなく，画面内に表示される仮想画面の大きさが変わります．
+
+# Backlink
+
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)

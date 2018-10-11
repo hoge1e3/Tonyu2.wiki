@@ -57,3 +57,9 @@ panel=new Panel();
   - このパネルで使用されているCanvasオブジェクトのcontextの同名メソッドと同じ動作をします．
 
 .
+
+# Backlink
+
+- [Colorクラス](Color)
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)
+- [座標系とレイヤー](座標系とレイヤー)

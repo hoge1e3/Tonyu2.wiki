@@ -27,3 +27,17 @@ BaseActorと同様，mainメソッドの動作を行うよう[スレッド](thre
 
 - [onAppear](onAppear)
   - オブジェクトが画面に現れるときに呼び出されます。このメソッドをオーバーライドして初期化の処理をすることができます。
+
+# Backlink
+
+- [文字に動きをつける](文字に動きをつける)
+- [動作モード](waitmode)
+- [座標系とレイヤー](座標系とレイヤー)
+- [プロジェクト オプション](options)
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)
+- [TQuery](TQuery)
+- [Buttonクラス](Button)
+- [convertメソッド](convert)
+- [クラス定義](classDef)
+- [Labelクラス](Label)
+- [BodyActor](BodyActor)

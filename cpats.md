@@ -72,3 +72,12 @@ while(y<$screenHeight) {
 # 例3 - プログラムで生成した画像を追加する
 
 [Panel.addPatternメソッド](Panel.addPattern)を参照．
+
+# Backlink
+
+- [背景の表示](背景の表示)
+- [実行中にキャラクターのグラフィックを変える](途中でキャラクターのグラフィックを変える)
+- [setメソッド](set)
+- [getメソッド](get)
+- [getAtメソッド](getAt)
+- [マップエディタ](mapEditor)

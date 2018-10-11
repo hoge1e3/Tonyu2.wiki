@@ -34,3 +34,7 @@ while(true){
 参考
 - [特定のオブジェクトだけスクロールの影響を受けないようにする](layer-実例)
 - [スクロールしたときのマウスやタッチの座標について](input_defaultLayer)
+
+# Backlink
+
+- [マップだけをスクロールさせる](mapscrollTo)

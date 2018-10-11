@@ -13,3 +13,7 @@ applyImpulse(fx, fy)
 - fy: 力のy方向
 
 .
+
+# Backlink
+
+- [物理オブジェクトに力を加える](オブジェクトに力を加える)

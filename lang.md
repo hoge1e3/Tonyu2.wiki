@@ -18,3 +18,7 @@ Tonyu2 の言語仕様は，基本的にはJavaScriptの言語仕様に準じま
 
 
 
+
+# Backlink
+
+- [例外](exception)

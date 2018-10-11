@@ -45,3 +45,7 @@ t=waitFor(this.test(10));
 print(t);
 
 ~~~
+
+# Backlink
+
+- [動作モード](waitmode)

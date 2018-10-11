@@ -25,3 +25,7 @@ panel.copy(src,sx,sy,sw,sh,dx,dy,dw,dh);
   - dw,dhを省略すると、コピー元の領域と同じ大きさでコピーします
 
 .
+
+# Backlink
+
+- [パネルの座標系について](panelCoord)

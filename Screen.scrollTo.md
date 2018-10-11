@@ -23,3 +23,7 @@ $Screen.scrollTo(worldX,worldY, scale, rotation)
 [実例](ScreenscrollTo-実例)
 
 .
+
+# Backlink
+
+- [scrollToメソッド](scrollTo)

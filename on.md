@@ -54,3 +54,8 @@ r.remove();// Enemyに当たっても消えないようになる
 
 
 .
+
+# Backlink
+
+- [sendEventメソッド](sendEvent)
+- [registerEventHandlerメソッド](registerEventHandler)

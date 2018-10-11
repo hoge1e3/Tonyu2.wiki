@@ -21,3 +21,10 @@ update();
 このメソッドは待機系メソッドです．待機不能モードでは何も動作を行いません．（詳細は[動作モード](waitmode)を参照してください）．
 
 待機不能モードで呼び出され続けて１秒以上経過した場合，ブラウザが固まるを防ぐために強制終了します．
+
+# Backlink
+
+- [](UpdateEx-実例)
+- [onUpdateメソッド](onUpdate)
+- [onAppearメソッド](onAppear)
+- [onUpdate - 例](onUpdate-実例)

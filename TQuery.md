@@ -50,3 +50,9 @@ for (e of all(Enemy)) {
 
 
 .
+
+# Backlink
+
+- [標準クラス](api)
+- [for(..in..)の動作](forin)
+- [allWithinメソッド](allWithin)

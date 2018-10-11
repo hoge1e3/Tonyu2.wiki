@@ -64,3 +64,8 @@ paramsにはオブジェクトを指定します．paramsの値をフィール�
 - [addRevoluteJoint](addRevoluteJoint)
 - [initBody](initBody)
 .
+
+# Backlink
+
+- [物理オブジェクトが回転したときに見た目は回転しないようにする](物理オブジェクトが回転したときに見た目は回転しないようにする)
+- [onAppearメソッド](physicsParams)

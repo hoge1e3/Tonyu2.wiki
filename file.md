@@ -35,3 +35,10 @@ FSオブジェクトには，次のメソッドが提供されます
 - [copyFrom](FS.copyFrom)
 
 
+
+# Backlink
+
+- [Panel.load メソッド](Panel.load)
+- [Panel.save メソッド](Panel.save)
+- [例外](exception)
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)

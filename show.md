@@ -14,3 +14,7 @@ show(x,y,p)
 
 - x,y,p はそれぞれ同名のフィールドに格納されます．
 
+
+# Backlink
+
+- [hideメソッド](hide)

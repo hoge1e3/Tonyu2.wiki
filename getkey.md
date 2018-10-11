@@ -46,3 +46,11 @@ if (getkey("a")==1) {
 参照
 
 [オブジェクトを動かす](オブジェクトを動かす)
+
+# Backlink
+
+- [Buttonクラス](Button)
+- [上下左右に移動させる](上下左右に移動させる)
+- [Tonyu1 と Tonyu2 の違い](diffTonyu1)
+- [APadクラス](APad)
+- [$touches]($touches)

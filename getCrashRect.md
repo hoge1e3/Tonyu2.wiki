@@ -31,3 +31,7 @@ getCrashRectをオーバーライドすると，当たり判定の大きさを�
    return {x,y,width:5, height:5};
 }
 ~~~
+
+# Backlink
+
+- [withinメソッド](within)

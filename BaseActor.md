@@ -124,3 +124,12 @@ x,y,pの値をフィールドに書き込みます
   - [extend](extend)
   - [appear](appear)
   - [screenOut](screenOut)
+
+# Backlink
+
+- [当たり判定で当たったオブジェクトを消す](当たり判定で当たったオブジェクトを消す)
+- [TQuery](TQuery)
+- [Panelクラス](Panel)
+- [Actor3Dクラス](Actor3D)
+- [ActorSprite](ActorSprite)
+- [Actorが処理できるイベントの種類一覧](eventTypes)
