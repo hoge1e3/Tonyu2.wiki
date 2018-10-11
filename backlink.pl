@@ -10,7 +10,7 @@ sub cont {
     open IN ,$f;
     my @r=<IN>;
     close IN;
-    my $r=join "\n",@r;
+    my $r=join "",@r;
     decode("utf-8",$r);
 }
 my %titles;
@@ -78,7 +78,7 @@ for my $md (@mds) {
         }
     }
     if ($bls) {
-        open OUT, ">", "bled-$md";
+        open OUT, ">", "$md";
         print OUT encode("UTF-8",$c);
         close OUT;
     }
