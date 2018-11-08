@@ -6,7 +6,7 @@
 
 このTQueryオブジェクトが格納しているActorのうち，指定された条件に合うものだけを格納した新しいTQueryオブジェクトを返します．
 
-## 書式
+## 書式1
 
 ~~~JS
 t.find(f)
@@ -15,6 +15,17 @@ t.find(f)
 このTQueryオブジェクトが格納しているActorそれぞれについて，
 第1引数にそのActorを渡して関数*f* を呼び出し，
 `true`相当の値が返されたActorだけを格納した新しいTQueryオブジェクト
+を返します．
+
+## 書式2
+
+~~~JS
+t.find{key1:value1, key2:value2...}
+~~~
+
+このTQueryオブジェクトが格納しているActorそれぞれについて，
+key*n*がvalue*n*に等しいようなActorだけを格納した新しいTQueryオブジェクト
+を返します．
 
 
 

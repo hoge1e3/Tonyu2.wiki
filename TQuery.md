@@ -38,6 +38,7 @@ for (e of all(Enemy)) {
 - [alive](TQuery.alive)
 - [attr](TQuery.attr)
 - [find](TQuery.find)
+- [find1](TQuery.find1)
 - [withins](TQuery.withins)
 - [within](TQuery.within)
 - [min, max, minObj, maxObj, mins, maxs](TQuery.minmax)

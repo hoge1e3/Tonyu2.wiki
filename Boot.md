@@ -23,6 +23,7 @@
 - [setFrameRate](setFrameRate)
 - [useRAF](useRAF)
 - [on](Boot.on)
+- [setEconomyMode](setEconomyMode)
 
 .
 
