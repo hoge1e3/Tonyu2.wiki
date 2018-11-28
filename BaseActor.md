@@ -97,6 +97,7 @@ x,y,pの値をフィールドに書き込みます
   - [runAsync](runAsync)
   - [runPromise](runPromise)
   - [waitFor](waitFor)
+  - [timeStop](timeStop)
 - 衝突判定
   - [crashTo](crashTo)
   - [crashTo1](crashTo1)
