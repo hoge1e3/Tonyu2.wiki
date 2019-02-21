@@ -27,6 +27,7 @@
 - [setFrameRate](setFrameRate)
 - [on](Boot.on)
 - [setEconomyMode](setEconomyMode)
+- [requestDrawFrame](requestDrawFrame)
 
 .
 
