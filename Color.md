@@ -26,7 +26,7 @@ new Color(param)
 new Color(imageData, x, y);
 ~~~
 - [panel.getImageData](Panel) で得られたイメージデータの点 (x,y)における色情報を用いて初期化します
-- このオブジェクトに対して変更を行うと，*imageData* に反映されます
+- このオブジェクトに対して変更を行うと，*imageData* に反映されます([panel.putImageData](Panel) を行うまではパネル自身へは反映されません）
 
 ## 値の範囲
 
