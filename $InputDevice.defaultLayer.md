@@ -1,6 +1,6 @@
 <!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[座標系とレイヤー](座標系とレイヤー)
+[$InputDevice]($InputDevice) - [座標系とレイヤー](座標系とレイヤー)
 
 # $InputDevice.defaultLayer
 

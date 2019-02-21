@@ -30,7 +30,7 @@
   - ほとんどの環境で再生可能です。
 - mzoファイル (.mzo)
   - [M-Two](https://www.vector.co.jp/soft/win95/art/se065452.html?_ga=2.72529939.1075928444.1541730217-1742912908.1529549881) という音楽作成ソフトで作成されたオブジェクトファイルです．
-  - [オンライン版](https://rawgit.com/hoge1e3/MezonetJS/master/parse.html)もあります．
+  - [オンライン版](https://github.com/hoge1e3/MezonetJS)もあります．(Demoリンクから)
 
 ※()内は対応している拡張子
 

@@ -34,6 +34,8 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [Label](Label)
 - [Pad](Pad)
 - [APad](APad)
+- [$InputBox]($InputBox)
+- [DialogMod](DialogMod)
 
 ## サウンド
 - [T2MediaPlayer](T2MediaPlayer)
@@ -47,6 +49,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [MathMod](MathMod)
 - [Vec3](Vec3)
 - [Matrix](Matrix)
+- [Random](Random)
 
 ## [Tonyu1互換クラス](t1compats)
 
@@ -72,6 +75,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [$Navigator]($Navigator)
 - [$imageList]($imageList)
 - [$defaultFPS]($defaultFPS)
+- [$InputDevice]($InputDevice)
 - [無限ループストップに関する設定](limitations)
 
 標準クラスの具体的な使い方は、[用途別リファレンス](用途別リファレンス)を参照してください。
