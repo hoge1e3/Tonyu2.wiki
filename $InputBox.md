@@ -9,5 +9,5 @@ Tonyu1の同オブジェクトとの互換性のために用意されていま�
 ## メソッド
 
 - [open]($InputBox.open)
-- getStatus
-- getText
+- [getStatus]($InputBox.getStatus)
+- [getText]($InputBox.getText)
