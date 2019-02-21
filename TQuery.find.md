@@ -30,3 +30,7 @@ key*n*がvalue*n*に等しいようなActorだけを格納した新しいTQuery�
 
 
 
+
+# Backlink
+
+- [TQuery.find1](TQuery.find1)

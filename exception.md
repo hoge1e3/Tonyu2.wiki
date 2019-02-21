@@ -40,3 +40,4 @@ try {
 # Backlink
 
 - [FS.text メソッド](FS.text)
+- [FS.lines メソッド](FS.lines)

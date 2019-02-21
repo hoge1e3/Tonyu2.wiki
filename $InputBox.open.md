@@ -38,3 +38,7 @@ if ($InputBox.getStatus()==1) {
     text="キャンセルしました";
 }
 ~~~
+
+# Backlink
+
+- [$InputBox.getText]($InputBox.getText)

@@ -28,3 +28,4 @@ update();
 - [onUpdateメソッド](onUpdate)
 - [onAppearメソッド](onAppear)
 - [onUpdate - 例](onUpdate-実例)
+- [Boot.setEconomyMode メソッド](setEconomyMode)

@@ -24,3 +24,4 @@ updateEx(n);
 
 - [onUpdate - 例](onUpdate-実例)
 - [onUpdateメソッド](onUpdate)
+- [Boot.setEconomyMode メソッド](setEconomyMode)

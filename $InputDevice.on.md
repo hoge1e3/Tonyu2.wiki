@@ -35,3 +35,7 @@ $InputDevice.on("touchend") \(e) {
     print("end",f.x,f.y);
 };
 ~~~
+
+# Backlink
+
+- [Boot.setEconomyMode メソッド](setEconomyMode)

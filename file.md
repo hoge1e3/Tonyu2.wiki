@@ -42,3 +42,4 @@ FSオブジェクトには，次のメソッドが提供されます
 - [Panel.save メソッド](Panel.save)
 - [例外](exception)
 - [Tonyu1 と Tonyu2 の違い](diffTonyu1)
+- [FS.lines メソッド](FS.lines)

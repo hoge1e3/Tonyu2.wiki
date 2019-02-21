@@ -87,3 +87,4 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [クラス定義](classDef)
 - [カーネル](kernel)
 - [座標系とレイヤー](座標系とレイヤー)
+- [TouchFingerオブジェクト](TouchFinger)

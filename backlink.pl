@@ -68,11 +68,13 @@ for my $md (@mds) {
     $name=~s/\.md$//;
     $name=decode("Shift_JIS",$name);
     my $bls=0;
+    my $addblH=1;
+    $addblH=0 if ($c=~/# Backlink/);
     for my $n (keys %{$backlink{$name}}) {
         if (!$fwdlink{$name}->{$n}) {
             my $ca=$name2title{$n};
             &out("add new link  $name -> [$ca]($n)\n");
-            if ($bls==0) { $c.="\n# Backlink\n\n";}
+            if ($bls==0 && $addblH) { $c.="\n# Backlink\n\n";}
             $bls++;
             $c.="- [$ca]($n)\n";
         }

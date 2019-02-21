@@ -16,3 +16,8 @@
 - `waitInput(title,mesg,val,geom)`
   - 文字列を入力するダイアログを表示します．Tonyu1の同命令と同じ働きがあります．
   - `title`にダイアログのタイトル，`mesg`に入力を促すメッセージ，`val`に入力欄に最初から入っている値，`geom`に`{left: ,top: ,width: height:}`を指定し，位置やサイズを指定します．（いずれも省略可能）
+
+# Backlink
+
+- [$InputBoxオブジェクト]($InputBox)
+- [$InputBox.open]($InputBox.open)
