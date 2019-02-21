@@ -19,9 +19,12 @@
 
 ※MainクラスとBootクラスの違い：Mainクラスはユーザが作成したクラスで，ブート中に作成されます．Bootクラスは[Kernelクラス（標準ライブラリ）](api)として定義されており，ブート全体をとりしきる役割があります．
 
+## フィールド
+
+- [useRAF](useRAF)
+
 ## メソッド
 - [setFrameRate](setFrameRate)
-- [useRAF](useRAF)
 - [on](Boot.on)
 - [setEconomyMode](setEconomyMode)
 
