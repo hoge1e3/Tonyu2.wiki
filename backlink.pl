@@ -30,6 +30,7 @@ my %fwdlink;
 my %backlink;
 sub pick {
     my ($f,$t)=@_;
+    $t=~s/#.*//;
     #my $capf=$name2title{$f};
     #&addTitle($t,$cap,1);
     #&out("$f -> [$cap]($t)\n");

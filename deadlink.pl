@@ -15,6 +15,7 @@ sub out {
 sub pick {
     my ($name, $t)=@_;
     return if ($t=~/^http/);
+    $t=~s/#.*//;
     my $t_sjis=encode("Shift_JIS",$t);
     unless (-e "$t_sjis.md") {
        &out("Not found: $t from $name\n");
