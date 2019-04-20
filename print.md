@@ -20,6 +20,11 @@ value（複数指定可）の値をコンソールに表示します．
   - 初期値はnullです．nullの場合、[$Screen](ScaledCanvas)の背景色によって自動的に文字色を白色または黒色にします.
 - $printSize: コンソールに表示する際の文字サイズを指定します. 初期値は20です
 
+~~~JS
+$printColor="#0f0";
+$printSize=30;
+print("文字色：緑、文字サイズ：30");
+~~~
 
 # Backlink
 
