@@ -12,7 +12,14 @@
 print(value1,value2...);
 ~~~
 value（複数指定可）の値をコンソールに表示します．
-
+
+# $printColor/$printSize
+
+- $printColor: コンソールに表示する文字色を指定します．
+  - 文字色をあらわす文字列（HTMLの色指定方法に準ずる）を指定します．
+  - 初期値はnullです．nullの場合、[$Screen](ScaledCanvas)の背景色によって自動的に文字色を白色または黒色にします.
+- $printSize: コンソールに表示する際の文字サイズを指定します. 初期値は20です
+
 
 # Backlink
 
