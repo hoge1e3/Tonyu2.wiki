@@ -15,13 +15,17 @@
 
 - MP3 (.mp3)
   - よく使われている音声ファイルです。
-  - Chromiumベースのブラウザで再生不可なブラウザがあります。
+  - ~~Chromiumベースのブラウザで再生不可なブラウザがあります。~~
+    →2019/05/22現在、Chromiumバージョン76で再生できます。
+  - Linuxでは再生できない場合があります。
+  - ダウンロード版Tonyu2では再生できません。
 - AAC (.mp4 .m4a)
   - MP3より新しい音声ファイルです。MP3より音質が良いです。
-  - Chromiumベースのブラウザで再生不可なブラウザがあります。
+  - Chromiumベースのブラウザ、Linuxでは再生できない場合があります。
+  - ダウンロード版Tonyu2では再生できません。
 - Ogg Vorbis (.ogg)
   - MP3より音質が良いです。
-  - iOS等で再生不可です。
+  - iOS(iPhone, iPad, iPod)や、MacのSafari等では再生できません。
 - MIDIファイル (.mid .midi)
   - 音の鳴らし方などの情報が入った楽譜のようなファイルです。Tonyu2では[PicoAudio.js](https://github.com/cagpie/PicoAudio.js)というライブラリを用いてピコピコ音で再生します。
   - ほとんどの環境で再生可能です。
@@ -33,6 +37,21 @@
   - [オンライン版](http://www.tonyu.jp/MezonetJS/)もあります．[使い方...](Mezonet)
 
 ※()内は対応している拡張子
+
+## 各ブラウザ・デバイスで再生可能な音声ファイル形式
+
+|   | Chrome | Chromium | Firefox | Edge | iOS | Linux | DL版Tonyu2（NW.js） | Internet Explorer |
+----|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
+| MP3 | ○ | ○ | ○ | ○ | ○ | △ | × | × |
+| AAC | ○ | × | ○ | ○ | ○ | △ | × | × |
+| Ogg Vorbis | ○ | ○ | ○ | ○ | × | ○ | ○ | × |
+| MIDIファイル | ○ | ○ | ○ | ○ | ○ | ○ | ○ | × |
+| WAV | ○ | ○ | ○ | ○ | ○ | ○ | ○ | × |
+| mzoファイル | ○ | ○ | ○ | ○ | ○ | ○ | ○ | × |
+
+- MP3、AAC、Ogg Vorbis、WAVは、ブラウザのデコード機能に頼っているため、再生できるかはブラウザ・デバイスが対応しているか次第です。
+- MIDI、mzoはTonyu2自身でデコードしているため、Web Audio APIに対応しているブラウザなら再生可能です。
+- Internet ExplorerはWeb Audio APIに対応していないため、サウンドは再生できません。
 
 ## フィールド
 
