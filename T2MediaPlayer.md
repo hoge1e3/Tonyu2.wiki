@@ -40,14 +40,14 @@
 
 ## 各ブラウザ・デバイスで再生可能な音声ファイル形式
 
-|   | Chrome | Chromium | Firefox | Edge | iOS | Linux | DL版Tonyu2（NW.js） | Internet Explorer |
-----|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-| MP3 | ○ | ○ | ○ | ○ | ○ | △ | × | × |
-| AAC | ○ | × | ○ | ○ | ○ | △ | × | × |
-| Ogg Vorbis | ○ | ○ | ○ | ○ | × | ○ | ○ | × |
-| MIDIファイル | ○ | ○ | ○ | ○ | ○ | ○ | ○ | × |
-| WAV | ○ | ○ | ○ | ○ | ○ | ○ | ○ | × |
-| mzoファイル | ○ | ○ | ○ | ○ | ○ | ○ | ○ | × |
+||Chrome, Firefox, Edge|Chromium|iOS|Linux|DL版Tonyu2（NW.js）|Internet Explorer|
+----|:---:|:---:|:---:|:---:|:---:|:---:
+|MP3|○|○|○|△|×|×|
+|AAC|○|×|○|△|×|×|
+|Ogg Vorbis|○|○|×|○|○|×|
+|MIDI|○|○|○|○|○|×|
+|WAV|○|○|○|○|○|×|
+|mzo|○|○|○|○|○|×|
 
 - MP3、AAC、Ogg Vorbis、WAVは、ブラウザのデコード機能に頼っているため、再生できるかはブラウザ・デバイスが対応しているか次第です。
 - MIDI、mzoはTonyu2自身でデコードしているため、Web Audio APIに対応しているブラウザなら再生可能です。
