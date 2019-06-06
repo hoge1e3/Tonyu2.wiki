@@ -75,6 +75,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [$Navigator]($Navigator)
 - [$imageList]($imageList)
 - [$defaultFPS]($defaultFPS)
+- [$customLoading]($customLoading)
 - [$soundLoadAndDecode]($soundLoadAndDecode)
 - [$InputDevice]($InputDevice)
 - [printに関する変数](print)
