@@ -70,3 +70,7 @@ Tonyu2では以下の音声ファイルに対応しています。
 ## [T2MediaPlayerクラスの詳細→](T2MediaPlayer_detail)
 
 .
+
+# Backlink
+
+- [$customLoading]($customLoading)

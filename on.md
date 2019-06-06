@@ -59,3 +59,4 @@ r.remove();// Enemyに当たっても消えないようになる
 
 - [sendEventメソッド](sendEvent)
 - [registerEventHandlerメソッド](registerEventHandler)
+- [オブジェクトをドラッグする2](オブジェクトをドラッグする2)

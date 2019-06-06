@@ -81,3 +81,4 @@ while(y<$screenHeight) {
 - [getメソッド](get)
 - [getAtメソッド](getAt)
 - [マップエディタ](mapEditor)
+- [$customLoading]($customLoading)

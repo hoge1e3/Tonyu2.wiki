@@ -29,3 +29,4 @@
 
 - [$touches]($touches)
 - [$mouseX/$mouseY]($mouseX,$mouseY)
+- [printメソッド](print)
