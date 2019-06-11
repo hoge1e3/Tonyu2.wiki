@@ -55,6 +55,7 @@ x,y,pの値をフィールドに書き込みます
 - radius: 値をセットすると円を表示し，その半径を表します
 - width: radiusがセットされていない場合，四角形を表示し，その幅を表します
 - height: radiusがセットされていない場合，四角形を表示し，その高さを表します
+- fillStyle : 図形の色を表す文字列(JavascriptのCanvasにおけるfillStyleと同じ書式）．または[Color](Color)オブジェクト．
 
 ## 「カスタム」におけるフィールド
 
