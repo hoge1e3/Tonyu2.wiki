@@ -24,8 +24,8 @@ Tonyu2では以下の音声ファイルに対応しています。
 - MP3 (.mp3)
 - AAC (.mp4 .m4a)
 - Ogg Vorbis (.ogg)
-- MIDIファイル (.mid .midi)
 - WAV (.wav)
+- MIDIファイル (.mid .midi)
 - mzoファイル (.mzo)
   - [M-Two](https://www.vector.co.jp/soft/win95/art/se065452.html?_ga=2.72529939.1075928444.1541730217-1742912908.1529549881) という音楽作成ソフトで作成されたオブジェクトファイルです．
   - [オンライン版](http://www.tonyu.jp/MezonetJS/)もあります．[使い方...](Mezonet)
