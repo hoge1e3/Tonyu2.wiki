@@ -11,7 +11,7 @@ $se_xxxxx という名前で追加されます
 
 ※現在、ダウンロード版Tonyu2はmp4,m4aファイルを直接再生できません。これらのはファイルは，[ffmpeg](http://www.tonyu.jp/tonyu2/ffmpeg.html)をダウンロードしてoggに変換することで利用可能です．
 
-演奏するのは[$sound](T2MediaPlayer)オブジェクトを用います。
+演奏するには[$sound](T2MediaPlayer)オブジェクトを用います。
 
 
 # Backlink
