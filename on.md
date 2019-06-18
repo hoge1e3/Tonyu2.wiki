@@ -51,11 +51,7 @@ r.remove();// Enemyに当たっても消えないようになる
 - イベントハンドラが[束縛されたメソッド](classDef)を指す場合、そのメソッドが待機可能メソッドであれば待機可能モードで実行されます。
 - それ以外の場合は、待機不能モードで実行されます。
 
-
-
-.
-
-# Backlink
+# 参考
 
 - [sendEventメソッド](sendEvent)
 - [registerEventHandlerメソッド](registerEventHandler)
