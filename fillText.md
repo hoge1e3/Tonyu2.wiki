@@ -7,7 +7,7 @@
 パネルに文字列を描画します．
 
 ~~~JS
-panel.fillText(text,x,y,size,align);
+panel.fillText(text,x,y,size,align,baseline);
 ~~~
 
 
@@ -18,6 +18,11 @@ panel.fillText(text,x,y,size,align);
   - `left` : `x`の位置が文字列の左端になるように描画します
   - `center` : `x`の位置が文字列の中央になるように描画します
   - `right` : `x`の位置が文字列の右端になるように描画します
+- `baseline` : 次のいずれかを指定します．省略すると`alphabetic`になります．
+  - `top` : `y`の位置が文字列の上端になるように描画します
+  - `middle` : `y`の位置が文字列の中央になるように描画します
+  - `alphabetic` : `y`の位置がアルファベットのベースラインの位置になるように描画します
+  - `bottom` : `y`の位置が文字列の下端になるように描画します
 
 
 
