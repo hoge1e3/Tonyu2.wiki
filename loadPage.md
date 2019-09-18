@@ -46,6 +46,6 @@ while(true) {
 - [場面の切り替え](loadPage-実例)
 - [リトライする](リトライする)
 
-# Backlink
+# その他
 
-- [FadeEffectクラス](FadeEffect)
+loadPageはページを瞬間的に読み込みます．フェードアウトの効果を付ける場合は[FadeEffectクラス](FadeEffect)を使用してください．
