@@ -30,7 +30,6 @@ $Boot.setFrameRate(60);
 
 # Backlink
 
-- [フレーム数から経過時間を計算する](フレーム数を計り、そこから時間を計算する)
 - [$defaultFPS]($defaultFPS)
 - [フレーム](frame)
 - [時間を計る](時間を計る)
