@@ -16,7 +16,7 @@ within(obj,d)
 
 ### 例 - 書式1
 ~~~JS
-// $playerというオブジェクトとの距離が10以下なら，$playerを消します
+// $playerというオブジェクトとの距離が10以下なら，$playerを消す
 if (within($player,10)) {
    $player.die();
 }
@@ -30,11 +30,15 @@ within(Class,d)
 このオブジェクトが*Class*で指定されるクラスのオブジェクトのうちどれかとの距離が*d*以下であれば，そのうちどれか1つのオブジェクトを返します．そうでなければ`null`を返します
 ### 例 - 書式2
 ~~~JS
-// Playerクラスのオブジェクトのいずれかとの距離が10以下なら，そのPlayerオブジェクトを消します
-pl=within(Player,10);
-if (pl) {
-    pl.die();
-}
+    e=within(Enemy,10);
+    if(e){//eがundefined以外だったら
+        die();//プレイヤー自身を消す
+    }
+    //Itemオブジェクトにぶつかっているか？
+    it=within(Item,10);
+    if(it){//itがundefined以外だったら
+        it.die();//ぶつかったItemオブジェクトを消す
+    }
 ~~~
 
 
