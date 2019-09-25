@@ -21,7 +21,7 @@ allWithin(Class,d)
 ~~~JS
     // このオブジェクトとTargetクラスのオブジェクトと距離が10以下なら，
     // そのオブジェクトを消す
-    for (t in allWithin(Target,10)) {
+    for (t of allWithin(Target,10)) {
         t.die();
     }
 ~~~
