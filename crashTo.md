@@ -26,23 +26,16 @@ crashTo(Class)
 
 # 例
 
-~~~JS
-// $playerというオブジェクトにぶつかっていたら，$playerを消します
-if (crashTo($player)) {
-   $player.die();
-}
-~~~
-
-# 例
-
 - [敵に当たったらプレイヤーを消す](当たり判定で敵に当たったらプレイヤーを消す)
 - [当たったオブジェクトを消す](当たり判定で当たったオブジェクトを消す)
 
 # 参考
 
 - [crashTo1](crashTo1)
+- [within](within)
 - [allCrash](allCrash)
 - [getCrashRect](getCrashRect)
+- [当たり判定を変更する](当たり判定を変更する)
 
 # Backlink
 
