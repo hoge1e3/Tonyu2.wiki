@@ -28,13 +28,17 @@ crashTo(Class)
 
 - [当たったオブジェクトを消す](当たり判定で当たったオブジェクトを消す)
 
+# 当たり判定の形状と大きさについて
+
+crashToでは，表示している画像の領域（四角形）をもとに当たり判定を行います．
+- 大きさを変更したい場合は，[crashScale](当たり判定を変更する)を設定してください．
+- 判定を円形（オブジェクト同士の距離）で行いたい場合は，[within](within)メソッドを使用してください．
+
 # 参考
 
 - [crashTo1](crashTo1)
-- [within](within)
 - [allCrash](allCrash)
 - [getCrashRect](getCrashRect)
-- [当たり判定を変更する](当たり判定を変更する)
 
 # Backlink
 
