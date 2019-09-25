@@ -33,7 +33,7 @@ within(Class,d)
     //Enemyオブジェクトのうちどれかと距離が10以下か？
     e=within(Enemy,10);
     if(e){//eがundefined以外だったら
-        die();//プレイヤー自身を消す
+        die();//自身を消す
     }
     //Itemオブジェクトのうちどれかと距離が10以下か？
     it=within(Item,10);
