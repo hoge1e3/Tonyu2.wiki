@@ -9,13 +9,17 @@
 ## 例
 
 ~~~~
-//一度実行して，実行したままこの中身を書き換えてみましょう．
+//一度実行して，実行したままこの中身を書き換え，保存(Ctrl+S)してみましょう．
 $Boot.autoReload=true;
 x=100;
 y=150;
 while(true) {
     x+=2;//このへんの数値をいじってみましょう
     y+=1;//このへんの数値をいじってみましょう
+    if (x<0) x=$screenWidth;
+    if (y<0) y=$screenHeight;
+    if (x>$screenWidth) x=0;
+    if (y>$screenHeight) y=0;
     update();
 }
 ~~~~
