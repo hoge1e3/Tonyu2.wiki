@@ -22,6 +22,7 @@
 ## プロパティ
 
 - [useRAF](useRAF)
+- [autoReload](autoReload)
 
 ## メソッド
 - [setFrameRate](setFrameRate)
