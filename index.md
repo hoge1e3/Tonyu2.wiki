@@ -1,7 +1,5 @@
 <!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[トップへ](../index)
-
 # 始めてみよう
 
 - [チュートリアル](チュートリアル)
