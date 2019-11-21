@@ -18,7 +18,7 @@ fs.lines()
 ## 書き込み
 
 ~~~JS
-fs.text(ln)
+fs.line(ln)
 ~~~
 
 *fs* があらわすファイルに文字列の配列*ln* を書き込みます．
