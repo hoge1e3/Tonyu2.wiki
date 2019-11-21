@@ -15,7 +15,7 @@
   - `text`に値を設定すると TextCharと同等
   - いずれも設定しないか，`p`に-1を設定すると SecretCharと同等
 
-- PanelCharクラスは，Actorクラスのオブジェクトに[Panel](Panel)クラスのオブジェクトを作成させることで代用します．
+- PanelCharクラスは，Actorクラスのオブジェクトに[Panel](Panel)クラスのオブジェクトを作成させるか，`extends Panel;`と書いてPanelの子クラスにすることで代用します．
 - FrameManagerは未実装です．最初に実行させるクラス（たいてい「Main」などの名前をもつクラス）に，フレームが実行されるごとの処理を記述してください．
 
 ##  mainメソッド処理終了時の動作
