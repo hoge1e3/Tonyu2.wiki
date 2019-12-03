@@ -29,8 +29,8 @@
 - [on](Boot.on)
 - [setEconomyMode](setEconomyMode)
 - [requestDrawFrame](requestDrawFrame)
-- getMeasuerdFps
-- getMeasuerdRps
+- getMeasuredFps
+- getMeasuredRps
 
 .
 
