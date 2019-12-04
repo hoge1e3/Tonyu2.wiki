@@ -34,7 +34,11 @@ FSオブジェクトには，次のメソッドが提供されます
 - [endsWith](FS.endsWith)
 - [copyFrom](FS.copyFrom)
 
-
+# 例
+
+- [ランキング](rank)
+
+
 
 # Backlink
 
