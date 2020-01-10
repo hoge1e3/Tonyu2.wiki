@@ -1,0 +1,293 @@
+$backLayer	en_$backLayer
+$customLoading	en_$customLoading
+$defaultFPS	en_$defaultFPS
+$frontLayer	en_$frontLayer
+$imageList	en_$imageList
+$InputBox.getStatus	en_$InputBox.getStatus
+$InputBox.getText	en_$InputBox.getText
+$InputBox	en_$InputBox
+$InputBox.open	en_$InputBox.open
+$InputDevice.defaultLayer	en_$InputDevice.defaultLayer
+$InputDevice	en_$InputDevice
+$InputDevice.on	en_$InputDevice.on
+$mainLayer	en_$mainLayer
+$mouseX,$mouseY	en_$mouseX,$mouseY
+$Navigator	en_$Navigator
+$screenWidth,$screenHeight	en_$screenWidth,$screenHeight
+$soundLoadAndDecode	en_$soundLoadAndDecode
+$touches	en_$touches
+$WebPage	en_$WebPage
+Actor	en_Actor
+Actor3D	en_Actor3D
+ActorSprite	en_ActorSprite
+addRevoluteJoint	en_addRevoluteJoint
+all-実例	en_all- example
+all	en_all
+allContactPoints	en_allContactPoints
+allContacts	en_allContacts
+allCrash	en_allCrash
+allWithin	en_allWithin
+APad	en_APad
+api	en_api
+appear	en_appear
+applyForce	en_applyForce
+applyImpulse	en_applyImpulse
+applyTorque	en_applyTorque
+asyncResult	en_asyncResult
+autoReload	en_autoReload
+BaseActor	en_BaseActor
+BodyActor	en_BodyActor
+Boot	en_Boot
+Boot.on	en_Boot.on
+Button	en_Button
+Camera3D	en_Camera3D
+classDef	en_classDef
+clearRect	en_clearRect
+Color	en_Color
+console	en_console
+contactPoint	en_contactPoint
+contactTo	en_contactTo
+convert	en_convert
+cpats	en_cpats
+crashTo	en_crashTo
+crashTo1	en_crashTo1
+DialogMod	en_DialogMod
+die	en_die
+diffTonyu1	en_diffTonyu1
+draw	en_draw
+drawLine	en_drawLine
+drawSprite	en_drawSprite
+drawText	en_drawText
+DxChar	en_DxChar
+EventHandler	en_EventHandler
+EventMod	en_EventMod
+eventTypes	en_eventTypes
+exception	en_exception
+extend	en_extend
+FadeEffect	en_FadeEffect
+file	en_file
+fillCircle	en_fillCircle
+fillRect	en_fillRect
+fillText	en_fillText
+findTouch	en_findTouch
+forin	en_forin
+frame	en_frame
+FS.copyFrom	en_FS.copyFrom
+FS.each	en_FS.each
+FS.endsWith	en_FS.endsWith
+FS.exists	en_FS.exists
+FS.isDir	en_FS.isDir
+FS.lines	en_FS.lines
+fs	en_fs
+FS.name	en_FS.name
+FS.obj	en_FS.obj
+FS.path	en_FS.path
+FS.recursive	en_FS.recursive
+FS.rel	en_FS.rel
+FS.rm	en_FS.rm
+FS.text	en_FS.text
+get	en_get
+getAt	en_getAt
+getButton	en_getButton
+getCrashRect	en_getCrashRect
+getDown	en_getDown
+getkey	en_getkey
+getLeft	en_getLeft
+getPixel-実例	en_getPixel- example
+getPixel	en_getPixel
+getRight	en_getRight
+getUp	en_getUp
+GIFWriter	en_GIFWriter
+hide	en_hide
+Home	en_Home
+ide	en_ide
+index	en_index
+initBody	en_initBody
+input_defaultLayer	en_input_defaultLayer
+isDead	en_isDead
+kernel	en_kernel
+Label	en_Label
+lang	en_lang
+layer-実例	en_layer- example
+limitations	en_limitations
+loadPage-実例	en_loadPage- example
+loadPage	en_loadPage
+Map.load	en_Map.load
+Map	en_Map
+mapEditor	en_mapEditor
+mapGet	en_mapGet
+mapscrollTo	en_mapscrollTo
+MathMod	en_MathMod
+Matrix	en_Matrix
+MediaPlayer	en_MediaPlayer
+Mezonet	en_Mezonet
+MML	en_MML
+MP3やMIDIファイルを用いたBGM・効果音の演奏	en_MP3や MIDI file を用いたBGM・ sound effect の playback
+newerr	en_newerr
+on	en_on
+onAppear	en_onAppear
+onUpdate-実例	en_onUpdate- example
+onUpdate	en_onUpdate
+options	en_options
+Pad	en_Pad
+Panel.addPattern	en_Panel.addPattern
+Panel.convert	en_Panel.convert
+Panel.copy	en_Panel.copy
+Panel.load	en_Panel.load
+Panel	en_Panel
+Panel.replaceColor	en_Panel.replaceColor
+Panel.save	en_Panel.save
+panelCoord	en_panelCoord
+parallel	en_parallel
+physicsParams	en_physicsParams
+PlainChar	en_PlainChar
+play	en_play
+playSE	en_playSE
+print	en_print
+Random	en_Random
+rank	en_rank
+registerEventHandler	en_registerEventHandler
+requestDrawFrame	en_requestDrawFrame
+resize	en_resize
+rnd	en_rnd
+rndFloat	en_rndFloat
+runAsync	en_runAsync
+runPromise	en_runPromise
+ScaledCanvas	en_ScaledCanvas
+Screen	en_Screen
+Screen.scrollTo	en_Screen.scrollTo
+screenOut	en_screenOut
+ScreenscrollTo-実例	en_ScreenscrollTo- example
+scrollTo	en_scrollTo
+SecretChar	en_SecretChar
+selectLayer	en_selectLayer
+sendEvent	en_sendEvent
+set	en_set
+setAt	en_setAt
+setBGColor	en_setBGColor
+setEconomyMode	en_setEconomyMode
+setFillStyle	en_setFillStyle
+setFrameRate	en_setFrameRate
+setPanel	en_setPanel
+setPivot	en_setPivot
+show	en_show
+sndres	en_sndres
+SpriteChar	en_SpriteChar
+Sprites	en_Sprites
+sugar	en_sugar
+super	en_super
+t1compats	en_t1compats
+T1Map	en_T1Map
+T1Page	en_T1Page
+T2MediaPlayer	en_T2MediaPlayer
+T2MediaPlayer.pauseBGM	en_T2MediaPlayer.pauseBGM
+T2MediaPlayer.playBGM	en_T2MediaPlayer.playBGM
+T2MediaPlayer.playSE	en_T2MediaPlayer.playSE
+T2MediaPlayer.resumeBGM	en_T2MediaPlayer.resumeBGM
+T2MediaPlayer.stopBGM	en_T2MediaPlayer.stopBGM
+T2MediaPlayer_detail	en_T2MediaPlayer_detail
+TextChar	en_TextChar
+thread	en_thread
+timeStop	en_timeStop
+TouchFinger	en_TouchFinger
+TQuery.alive	en_TQuery.alive
+TQuery.apply	en_TQuery.apply
+TQuery.attr	en_TQuery.attr
+TQuery.die	en_TQuery.die
+TQuery.find	en_TQuery.find
+TQuery.find1	en_TQuery.find1
+TQuery	en_TQuery
+TQuery.minmax	en_TQuery.minmax
+TQuery.nearest	en_TQuery.nearest
+TQuery.random	en_TQuery.random
+TQuery.slice	en_TQuery.slice
+TQuery.sort	en_TQuery.sort
+TQuery.toArray	en_TQuery.toArray
+TQuery.within	en_TQuery.within
+TQuery.withins	en_TQuery.withins
+update	en_update
+UpdateEx-実例	en_UpdateEx- example
+updateEx	en_updateEx
+useRAF	en_useRAF
+Vec3	en_Vec3
+waitEvent	en_waitEvent
+waitFor	en_waitFor
+waitmode	en_waitmode
+within	en_within
+すべてのオブジェクトを消す	en_Destroy all objects
+オブジェクトに力を加える	en_Add force to an object
+オブジェクトに動きを追加	en_Add behavior to an object
+オブジェクトに名前を付けて値を設定する	en_Assign name to an object
+オブジェクトに連続でぶつからないようにする	en_Prevent many collision detections at a short time
+オブジェクトのグラフィックを変える	en_Change object graphics
+オブジェクトの大きさや傾き、透明度を設定する	en_set size, rotation and transparency of an object
+オブジェクトの奥行きの設定	en_Configuring displaying order
+オブジェクトをドラッグする	en_Drag an object 1
+オブジェクトをドラッグする2	en_Drag an object 2
+オブジェクトをランダムな位置に表示する	en_Place an object at random position
+オブジェクトを動かす	en_move an object
+オブジェクトを宣言する際に値を設定する	en_Create an object with initial values
+オブジェクトを消す	en_Destroy an object
+オブジェクトプール	en_object pool
+キャラクターを歩いているように見せる	en_Walking animation
+クリックした時に動作をする	en_Do somthing on click
+グローバル変数	en_global variable
+ゲージの表示	en_display gauge 
+ジャンプする	en_jump
+スコアを表示する	en_Display score
+タッチした位置にオブジェクトを表示する	en_Move an object to touched position
+チュートリアル	en_Tutorial
+ドラッグやスワイプした量に応じてオブジェクトを動かす	en_move an object using drag or swipe
+ブラウザの音声ファイル対応状況	en_browser supported sound files
+プレイヤーが近づいたら動作するオブジェクト	en_an object works when player is approached
+プレイヤーを追いかける	en_chase player
+プログラムでマップを描く	en_draw map using program
+ボタンが押されたとき，複数フレームにまたがる動作を行なう	en_button action with multiple frames 
+ボタンを使う	en_use button
+マウスの位置にオブジェクトを表示する	en_Move an object to mouse position
+マップと物理オブジェクトに当たり判定を設定する	en_collision detection between map chip and physics object
+マップをクリックしてオブジェクトを置く	en_put object aligned with map chip
+マップを書き換える	en_Rewrite map chip
+マップチップとの当たり判定 - 当たり判定を大きくする	en_collision detection with map chip - set collision size
+マップチップとの当たり判定 - 斜め移動をスムーズにする	en_collision detection with map chip - smart diagonal movement
+マップチップとの当たり判定	en_collision detection with map chi
+リトライする	en_retry the game
+上下左右に移動させる	en_Move player right-left and up-down
+乱数を使う	en_random value
+他のオブジェクトを消す	en_Destroy other object
+出現するオブジェクトの個数を制限する	en_limit number of objects
+初期化されていませんについて	en_uninitializationed error
+四角形・円形を表示する	en_display rectangle or circle
+場面間で状態を保存する	en_share states between pages
+壁・床を作る	en_create wall or floor
+座標を指定してオブジェクトを表示する	en_show an object at specified position
+座標系とレイヤー	en_coordinate system and layer
+弾を撃つ	en_bullet を撃つ
+当たり判定で壁にぶつかる	en_collide to wall
+当たり判定で当たったオブジェクトを消す	en_destroy collided object
+当たり判定を変更する	en_set collision detection size
+文字に動きをつける	en_text with behaviors
+文字をテキストオブジェクトとして表示する	en_show text object
+文字を画面下部に表示する	en_console output
+文字を表示する	en_show text
+旋回しながらプレイヤーを追いかける	en_chase player by turing direction
+時間を計る	en_measure time
+曲の作成	en_create music
+物理オブジェクトが回転したときに見た目は回転しないようにする	en_physics object which does not rotate in appearance 
+物理運動するオブジェクトを作る	en_create physics object
+特定の位置をクリックした時に動作をする	en_特定の position を click した時に動作をする
+特定の座標に向けて弾を撃つ	en_特定の coordinate に向けて bullet を撃つ
+特定の複数のオブジェクトに同じ動作を行う	en_do something to all objects of specified class
+用途別リファレンス	en_Cookbooks
+画面の上からランダムにキャラを降らせる	en_screen の上から random に object を降らせる
+画面外に出たかどうかの判定	en_out of screen に出たかどうかの check
+画面端から出ないようにする	en_edge of screen から出ないようにする
+確率でオブジェクトを出現させる	en_probability で object を出現させる
+背景の表示	en_background の display
+背景をスクロールさせる	en_background を scroll させる
+自分自身を消す	en_itself を消す
+複数のオブジェクトを出す	en_multiple の object を出す
+複数のクラスのオブジェクトに対して当たり判定を設定する	en_collision detection using inheritance
+迷路内を移動する敵	en_maze 内を移動する enemy
+途中でキャラクターのグラフィックを変える	en_途中で object の graphics を変える
+重力を変更する	en_change gravity

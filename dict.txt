@@ -1,31 +1,35 @@
 ja	en	freq
+ゲーム	game	undefined
+タッチ	touch	undefined
+リテラル	literal	undefined
+		undefined
 オブジェクト	object	81143.23663
 メソッド	method	17644.48197
 クラス	class	9770.723771
-用途別リファレンス	examples	5506.357227
+用途別リファレンス	Cookbooks	5506.357227
 座標	coordinate	5267.94533
 ファイル	file	3552.212831
 マップ	map	3287.53038
 画面	screen	3093.129968
 座標系	coordinate system	2722.319525
-別		2464
+別	別	2464
 値	value	2430.940559
 マップチップ	map chip	2122.321333
 当たり判定	collision detection	1679.360035
 物理オブジェクト	physics object	1674.919813
-処理	behavior	1262.288002
-TQueryオブジェクト		1065.25508
+処理	process	1262.288002
+TQueryオブジェクト	TQuery object	1065.25508
 変数	variable	978.4886305
 x座標	x-corrdinate	949.9849688
 文字	text	919.4547297
 y座標	y-corrdinate	886.1357435
-画像		869.4826048
-判定		766.973272
+画像	image	869.4826048
+判定	check	766.973272
 文字列	string	759.8128218
-位置		721.3182377
+位置	position	721.3182377
 動作		666.1531355
-引数		644.8813844
-再生		623.5382907
+引数	argument	644.8813844
+再生	playback	623.5382907
 移動		623.3313725
 例	example	566.6568627
 オブジェクト変数	field	564.3653441
@@ -37,1441 +41,1471 @@ y座標	y-corrdinate	886.1357435
 フレーム	frame	492.7068094
 メソッド名	method name	455.7964776
 イベント	event	444.3782173
-mainメソッド		435.1070993
+mainメソッド	main method	435.1070993
 待機不能モード	non-waitable mode	433.7842831
-グローバル変数		413.9370744
-音声ファイル		412.8141801
-画面外		401.8248557
-音		395.9797975
-クラス名		355.8660022
-待機不能メソッド		349.7932029
-ボタン		334.1107601
-方向		306.7246322
-フィールド		298.8377486
-ファイル名		282.585385
-待機系メソッド		281.0489622
-モジュールクラス		274.2795721
-戻り値		264.7588886
-画面端		251.418157
-効果音		247.4301831
-パッド		241.5947019
-関数オブジェクト		237.9536641
-表示		234.0085469
-キー		232.8261154
-オブジェクトプール		232.5543774
-自分自身		221.5794533
-関数		211.3953642
-実行		203.646753
-省略可		202.4669919
-データ		195.8749601
-音声データ		195.7201852
-BGMプレイヤー		193.5882036
-指定		191.0601999
-パターン		190.9188309
-プログラム		187.0614872
-待機可能メソッド		182.2490825
-上下左右		181.9865469
-//オブジェクト		181.7748973
-自分		173.2281732
-dieメソッド		172.4420151
-省略		171.691584
-次		169.7056275
-変数名		168.4021816
-マウス		168
-フレーム数		167.4765526
-マップエディタ		166.2892801
-Enemyオブジェクト		165.2629916
-FSオブジェクト		163.3427805
-音量		152.5549081
-書式		151.3208512
-テキストオブジェクト		148.6947355
-入力		147.5804865
-ベクトル		144.2497834
-画像リスト		141.7724948
-方向転換		140.4208392
-オブジェクトファイル		137.749369
-イベントオブジェクト		129.7380807
-設定		127.3734666
-onAppearメソッド		127.1199013
-Actorクラス		124.6788934
-ページオブジェクト		124.1207668
-コールバック関数		123.0224162
-Mainクラス		120.6983353
-drawメソッド		118.2983978
-キャラクタパターン		116.6372049
-音声リスト		115.7174903
-幅		112.2497216
-プロジェクト		108
-キャラクタ		107.5174404
-オブジェクト自身		107.4552738
-標準クラス		107.3176822
-オブジェクトリテラル		106.0643201
-ゲーム画面		105.7677603
+グローバル	global	413.9370744
+グローバル変数	global variable	413.9370744
+音声ファイル	sound file	412.8141801
+画面外	out of screen	401.8248557
+音	sound	395.9797975
+音声	sound	395.9797975
+クラス名	class name	355.8660022
+名	name	355.8660022
+待機不能メソッド	non-waitable method	349.7932029
+ボタン	button	334.1107601
+方向	direction	306.7246322
+フィールド	field	298.8377486
+ファイル名	file name	282.585385
+待機系メソッド	waitable method	281.0489622
+モジュールクラス	module class	274.2795721
+戻り値	return value	264.7588886
+画面端	edge of screen	251.418157
+効果音	sound effect	247.4301831
+パッド	controller	241.5947019
+関数オブジェクト	function object	237.9536641
+表示	display	234.0085469
+キー	key	232.8261154
+オブジェクトプール	object pool	232.5543774
+自分自身	itself	221.5794533
+関数	function	211.3953642
+実行	run	203.646753
+省略可	optional	202.4669919
+データ	data	195.8749601
+音声データ	sound data	195.7201852
+BGMプレイヤー	BGM player	193.5882036
+指定	指定	191.0601999
+パターン	pattern	190.9188309
+プログラム	program	187.0614872
+待機可能メソッド	waitable method	182.2490825
+上下左右	right to left or up and down	181.9865469
+//オブジェクト	// object	181.7748973
+自分	itself	173.2281732
+dieメソッド	die method	172.4420151
+省略	省略	171.691584
+次	next	169.7056275
+変数名	variable name	168.4021816
+マウス	mouse	168
+フレーム数	frames	167.4765526
+マップエディタ	map editor	166.2892801
+Enemyオブジェクト	Enemy object	165.2629916
+FSオブジェクト	FS object	163.3427805
+音量	volume	152.5549081
+書式	format	151.3208512
+テキストオブジェクト	text object	148.6947355
+入力	input	147.5804865
+ベクトル	vector	144.2497834
+画像リスト	image list	141.7724948
+方向転換	change direction 	140.4208392
+オブジェクトファイル	object file	137.749369
+イベントオブジェクト	event object	129.7380807
+設定	設定	127.3734666
+onAppearメソッド	onAppear method	127.1199013
+Actorクラス	Actor class	124.6788934
+ページ	page	124.1207668
+ページオブジェクト	page object	124.1207668
+コールバック	callback	123.0224162
+コールバック関数	callback function	123.0224162
+Mainクラス	Main class	120.6983353
+drawメソッド	draw method	118.2983978
+キャラクタパターン	graphic	116.6372049
+音声リスト	sound list	115.7174903
+幅	width	112.2497216
+プロジェクト	project	108
+キャラクタ	object	107.5174404
+オブジェクト自身	object itself	107.4552738
+標準クラス	built-in class	107.3176822
+オブジェクトリテラル	object literal	106.0643201
+ゲーム画面	game screen	105.7677603
 作成		104.0672859
-番号		104
-画像ファイル		102.7583218
-クラス定義		101.4947975
-非同期処理		101.3237544
-状態		100.712462
-レイヤー		100
-Arrayオブジェクト		99.60547134
-Bulletオブジェクト		99.60547134
-敵		97.5807358
-MIDIファイル		96.00462929
-コンストラクタ		95.72932615
-名前		94.75230868
-//マップチップ		94.50537836
-使用例		94.11167873
-getメソッド		93.78753091
-初期化		92.10718033
-メソッド呼び出し		92.10279053
-透明度		90.73073663
-Bootクラス		90.41358483
-MediaPlayerクラス		90.41358483
-playメソッド		89.88734421
-Matrixオブジェクト		88.3869334
+番号	number	104
+画像ファイル	image file	102.7583218
+クラス定義	class definition	101.4947975
+非同期処理	asynchronous process	101.3237544
+状態	state	100.712462
+レイヤー	layer	100
+Arrayオブジェクト	Array object	99.60547134
+Bulletオブジェクト	Bullet object	99.60547134
+敵	enemy	97.5807358
+MIDIファイル	MIDI file	96.00462929
+コンストラクタ	constructor	95.72932615
+名前	name	94.75230868
+//マップチップ	// map chip	94.50537836
+使用例	example	94.11167873
+getメソッド	get method	93.78753091
+初期化	initialization	92.10718033
+メソッド呼び出し	method call	92.10279053
+透明度	transparency	90.73073663
+Bootクラス	Boot class	90.41358483
+MediaPlayerクラス	MediaPlayer class	90.41358483
+playメソッド	play method	89.88734421
+Matrixオブジェクト	Matrix object	88.3869334
 下		88.18163074
-Itemオブジェクト		87.39211492
-回転		86.60254038
-クラス変数		86.15556366
-数		86.02325267
-距離		86
-衝突判定		85.25102301
-イベント名		84.6843009
-乱数		84.42748368
-タッチ		83.28265125
-ページ		82.82511696
-待機状態		82.52771497
+Itemオブジェクト	Item object	87.39211492
+回転	rotation	86.60254038
+クラス変数	class variable	86.15556366
+数	number	86.02325267
+距離	distance	86
+衝突判定	collision check	85.25102301
+イベント名	event name	84.6843009
+乱数	random value	84.42748368
+タッチ	touch	83.28265125
+ページ	page	82.82511696
+待機状態	waiting state	82.52771497
 変更		82.15838363
-機能		79.59899497
-//進行方向		76.59382775
-Buttonクラス		76.02845937
-非同期メソッド		74.80747745
-複数		73.53910524
-イベントハンドラ		72.41309784
-updateメソッド		72.07432862
-オブジェクト変数名		71.74199284
-モード		71.55417528
-ブラウザ		71.55417528
-setメソッド		71.26311286
-Dクラス		70.93631195
-右		69.71370023
-ファイルオブジェクト		68.87468452
-asyncResultメソッド		68.56904353
-画面幅		68.46877169
-引数...		67.88225099
-ディレクトリ		67.88225099
-//画像		67.80025028
-デフォルト		67.5499815
-動作モード		66.5886632
-衝突点オブジェクト		66.23545864
-音声ファイル形式		66.12591068
+機能	feature	79.59899497
+//進行方向	//direction	76.59382775
+Buttonクラス	Button class	76.02845937
+非同期メソッド	asynchronous method	74.80747745
+複数	multiple	73.53910524
+イベントハンドラ	event handler	72.41309784
+updateメソッド	update method	72.07432862
+オブジェクト変数名	field name	71.74199284
+ブラウザ	browser	71.55417528
+モード	mode	71.55417528
+setメソッド	set method	71.26311286
+Dクラス	D class	70.93631195
+右	right	69.71370023
+ファイルオブジェクト	file object	68.87468452
+asyncResultメソッド	asyncResult method	68.56904353
+画面幅	screen width	68.46877169
+ディレクトリ	directory	67.88225099
+引数...	argument …	67.88225099
+//画像	// image	67.80025028
+デフォルト	default	67.5499815
+動作モード	running state	66.5886632
+衝突点オブジェクト	contact point object	66.23545864
+音声ファイル形式	sound file format	66.12591068
 ～		66
-getAtメソッド		65.51379841
-横		64.80740698
-ゲーム		64.14047084
-Viewオブジェクト		63.89328809
-内容		63.49803147
-初期値		62.70369851
-ドラッグ		61.23724357
-画面下部		61.06766283
-TouchFingerオブジェクト		61.04638158
-Mapクラス		60.96186525
-部分		60.08327554
-左		59.86651819
-ループ終端位置		59.42409773
-横位置		58.67079134
-y方向		58.195187
-左上		58
-待機		57.96550698
-onメソッド		57.6594629
-//パネル		56.83295277
-//待機可能モード		56.58200891
-参考		56.56854249
+getAtメソッド	getAt method	65.51379841
+横	horizontal	64.80740698
+ゲーム	game	64.14047084
+Viewオブジェクト	View object	63.89328809
+内容	contant	63.49803147
+初期値	initial value	62.70369851
+ドラッグ	drag	61.23724357
+画面下部	bottom of the screen	61.06766283
+TouchFingerオブジェクト	TouchFinger object	61.04638158
+Mapクラス	Map class	60.96186525
+部分	part	60.08327554
+左	left	59.86651819
+ループ終端位置	loop end position	59.42409773
+横位置	horizontal position	58.67079134
+y方向	y direction	58.195187
+左上	upper-left	58
+待機	wait	57.96550698
+onメソッド	on method	57.6594629
+//パネル	// panel	56.83295277
+//待機可能モード	// waitable mode	56.58200891
+参考	see also	56.56854249
 可能性		56.4785586
-//プレイヤー		55.54813155
-縦		55.47972603
-再生速度		55.1037108
-waitForメソッド		55.09031823
-playSEメソッド		55.09031823
-withinメソッド		55.09031823
-onUpdateメソッド		55.09031823
-initBodyメソッド		55.09031823
-//待機不能モード		54.86120944
-Labelクラス		54.69555054
-//移動方向		54.43849408
-場所		54
-mzoファイル		53.98737046
-ダウンロード版		53.9179915
-背景		53.74011537
-他		53
-壁		53
-ファイルシステム		52.80925064
-表示モード		52.6484433
-メソッド定義		51.42678264
-walkメソッド		51.42678264
-x方向		51.04501917
-量		50.59644256
-種類一覧		50.45378492
-パターン番号		50.45378492
-引数リスト		50.10714312
-ループ始端位置		48.71751838
-//Enemyオブジェクト		48.0438769
-Colorオブジェクト		47.91996607
-Playerオブジェクト		47.91996607
-オブジェクト作成		47.77137524
-Labelオブジェクト		47.77137524
-文字色		47.19709194
-ピクセル数		46.9275534
-力		46.7653718
-スクロール		46.66904756
-APadクラス		46.5964598
-基本クラス		46.5964598
-Targetクラス		46.5964598
-親クラス		46.5964598
-縦方向		46.48536013
-printメソッド		46.46934384
-setAtメソッド		46.46934384
-斜め移動		46.36182186
-BGM再生		46.21055778
-仕様		45.36518489
-範囲		45.254834
+//プレイヤー	// player	55.54813155
+縦	vertical	55.47972603
+再生速度	playback rate	55.1037108
+initBodyメソッド	initBody method	55.09031823
+onUpdateメソッド	onUpdate method	55.09031823
+playSEメソッド	playSE method	55.09031823
+waitForメソッド	waitFor method	55.09031823
+withinメソッド	within method	55.09031823
+//待機不能モード	// non-waitable mode	54.86120944
+Labelクラス	Label class	54.69555054
+//移動方向	// move direction	54.43849408
+場所	position	54
+mzoファイル	mzo file	53.98737046
+ダウンロード版	application version	53.9179915
+背景	background	53.74011537
+他	other	53
+壁	wall	53
+ファイルシステム	file system	52.80925064
+表示モード	display mode	52.6484433
+walkメソッド	walk method	51.42678264
+メソッド定義	method definition	51.42678264
+x方向	x direction	51.04501917
+量	amount	50.59644256
+パターン番号	pattern number	50.45378492
+種類一覧	種類 list●	50.45378492
+引数リスト	argument list	50.10714312
+ループ始端位置	loop start position	48.71751838
+//Enemyオブジェクト	//Enemy object	48.0438769
+Colorオブジェクト	Color object	47.91996607
+Playerオブジェクト	Player object	47.91996607
+Labelオブジェクト	Label object	47.77137524
+オブジェクト作成	create object	47.77137524
+文字色	text color	47.19709194
+ピクセル数	pixels	46.9275534
+力	force	46.7653718
+スクロール	scroll	46.66904756
+APadクラス	APad class	46.5964598
+Targetクラス	Target class	46.5964598
+基本クラス	基本 class●	46.5964598
+親クラス	superclass	46.5964598
+縦方向	vertical direction	46.48536013
+printメソッド	print method	46.46934384
+setAtメソッド	setAt method	46.46934384
+斜め移動	diagonal move	46.36182186
+BGM再生	BGM playback	46.21055778
+仕様	specification	45.36518489
+範囲	range	45.254834
 描画		45.254834
-マスター音量		45.05301734
-領域		44.97777229
+マスター音量	master volumne	45.05301734
+領域	area	44.97777229
 分		44.72135955
-//画面		44.57814612
-モジュール		44.27188724
-//敵		44.02261592
-ゲーム開始		43.86223942
-移動方向		43.4011062
+//画面	// screen	44.57814612
+モジュール	module	44.27188724
+//敵	// enemy	44.02261592
+ゲーム開始	game start	43.86223942
+移動方向	direction	43.4011062
 参照		43.30127019
-listenerオブジェクト		43.30057735
-Promiseオブジェクト		43.30057735
-Canvasオブジェクト		43.30057735
-AsyncResultオブジェクト		43.30057735
-TimeStopperオブジェクト		43.30057735
-最大値		42.9704722
-イベント引数		42.75752188
-音声		42.42640687
-画面サイズ		42.09378968
-手前		42
-文字入力用		41.87477058
-最小値		41.8534009
-配列		41.56921938
-定義		41.56921938
+AsyncResultオブジェクト	AsyncResult object	43.30057735
+Canvasオブジェクト	Canvas object	43.30057735
+listenerオブジェクト	listener object	43.30057735
+Promiseオブジェクト	Promise object	43.30057735
+TimeStopperオブジェクト	TimeStopper object	43.30057735
+最大値	max value	42.9704722
+イベント引数	event argument	42.75752188
+音声	sound	42.42640687
+画面サイズ	screen size	42.09378968
+手前	front	42
+文字入力用	for text input	41.87477058
+最小値	min value	41.8534009
 種類		41.56921938
-Screenクラス		41.55963115
-移動量		41.22213661
-最大		41.10960958
-処理内容		40.58294481
-Matrixクラス		40.47923644
-角度		40.24922359
+定義	definition	41.56921938
+配列	array	41.56921938
+Screenクラス	Screen class	41.55963115
+移動量	velocity	41.22213661
+最大	maximum	41.10960958
+処理内容	behavior	40.58294481
+Matrixクラス	Matrix class	40.47923644
+角度	angle	40.24922359
 特定		40
 方法		39.79949748
-イベント処理		39.64506139
-省略可能		39.42261851
-右方向		39.08133375
-convertメソッド		39.07590465
-sendEventメソッド		39.07590465
-resizeメソッド		39.07590465
-scrollToメソッド		39.07590465
-hideメソッド		39.07590465
-registerEventHandlerメソッド		39.07590465
-//状態		39.00393575
-縦位置		38.14734029
-中心		38.10511777
+イベント処理	event handling	39.64506139
+省略可能	optional	39.42261851
+右方向	right direction	39.08133375
+convertメソッド	convert method	39.07590465
+hideメソッド	hide method	39.07590465
+registerEventHandlerメソッド	registerEventHandler method	39.07590465
+resizeメソッド	resize method	39.07590465
+scrollToメソッド	scrollTo method	39.07590465
+sendEventメソッド	sendEvent method	39.07590465
+//状態	// state	39.00393575
+縦位置	vertical position	38.14734029
+中心	center	38.10511777
 対応		37.94733192
-マップファイル		37.40633738
-メソッド宣言		37.40373873
-Dオブジェクト		37.17368389
-キー名		37.15186193
-サイズ		36.76955262
-//Itemオブジェクト		36.45657067
-横方向		35.74735281
-弾		35.35533906
-オブジェクトごと		35.35477336
-BGMマスター音量		35.154616
-指		34.78505426
-クリック		34.64101615
-音声ファイル対応状況		34.39191802
-変数p		34.15806389
-演奏		34
-効果		33.54101966
-押下状態		33.44995455
+マップファイル	map file	37.40633738
+メソッド宣言	method declaration	37.40373873
+Dオブジェクト	D object	37.17368389
+キー名	key name	37.15186193
+サイズ	size	36.76955262
+//Itemオブジェクト	//Item object	36.45657067
+横方向	horizontal direction	35.74735281
+弾	bullet	35.35533906
+オブジェクトごと	per object	35.35477336
+BGMマスター音量	BGM mater volume	35.154616
+指	finger	34.78505426
+クリック	click	34.64101615
+音声ファイル対応状況	supported sound files	34.39191802
+変数p	variable p	34.15806389
+演奏	playback	34
+効果	effect	33.54101966
+押下状態	press state	33.44995455
 追加		32.90896534
-スクロール基準点		32.51299448
-押下		32.40370349
-複数フレーム		32.01085873
-動き		32
-ピクセル		32
-InputBoxオブジェクト		31.94664405
+スクロール基準点	scroll pivot	32.51299448
+押下	press	32.40370349
+複数フレーム	multiple frames	32.01085873
+ピクセル	pixel	32
+動き	behavior	32
+InputBoxオブジェクト	InputBox object	31.94664405
 使用		31.74901573
-オブジェクトデータ		31.17003197
-互換クラス		31.16093074
+オブジェクトデータ	object data	31.17003197
+互換クラス	compatible class	31.16093074
 通常		31.11269837
-十字パッド		30.58908722
-言語仕様		30.54875874
-実例		30
-クラス変数名		29.9597904
-仕様変更		29.78946068
-//処理		29.62472051
-要素		29.39387691
+十字パッド	digital controller	30.58908722
+言語仕様	language specification	30.54875874
+言語	language	30.54875874
+実例	example	30
+クラス変数名	class variable name	29.9597904
+仕様変更	specification changed	29.78946068
+//処理	// process	29.62472051
 奥		29.39387691
-//左		29.23309046
-フレーム画像		28.98275349
-BodyActorオブジェクト		28.86705157
-newListenerメソッド		28.82973145
-//x座標		28.70782882
-再生位置		28.59655227
-BGMプレイヤー番号省略版メソッド		28.35603915
-//画面外		28.22385489
-メニュー		28
-横幅		27.85603636
-//スペースキー		27.78475544
-プロパティ		27.71281292
-自身		27.71281292
+要素	element	29.39387691
+//左	// left	29.23309046
+フレーム画像	frame image●	28.98275349
+BodyActorオブジェクト	BodyActor object	28.86705157
+newListenerメソッド	newListener method	28.82973145
+//x座標	// x-corrdinate	28.70782882
+再生位置	playback position	28.59655227
+BGMプレイヤー番号省略版メソッド	method without BGM player number	28.35603915
+//画面外	// out of the screen	28.22385489
+メニュー	menu	28
+横幅	width	27.85603636
+スペース	space	27.78475544
+プロパティ	property	27.71281292
 形式		27.71281292
-Label;//Labelクラス		27.48697372
-縦幅		27.16770152
+自身	itself	27.71281292
+Label;//Labelクラス	Label;//Label class	27.48697372
+縦幅	height	27.16770152
 元		27
-数値		26.87005769
-例外		26.87005769
-オブジェクト同士		26.86381846
-BaseActorオブジェクト		26.86381846
+数値	number	26.87005769
+例外	exception	26.87005769
+BaseActorオブジェクト	BaseActor object	26.86381846
+オブジェクト同士	each object	26.86381846
+エラー	error	26.83281573
 速度		26.83281573
-エラー		26.83281573
-プロジェクト編集画面		26.64219138
-SEマスター音量		26.51763361
-衝突点		26.40878322
-フレームごと		26.37396602
-待機系メソッド一覧		26.26105561
-//マウス		26.17600403
-列		26.15339366
-ベクトルv		26.05693605
-playBGMメソッド		26.0506031
-parallelメソッド		26.0506031
+プロジェクト編集画面	project edit page	26.64219138
+SEマスター音量	SE master volume	26.51763361
+衝突点	contact point	26.40878322
+フレームごと	per frame	26.37396602
+待機系メソッド一覧	list of built-in waitable methods	26.26105561
+//マウス	// mouse	26.17600403
+列	column	26.15339366
+ベクトルv	vector v	26.05693605
+parallelメソッド	parallel method	26.0506031
+playBGMメソッド	playBGM method	26.0506031
 基準		25.92296279
-キャラクタパターン番号		25.90679875
-//下方向		25.37699191
-//指		25.33765744
-オプション		25.29822128
-Enemyクラス		25.22891659
-ツイート機能テスト		24.68632617
-単位		24.59674775
-Colorクラス		24.3847461
-タッチパネル		24.24871131
-replaceColorメソッド		24.24281783
-setFillStyleメソッド		24.24281783
-pauseBGMメソッド		24.24281783
-resumeBGMメソッド		24.24281783
-stopBGMメソッド		24.24281783
-decodeSoundメソッド		24.24281783
-toArrayメソッド		24.24281783
-allWithinメソッド		24.24281783
-maxメソッド		24.24281783
-nearestメソッド		24.24281783
-allContactPointsメソッド		24.24281783
-crashToメソッド		24.24281783
-appearメソッド		24.24281783
-contactToメソッド		24.24281783
-isDeadメソッド		24.24281783
-fillRectメソッド		24.24281783
-findTouchメソッド		24.24281783
-runAsyncメソッド		24.24281783
-runPromiseメソッド		24.24281783
-setFrameRateメソッド		24.24281783
-killメソッド		24.24281783
-再生不可		24.21920083
-チュートリアル		24
-最小		24
-秒		24
-//y座標		23.90903089
-ダウンロード		23.4520788
-Panelクラス		23.2982299
-クラス群		23.2982299
-;//Enemyクラス		23.19107808
-標準ライブラリ		23.16825644
-設定値		22.92166448
-BGMメソッド		22.8675
-フレームあたり		22.76970039
-右下		22.63380173
-重力		22.627417
-ブラウザ版		22.56361856
-チャンネル		22.5166605
+キャラクタパターン番号	graphic number	25.90679875
+//下方向	//downward	25.37699191
+//指	// finger	25.33765744
+オプション	option	25.29822128
+Enemyクラス	Enemy class	25.22891659
+ツイート機能テスト	tweet feature test	24.68632617
+単位	unit	24.59674775
+Colorクラス	Color class	24.3847461
+タッチパネル	touch panel	24.24871131
+allContactPointsメソッド	allContactPoints method	24.24281783
+allWithinメソッド	allWithin method	24.24281783
+appearメソッド	appear method	24.24281783
+contactToメソッド	contactTo method	24.24281783
+crashToメソッド	crashTo method	24.24281783
+decodeSoundメソッド	decodeSound method	24.24281783
+fillRectメソッド	fillRect method	24.24281783
+findTouchメソッド	findTouch method	24.24281783
+isDeadメソッド	isDead method	24.24281783
+killメソッド	kill method	24.24281783
+maxメソッド	max method	24.24281783
+nearestメソッド	nearest method	24.24281783
+pauseBGMメソッド	pauseBGM method	24.24281783
+replaceColorメソッド	replaceColor method	24.24281783
+resumeBGMメソッド	resumeBGM method	24.24281783
+runAsyncメソッド	runAsync method	24.24281783
+runPromiseメソッド	runPromise method	24.24281783
+setFillStyleメソッド	setFillStyle method	24.24281783
+setFrameRateメソッド	setFrameRate method	24.24281783
+stopBGMメソッド	stopBGM method	24.24281783
+toArrayメソッド	toArray method	24.24281783
+再生不可	not playable	24.21920083
+チュートリアル	tutorial	24
+最小	minimum	24
+秒	seconds	24
+//y座標	// y-corrdinate	23.90903089
+ダウンロード	download	23.4520788
+Panelクラス	Panel class	23.2982299
+クラス群	classes	23.2982299
+;//Enemyクラス	;//Enemy class	23.19107808
+標準ライブラリ	bulit-in library	23.16825644
+設定値	value	22.92166448
+BGMメソッド	BGM method	22.8675
+フレームあたり	per frame	22.76970039
+右下	right-downward	22.63380173
+重力	gravity	22.627417
+ブラウザ版	browser version	22.56361856
+チャンネル	channel	22.5166605
 ド		22.36067977
 //奥		22.2999697
-一覧		22.04540769
-//色		22.00375561
+一覧	list	22.04540769
+//色	// color	22.00375561
 項目		22
-四角形		22
-入力デバイス		21.9089023
-ファイルEnemy		21.85497728
-イベント引数...		21.37876094
+四角形	rectangle	22
+入力デバイス	input device	21.9089023
+ファイルEnemy	file Enemy	21.85497728
+イベント引数...	event argument …	21.37876094
 //ド		21.30634532
-ツイート		21.16601049
-スレッド		21
+ツイート	tweet	21.16601049
+スレッド	thread	21
 未満		21
 開始声		20.97444318
 操作		20.78460969
-RGB値		20.64783773
-矢印キー		20.63874377
-Kernelクラス		20.50504558
-EventHandlerクラス		20.50504558
-FadeEffectクラス		20.50504558
-GIFWriterクラス		20.50504558
-フレーム待機		20.49390153
-native宣言		20.48971782
-横座標		20.16012911
-ウィンドウ		20
+RGB値	RGB value	20.64783773
+矢印キー	arrow key	20.63874377
+矢印	arrow	20.63874377
+EventHandlerクラス	EventHandler class	20.50504558
+FadeEffectクラス	FadeEffect class	20.50504558
+GIFWriterクラス	GIFWriter class	20.50504558
+Kernelクラス	Kernel class	20.50504558
+フレーム待機	frame wait	20.49390153
+native宣言	native declaration	20.48971782
+横座標	horizontal coordinate	20.16012911
+ウィンドウ	window	20
+環境	environment	20
+呼び出し	call	20
 最初		20
-呼び出し		20
-環境		20
 ;//経過		19.85850552
-//マップ		19.74465127
-平行移動		19.66965517
-移動距離		19.66965517
-縦座標		19.66196351
-移動速度		19.60866326
-生成		19.59591794
-表示クラス		19.59139801
-;//マウス座標		19.46373928
-//getメソッド		19.10708285
-使い方		19.05255888
-音楽		19.05255888
-モジュールクラス群		19.00649116
-床		19
-ページクラス		18.94817734
-色指定方法		18.44700622
+//マップ	// map	19.74465127
+移動距離	moved distance	19.66965517
+平行移動	translation	19.66965517
+縦座標	vertical coordinate	19.66196351
+移動速度	velocity	19.60866326
+生成	生成	19.59591794
+表示クラス	display class●	19.59139801
+//マウス座標	// mouse position	19.46373928
+//getメソッド	//get method	19.10708285
+音楽	music	19.05255888
+使い方	usage	19.05255888
+モジュールクラス群	module classes	19.00649116
+床	floor	19
+ページクラス	page class	18.94817734
+色指定方法	color format	18.44700622
 開始		18.33030278
-互換性		18.21160287
-指オブジェクト		18.14919783
-タッチ判定		18.0756534
-//dieメソッド		18.06507272
-デバイス		17.88854382
-エコノミーモード		17.88854382
-pngファイル		17.76284382
-モジュールクラス名		17.71795119
-モジュールクラス名...		17.71795119
-画面左上		17.69825842
-整数乱数		17.61368335
-処理速度		17.58754784
-イベント変数		17.57328473
-コピー元		17.47770378
-ダウンロード版Tonyu		17.17427313
-継承		17.1464282
-フレームレート		17.07727529
-個数		17
-コンソール		17
-aファイル		16.9713811
+互換性	compatibility	18.21160287
+指オブジェクト	finger object	18.14919783
+タッチ判定	touch check	18.0756534
+//dieメソッド	//die method	18.06507272
+エコノミーモード	economy mode	17.88854382
+デバイス	device	17.88854382
+pngファイル	PNG file	17.76284382
+モジュールクラス名	module class name	17.71795119
+モジュールクラス名...	module class name	17.71795119
+画面左上	upper-left of the screen 	17.69825842
+整数乱数	integer random value	17.61368335
+整数	integer	17.61368335
+処理速度	speed	17.58754784
+イベント変数	event variable	17.57328473
+コピー元	source	17.47770378
+ダウンロード版Tonyu	application version	17.17427313
+継承	inheritance	17.1464282
+フレームレート	frame rate	17.07727529
+コンソール	console	17
+個数	number	17
+aファイル	a file	16.9713811
+音符	note	16.97056275
 変換		16.97056275
-音符		16.97056275
-実数乱数		16.94780612
-ファイル名一覧		16.92662221
-フィールド名		16.85146372
-//中身		16.72497727
+実数乱数	floating point random value	16.94780612
+実数	floating point number	16.94780612
+ファイル名一覧	list of file names	16.92662221
+フィールド名	field name	16.85146372
+//中身	// content	16.72497727
 可		16.70329309
-無限ループ		16.66404738
-//asyncResultオブジェクト		16.60502282
-//初期設定		16.57993141
-//移動		16.51455832
-画面真ん中		16.47008529
-相対パス		16.4133888
-プロジェクト選択画面		16.31187531
-;//画面外		16.31187531
-x軸		16.3074315
-グラフィック		16
-オブジェクト生成		15.97332202
-オブジェクトB		15.97332202
+無限ループ	infinite loop	16.66404738
+//asyncResultオブジェクト	//asyncResult object	16.60502282
+初期設定	initialization	16.57993141
+//移動	// move	16.51455832
+画面真ん中	center of screen	16.47008529
+相対パス	relative path	16.4133888
+画面外	out of screen	16.31187531
+プロジェクト選択画面	list of projects	16.31187531
+x軸	x-axis	16.3074315
+グラフィック	graphics	16
+オブジェクトB	object B	15.97332202
+オブジェクト生成	instantiation	15.97332202
+プロトタイプチェーン	prototype chains	15.87450787
+押しっぱなし	keep pressing	15.87450787
 先		15.87450787
-プロトタイプチェーン		15.87450787
-押しっぱなし		15.87450787
-//xキー		15.8641215
-スペースキー		15.82528399
-マップチップ一覧		15.7548583
-スマートフォン		15.73173142
-vx;//移動速度		15.66887782
-vy;//移動速度		15.66887782
-ソースコード		15.6508458
-ローカル変数		15.64040145
-ユーザ		15.58845727
-ラベル		15.58845727
-背景色		15.58310868
-１つ		15.55634919
-//walkメソッド		15.50659269
-初期位置		15.50482722
-Panelオブジェクト		15.26159539
-objオブジェクト		15.26159539
-物理運動		15.13613547
+//xキー	//x key	15.8641215
+スペースキー	space key	15.82528399
+マップチップ一覧	list of map chips	15.7548583
+スマートフォン	smartphone	15.73173142
+vx;//移動速度	vx;// horizontal velocity	15.66887782
+vy;//移動速度	vy;// vertical velocity	15.66887782
+ソースコード	source code	15.6508458
+ローカル変数	local variable	15.64040145
+ユーザ	user	15.58845727
+ラベル	label	15.58845727
+背景色	background color	15.58310868
+１つ	one	15.55634919
+//walkメソッド	//walk method	15.50659269
+初期位置	start position	15.50482722
+objオブジェクト	obj object	15.26159539
+Panelオブジェクト	Panel object	15.26159539
+物理運動	physics motion	15.13613547
 //事前		15.11272298
-待機動作		14.98330548
-HSL値		14.64563946
-マップ配列		14.58993335
-{//プレイヤー		14.5120345
-子クラス		14.49925678
-targetオブジェクト		14.43352578
-オブジェクトそのもの		14.43352578
-dragメソッド		14.41486572
-実行モード		14.22623528
-キーボード		14
-パネル自身		13.99854205
-新規作成		13.99854205
-関数部分		13.82018025
-objメソッド		13.77257956
-拡大		13.74772708
-グローバル変数名		13.72202808
-フィールドp		13.67234958
-b未満		13.6346324
-関数リテラル		13.46090734
-BGMプレイヤー番号指定版メソッド		13.44616297
-fileオブジェクト		13.43190923
-オブジェクトA		13.43190923
+待機動作	waiting behavior	14.98330548
+HSL値	HSL value	14.64563946
+マップ配列	array data of map 	14.58993335
+{//プレイヤー	{// player	14.5120345
+子クラス	subclass	14.49925678
+targetオブジェクト	target object	14.43352578
+オブジェクトそのもの	object itself	14.43352578
+そのもの	itself	14.43352578
+dragメソッド	drag method	14.41486572
+実行モード	run mode	14.22623528
+キーボード	keyboard	14
+パネル自身	panel itself	13.99854205
+新規作成	new	13.99854205
+関数部分	function part	13.82018025
+部分	part	13.82018025
+objメソッド	obj method	13.77257956
+拡大	拡大	13.74772708
+グローバル変数名	global variable name	13.72202808
+フィールドp	field p	13.67234958
+b未満	less than b	13.6346324
+関数リテラル	function literal	13.46090734
+BGMプレイヤー番号指定版メソッド	method with BGM player number	13.44616297
+fileオブジェクト	file object	13.43190923
+オブジェクトA	object A	13.43190923
 付点		13.41640786
-リファレンス		13.34166406
-相対座標		13.31844383
-座標変換		13.31844383
+リファレンス	reference	13.34166406
+座標変換	coordinate conversion	13.31844383
+相対座標	relative coordinate	13.31844383
 用途		13.26649916
-初期状態		13.25964132
-整数		13.22875656
-文		13.22875656
-\プロパティ名		13.14584222
-衝突		13.07669683
-入力部分		13.02711125
-multメソッド		13.02530155
-fooメソッド		13.02530155
-キャラクター		13
-確率		13
-y成分		12.97248903
-//retryメソッド		12.91207888
-文字サイズ		12.84983033
-進行方向		12.80434349
-GIF画像		12.80434349
+初期状態	initial state	13.25964132
+文	statement	13.22875656
+\プロパティ名	\ property name	13.14584222
+衝突	collision	13.07669683
+入力部分	input field	13.02711125
+fooメソッド	foo method	13.02530155
+multメソッド	mult method	13.02530155
+キャラクター	object	13
+確率	probability	13
+y成分	y-part	12.97248903
+//retryメソッド	//retry method	12.91207888
+文字サイズ	text size	12.84983033
+GIF画像	GIF image	12.80434349
+進行方向	direction	12.80434349
 BGM系		12.7388202
-;//プレイヤー自身		12.7310456
-パラメタ		12.72792206
-継承宣言		12.71188731
-マクロ変数x		12.66792976
-ファイル形式		12.56022732
-プログラムファイル		12.56022732
-秒数		12.44354671
-宣言		12.36931688
-マウスカーソル		12.35860286
-入力欄		12.32028115
-{//マップチップ		12.26156061
-度数法		12.24744871
-中身		12.24744871
-Viewクラス		12.19237305
-Playerクラス		12.19237305
-枠色		12.15662888
-paramオブジェクト		12.13710009
-colorオブジェクト		12.13710009
-ネイティブオブジェクト		12.13710009
-windowオブジェクト		12.13710009
-canvasオブジェクト		12.13710009
-オブジェクト１つ		12.13710009
-Errorオブジェクト		12.13710009
-例外オブジェクト		12.13710009
-Shooterオブジェクト		12.13710009
-属性		12.12435565
-fileメソッド		12.12140891
-startWalkメソッド		12.12140891
-文字列データ		12.11943837
-{//タッチオブジェクト		12.0912269
-Playerオブジェクト自身		12.0912269
-ダイアログ		12
-円		12
-エディタ		12
-ランダム		12
-ピクセル単位		11.96279025
-キー入力		11.91578427
-;//パネル		11.77132383
-色名		11.75750499
-//効果音		11.70822275
-;//自身		11.65180252
+;//プレイヤー自身	;// player itself	12.7310456
+パラメタ	parameter	12.72792206
+継承宣言	extends statement	12.71188731
+マクロ変数x	macro variable x	12.66792976
+ファイル形式	file format	12.56022732
+プログラムファイル	program file	12.56022732
+秒数	duration in seconds	12.44354671
+宣言	declaration	12.36931688
+マウスカーソル	mouse pointer	12.35860286
+入力欄	input area	12.32028115
+//マップチップ	// map chip	12.26156061
+中身	content	12.24744871
+度数法	degree	12.24744871
+Playerクラス	Player class	12.19237305
+Viewクラス	View class	12.19237305
+枠色	border color	12.15662888
+canvasオブジェクト	canvas object	12.13710009
+colorオブジェクト	color object	12.13710009
+Errorオブジェクト	Error object	12.13710009
+paramオブジェクト	param object	12.13710009
+Shooterオブジェクト	Shooter object	12.13710009
+windowオブジェクト	window object	12.13710009
+オブジェクト１つ	single object	12.13710009
+ネイティブオブジェクト	native object	12.13710009
+例外オブジェクト	exception object	12.13710009
+属性	attribute	12.12435565
+fileメソッド	file method	12.12140891
+startWalkメソッド	startWalk method	12.12140891
+文字列データ	string data	12.11943837
+//タッチオブジェクト	// touch object	12.0912269
+Playerオブジェクト自身	Player object itself	12.0912269
+エディタ	editor	12
+ダイアログ	dialog	12
+ランダム	random	12
+円	circle	12
+ピクセル単位	in pixel	11.96279025
+キー入力	key input	11.91578427
+//パネル	// panel	11.77132383
+色名	color name	11.75750499
+//効果音	// sound effect	11.70822275
+;//自身	;// itself	11.65180252
 標準		11.61895004
-mainメソッド処理終了		11.5964682
-setモード		11.57003043
-z成分		11.50097588
-main関数		11.47326725
-/*待機可能モード		11.4642073
-GIFファイル		11.34944657
-フォルダ		11.3137085
-注意		11.3137085
-背景音		11.3137085
-アニメーション		11.3137085
+mainメソッド処理終了	end of main method	11.5964682
+setモード	set mode	11.57003043
+z成分	z-part	11.50097588
+main関数	main function	11.47326725
+/*待機可能モード	/* waitable mode	11.4642073
+GIFファイル	GIF file	11.34944657
+アニメーション	animation	11.3137085
+フォルダ	directory	11.3137085
 外		11.3137085
+注意		11.3137085
+背景音	background sound	11.3137085
 撮影		11.18033989
-プロジェクト一覧ページ		11.1633265
-/*待機不能モード		11.11555227
-ピコピコ音		11.07291783
-停止		11
-場面		11
-省略値		10.97039156
-existsメソッド		10.95292938
-recursiveメソッド		10.95292938
-relメソッド		10.95292938
-copyメソッド		10.95292938
-同名メソッド		10.95292938
-applyメソッド		10.95292938
-attrメソッド		10.95292938
-maxObjメソッド		10.95292938
-maxsメソッド		10.95292938
-nearestsメソッド		10.95292938
-randomメソッド		10.95292938
-sliceメソッド		10.95292938
-sortメソッド		10.95292938
-addRevoluteJointメソッド		10.95292938
-allメソッド		10.95292938
-allContactsメソッド		10.95292938
-allCrashメソッド		10.95292938
-applyForceメソッド		10.95292938
-applyImpulseメソッド		10.95292938
-applyTorqueメソッド		10.95292938
-clearRectメソッド		10.95292938
-contactPointメソッド		10.95292938
-addPatternメソッド		10.95292938
-waitメソッド		10.95292938
-drawSpriteメソッド		10.95292938
-extendメソッド		10.95292938
-fillTextメソッド		10.95292938
-getOnメソッド		10.95292938
-getOnAtメソッド		10.95292938
-getButtonメソッド		10.95292938
-getDownメソッド		10.95292938
-getLeftメソッド		10.95292938
-getPixelメソッド		10.95292938
-getRightメソッド		10.95292938
-getUpメソッド		10.95292938
-getkeyメソッド		10.95292938
-loadPageメソッド		10.95292938
-currentTimeメソッド		10.95292938
-requestDrawFrameメソッド		10.95292938
-rndメソッド		10.95292938
-rndFloatメソッド		10.95292938
-screenOutメソッド		10.95292938
-selectLayerメソッド		10.95292938
-setOnメソッド		10.95292938
-setOnAtメソッド		10.95292938
-setPanelメソッド		10.95292938
-setPivotメソッド		10.95292938
-showメソッド		10.95292938
-timeStopメソッド		10.95292938
-releaseメソッド		10.95292938
-releaseAllメソッド		10.95292938
-updateExメソッド		10.95292938
-waitEventメソッド		10.95292938
-グローバル変数一覧		10.94243683
-ピクセルx		10.90543672
-;//マウス		10.84322404
-拡大率		10.80061723
-プロジェクトオプション		10.66967646
-Webブラウザ		10.66967646
-//エラー		10.65317266
-列数		10.60613028
-Twitterアカウント名		10.5908649
-parallelメソッド自身		10.55355385
-情報		10.39230485
-中央		10.39230485
-サウンド		10.39230485
-クリック動作		10.36008026
+プロジェクト一覧ページ	project list page	11.1633265
+/*待機不能モード	/* non-waitable mode	11.11555227
+ピコピコ音	chiptunes	11.07291783
+場面	scene	11
+停止	stop	11
+省略値	default value	10.97039156
+addPatternメソッド	addPattern method	10.95292938
+addRevoluteJointメソッド	addRevoluteJoint method	10.95292938
+allContactsメソッド	allContacts method	10.95292938
+allCrashメソッド	allCrash method	10.95292938
+allメソッド	all method	10.95292938
+applyForceメソッド	applyForce method	10.95292938
+applyImpulseメソッド	applyImpulse method	10.95292938
+applyTorqueメソッド	applyTorque method	10.95292938
+applyメソッド	apply method	10.95292938
+attrメソッド	attr method	10.95292938
+clearRectメソッド	clearRect method	10.95292938
+contactPointメソッド	contactPoint method	10.95292938
+copyメソッド	copy method	10.95292938
+currentTimeメソッド	currentTime method	10.95292938
+drawSpriteメソッド	drawSprite method	10.95292938
+existsメソッド	exists method	10.95292938
+extendメソッド	extend method	10.95292938
+fillTextメソッド	fillText method	10.95292938
+getButtonメソッド	getButton method	10.95292938
+getDownメソッド	getDown method	10.95292938
+getkeyメソッド	getkey method	10.95292938
+getLeftメソッド	getLeft method	10.95292938
+getOnAtメソッド	getOnAt method	10.95292938
+getOnメソッド	getOn method	10.95292938
+getPixelメソッド	getPixel method	10.95292938
+getRightメソッド	getRight method	10.95292938
+getUpメソッド	getUp method	10.95292938
+loadPageメソッド	loadPage method	10.95292938
+maxObjメソッド	maxObj method	10.95292938
+maxsメソッド	maxs method	10.95292938
+nearestsメソッド	nearests method	10.95292938
+randomメソッド	random method	10.95292938
+recursiveメソッド	recursive method	10.95292938
+releaseAllメソッド	releaseAll method	10.95292938
+releaseメソッド	release method	10.95292938
+relメソッド	rel method	10.95292938
+requestDrawFrameメソッド	requestDrawFrame method	10.95292938
+rndFloatメソッド	rndFloat method	10.95292938
+rndメソッド	rnd method	10.95292938
+screenOutメソッド	screenOut method	10.95292938
+selectLayerメソッド	selectLayer method	10.95292938
+setOnAtメソッド	setOnAt method	10.95292938
+setOnメソッド	setOn method	10.95292938
+setPanelメソッド	setPanel method	10.95292938
+setPivotメソッド	setPivot method	10.95292938
+showメソッド	show method	10.95292938
+sliceメソッド	slice method	10.95292938
+sortメソッド	sort method	10.95292938
+timeStopメソッド	timeStop method	10.95292938
+updateExメソッド	updateEx method	10.95292938
+waitEventメソッド	waitEvent method	10.95292938
+waitメソッド	wait method	10.95292938
+同名メソッド	methods having same names	10.95292938
+グローバル変数一覧	list of global variables	10.94243683
+ピクセルx	pixel x●	10.90543672
+//マウス	// mouse	10.84322404
+拡大率	scaling rate	10.80061723
+Webブラウザ	Web browser	10.66967646
+プロジェクトオプション	project options	10.66967646
+//エラー	// error	10.65317266
+列数	number of columns	10.60613028
+Twitterアカウント名	Twitter account name	10.5908649
+parallelメソッド自身	parallel method itself	10.55355385
+サウンド	sound	10.39230485
+情報	information	10.39230485
+中央	center	10.39230485
+クリック動作	click behavior	10.36008026
 終声		10.36008026
-アナログパッド		10.22807776
-数学関数		10.22807776
-バーチャルパッド		10.22807776
-フレーム分スキップ		10.1215776
-//手前		10.07514865
-//無敵		10.07514865
-テキスト入力欄		10.02280294
-読み込み		10
-物体		10
-見た目		10
+アナログパッド	analog controller	10.22807776
+バーチャルパッド	screen controller	10.22807776
+数学	mathematics	
+数学関数	mathematical function	10.22807776
+フレーム分スキップ	frame skip	10.1215776
+//手前	// front	10.07514865
+無敵	invincible	10.07514865
+テキスト入力欄	text input field	10.02280294
+ゲージ	gauge	10
+スコア	score	10
+円形	circle	10
+見た目	visual	10
+先頭	first	10
+読み込み	read	10
+物体	object	10
 命令		10
-スコア		10
-ゲージ		10
-先頭		10
-円形		10
-//自分		9.995496959
-バージョン		9.899494937
+//自分	// itself	9.995496959
+バージョン	version	9.899494937
 程度		9.899494937
-同名		9.899494937
-;//パネル自身		9.864848297
-デコード		9.797958971
-サウンド再生		9.797958971
-初回再生		9.797958971
-矩形領域		9.729197116
-while文		9.729197116
-APIリファレンス		9.614247764
-処理};		9.565491826
-ローカルファイル		9.543708938
-vx;//※物理オブジェクト		9.44399844
-vy;//※物理オブジェクト		9.44399844
-setRow座標		9.417561945
-//ラベル		9.37598229
-オンライン版		9.361389277
-;//角度		9.361389277
-//zキー		9.305171887
-native変数		9.299838345
-ピクセル移動		9.272364372
-EventModクラス		9.264200136
-Padクラス		9.264200136
-Randomクラス		9.264200136
-PanelCharクラス		9.264200136
-FileWriterクラス		9.264200136
-Floorクラス		9.264200136
-Starクラス		9.264200136
-Ballクラス		9.264200136
+同名	same name	9.899494937
+//パネル自身	// panel itself	9.864848297
+サウンド再生	playback	9.797958971
+デコード	decode	9.797958971
+初回再生	playback at first time	9.797958971
+文	statement	9.729197116
+矩形	rectangle	9.729197116
+APIリファレンス	API reference	9.614247764
+処理};	behavior };●	9.565491826
+ローカルファイル	local file	9.543708938
+vx;//※物理オブジェクト	vx;//※ physics object	9.44399844
+vy;//※物理オブジェクト	vy;//※ physics object	9.44399844
+setRow座標	setRow coordinate	9.417561945
+//ラベル	// label	9.37598229
+;//角度	;// angle	9.361389277
+オンライン版	browser version	9.361389277
+//zキー	//z key	9.305171887
+native変数	native variable	9.299838345
+ピクセル移動	pixel move●	9.272364372
+Ballクラス	Ball class	9.264200136
+EventModクラス	EventMod class	9.264200136
+FileWriterクラス	FileWriter class	9.264200136
+Floorクラス	Floor class	9.264200136
+Padクラス	Pad class	9.264200136
+PanelCharクラス	PanelChar class	9.264200136
+Randomクラス	Random class	9.264200136
+Starクラス	Star class	9.264200136
 n未満		9.240210865
-ボタン枠		9.211558703
-要素数		9.180698776
-D表示		9.159951302
-デフォルト値		9.086202164
-BGMプレイヤー番号		9.083696006
-撮影開始		9.054038112
-右キー		9.054038112
-向き		9
-読み出し		9
+ボタン枠	border of button	9.211558703
+要素数	number of elements	9.180698776
+D表示	D display	9.159951302
+デフォルト値	default value	9.086202164
+BGMプレイヤー番号	BGM player number	9.083696006
+右キー	right arrow key	9.054038112
+撮影開始	caputure start	9.054038112
 もと		9
+曲	music	9
+向き	orientation	9
 実装		9
-曲		9
-フィールド宣言		8.988661719
-fooイベント		8.988661719
+読み出し		9
+fooイベント	foo event	8.988661719
+フィールド宣言	field declaration	8.988661719
 あたり		8.94427191
-ボタン文字		8.940776005
-左キー		8.899211173
-//画面上端		8.88995722
-Midiファイル		8.881421912
-ZIPファイル		8.881421912
-プログラム実行		8.853455358
-ぼかし効果		8.801117368
-playBGMメソッド呼び出し		8.787766757
-サブディレクトリ		8.738851891
-音質		8.660254038
+ボタン文字	caption of button	8.940776005
+左キー	left arrow key	8.899211173
+//画面上端	// top of the screen 	8.88995722
+Midiファイル	Midi file	8.881421912
+ZIPファイル	ZIP file	8.881421912
+プログラム実行	run	8.853455358
+ぼかし効果	feathering effect	8.801117368
+playBGMメソッド呼び出し	playBGM method call	8.787766757
+サブディレクトリ	subdirectory	8.738851891
 //↓		8.660254038
-幅w		8.562780572
-sy;//移動		8.413961735
+音質	sound quality	8.660254038
+幅w	width w	8.562780572
+sy;//移動	sy;// move	8.413961735
 a～b		8.377137084
-マクロ変数		8.268855523
-非同期		8.246211251
-タッチ操作		8.239068576
-プロジェクトディレクトリ		8.239068576
-画面中央		8.235042643
-Twitter投稿		8.206694399
-デコード済みデータ		8.184939955
-音声ファイル種別		8.175767652
-MathModモジュールクラス		8.157341004
-色情報		8.129627702
-基準点		8.050304776
-ファイルf		8.025270634
-csvファイル		8.025270634
-ファイルアクセス		8.025270634
-入力状態		8.021398367
-図形		8
-後ろ		8
-オクターブ番号		8
+マクロ変数	macro variable	8.268855523
+非同期	asynchronous	8.246211251
+タッチ操作	touch operation	8.239068576
+プロジェクトディレクトリ	directory of project 	8.239068576
+画面中央	center of screen 	8.235042643
+Twitter投稿	post to twitter	8.206694399
+デコード済みデータ	decoded data	8.184939955
+音声ファイル種別	sound file types	8.175767652
+MathModモジュールクラス	MathMod module class	8.157341004
+色情報	color data	8.129627702
+基準点	orignal point	8.050304776
+csvファイル	CSV file	8.025270634
+ファイルf	file f	8.025270634
+ファイルアクセス	file access	8.025270634
+入力状態	input state	8.021398367
+オクターブ番号	octave number	8
+コード	code	8
 一定		8
+互換	compatible	8
+後ろ	backward	8
 終端		8
-互換		8
-迷路		8
-コード		8
-フレーム分動作		7.947552829
-画面下中央		7.928229165
-拡張構文		7.896444078
-回転速度		7.871958685
-//r自身		7.837870098
-行数		7.720016691
-残り数		7.720016691
-横移動量		7.608783222
-;//ドラッグ開始		7.605485806
-クリック判定		7.599876072
-種類判定		7.599876072
-Chromiumベース		7.544600578
-Webサイト		7.544600578
+図形	figure	8
+迷路	maze	8
+フレーム分動作	frame 分 behavior●	7.947552829
+画面下中央	center-bottom of the screen 	7.928229165
+拡張構文	extended statement	7.896444078
+回転速度	rotation speed	7.871958685
+//r自身	//r itself	7.837870098
+行数	line number	7.720016691
+残り数	number of left	7.720016691
+横移動量	horizontal velocity	7.608783222
+;//ドラッグ開始	;// drag start	7.605485806
+クリック判定	click check	7.599876072
+種類判定	type check	7.599876072
+Chromiumベース	Chromium based	7.544600578
+Webサイト	Web site	7.544600578
 //速度		7.532930627
-コールバック		7.491652742
-縦移動量		7.482917011
-左右ボタン		7.473751412
-ローディング画面		7.441201032
-仮想画面		7.441201032
-画面左下		7.441201032
-画面右端		7.441201032
+コールバック	callback	7.491652742
+縦移動量	vertical move amount	7.482917011
+左右ボタン	left and right button	7.473751412
+ローディング画面	loading screen	7.441201032
+仮想画面	virtual screen	7.441201032
+画面右端	right side of the screen  	7.441201032
+画面左下	left-bottom of the screen	7.441201032
 変更点		7.400828045
-十字パッド右押下		7.360856155
-右回り		7.325683003
-右隣		7.325683003
-十字パッド左押下		7.297648277
-パネル幅		7.274271525
-十字パッド下押下		7.264548784
-効果音用		7.239808553
-十字パッド押下		7.236788819
-読み込み完了		7.13524269
-キャラクタ番号		7.11311764
-保存		7.071067812
-制御		7.071067812
-メモリ使用量		7.032455019
-左位置		7.005096472
-半径		7
+十字パッド右押下	digital controller right pressed	7.360856155
+右回り	clockwise	7.325683003
+右隣	neigbor on right	7.325683003
+十字パッド左押下	digital controller left pressed	7.297648277
+パネル幅	panel width	7.274271525
+十字パッド下押下	digital controller down pressed	7.264548784
+効果音用	for sound effect	7.239808553
+十字パッド押下	digital controller pressed	7.236788819
+読み込み完了	loading complate	7.13524269
+キャラクタ番号	graphic number	7.11311764
+制御	制御	7.071067812
+保存	保存	7.071067812
+メモリ使用量	memory usage	7.032455019
+左位置	left position	7.005096472
 書き込み		7
-数字		7
-条件		7
-チップサイズ		6.999271023
-描画処理		6.993430992
-タイトル		6.92820323
-行		6.92820323
-拡張子		6.92820323
-演算子		6.92820323
+条件	condition	7
+数字	number	7
+半径	radius	7
+チップサイズ	chip size	6.999271023
+描画処理	drawing routine	6.993430992
+...自身	... itself	6.92820323
+タイトル	title	6.92820323
+演算子	operator	6.92820323
+拡張子	extension	6.92820323
+行	line	6.92820323
 選択		6.92820323
-...自身		6.92820323
-//左クリック		6.902914987
-再生方法		6.779122449
-キーコード一覧		6.775717555
-Panel;//パネル		6.766725183
-不透明度		6.753296751
-出現位置		6.74027201
-十字パッド右矢印		6.708893829
-軸		6.708203932
+//左クリック	// left click●	6.902914987
+再生方法	playback 方法●	6.779122449
+キーコード一覧	key code list●	6.775717555
+Panel;//パネル	Panel;// panel●	6.766725183
+不透明度	不 opacity●	6.753296751
+出現位置	出現 position●	6.74027201
+十字パッド右矢印	十字 controller right arrow●	6.708893829
 経過		6.708203932
-タッチ開始		6.700737918
-初期設定		6.700737918
-タッチ開始位置		6.652626844
-十字パッド左矢印		6.65128437
+軸		6.708203932
+タッチ開始	touch start	6.700737918
+初期設定	initialization●	6.700737918
+タッチ開始位置	touch start position●	6.652626844
+十字パッド左矢印	十字 controller left arrow●	6.65128437
 使用可		6.647763503
 物理演算		6.640091518
-//プログラム		6.629820658
-十字パッド下矢印		6.621116549
-タッチパネル対応		6.619501839
-;//場所指定		6.603854498
-//着信音		6.597042868
-キーコード		6.506306247
+//プログラム	// program●	6.629820658
+十字パッド下矢印	十字 controller 下 arrow●	6.621116549
+タッチパネル対応	touch panel 対応●	6.619501839
+;//場所指定	;// position finger 定●	6.603854498
+//着信音	//着信 sound●	6.597042868
+キーコード	key code●	6.506306247
 //（x		6.484411468
-当たり判定専用		6.412058374
-左ボタン		6.402171746
-十字パッド矢印		6.395031435
-ゲームオーバー		6.355943656
+当たり判定専用	collision detection 専用●	6.412058374
+左ボタン	left button●	6.402171746
+十字パッド矢印	十字 controller arrow●	6.395031435
+ゲームオーバー	game over	6.355943656
 //ロード		6.334414361
-角度d		6.32455532
-;//無敵		6.26033832
+角度d	angle d●	6.32455532
 ;//摩擦		6.26033832
-リスト		6.164414003
-名称変更		6.160140576
-プレイヤー等		6.101558894
-十字パッド枠		6.095643517
-SE再生		6.054800208
-{//スペースキー		6.008202369
-パラメータ		6
+;//無敵	;//無 enemy●	6.26033832
+リスト	list	6.164414003
+名称変更	rename	6.160140576
+プレイヤー等	player 等●	6.101558894
+十字パッド枠	border of digital controller 	6.095643517
+SE再生	SE playback	6.054800208
+//スペースキー	// space key	6.008202369
+オクターブ	octave	6
+スクリーン	screen	6
+テンポ	tempo	6
+パラメータ	parameter	6
+奥行き	depth	6
+開発環境	IDE	6
 共通		6
-奥行き		6
-代入		6
-開発環境		6
-オクターブ		6
-テンポ		6
-負		6
 取得		6
-スクリーン		6
-n引数		5.981395125
-文字B		5.979057272
-ボタン押下		5.957892136
-彩度		5.943655732
-トップレベル		5.885661913
-機能拡張		5.870892256
-v自身		5.82590126
-パッド斜め入力有効		5.818280654
-音声データ関連		5.787626545
-フレーム経過		5.692425098
-終了		5.656854249
-発声		5.656854249
-ポルタメント		5.656854249
-エンベロープ		5.656854249
-ライブラリ		5.656854249
-アクセス		5.656854249
-代わり		5.656854249
-対象		5.656854249
+代入	assign	6
+負	negative	6
+n引数	`n` arguments	5.981395125
+文字B	text B	5.979057272
+ボタン押下	button press	5.957892136
+彩度	Saturation	5.943655732
+トップレベル	top-level	5.885661913
+機能拡張	feature 拡張●	5.870892256
+v自身	v itself	5.82590126
+パッド斜め入力有効	controller 斜め input 有効●	5.818280654
+音声データ関連	sound data 関連●	5.787626545
+フレーム経過	frame 経過●	5.692425098
 };//★		5.656854249
-プログラム開始		5.634626495
-ピクセル右		5.566315367
-初期化方法		5.501302646
-関数ブロック		5.49539241
-カーソルキー		5.471129599
-ディレクトリ直下		5.421612022
-//↓敵		5.421612022
-処理};callbacks		5.411592411
-文字C		5.402688131
-画像そのもの		5.383563271
-フレームスキップ		5.383563271
-組み込み宣言		5.344690236
-角度a		5.318295897
-不透明部分		5.318295897
-描画機能		5.304950005
-JSON形式		5.264296052
-プロジェクト自身		5.264296052
+アクセス	access	5.656854249
+エンベロープ	envelope	5.656854249
+ポルタメント	portament	5.656854249
+ライブラリ	library	5.656854249
+終了		5.656854249
+対象	target	5.656854249
+ブロック	block	5.656854249
+発声		5.656854249
+プログラム開始	startup	5.634626495
+ピクセル右	pixel right●	5.566315367
+初期化方法	how to initialize	5.501302646
+関数ブロック	function ブロック●	5.49539241
+カーソルキー	cursor key●	5.471129599
+//↓敵	//↓ enemy●	5.421612022
+ディレクトリ直下	directory 直下●	5.421612022
+処理};callbacks	behavior };callbacks●	5.411592411
+文字C	text C	5.402688131
+フレームスキップ	frame skip	5.383563271
+画像そのもの	image itself	5.383563271
+組み込み宣言	組み込み declaration●	5.344690236
+角度a	angle a●	5.318295897
+不透明部分	opacity part	5.318295897
+描画機能	描画 feature●	5.304950005
 ;//密度		5.264296052
-十字パッド中身		5.232343243
-実行状態		5.208581374
+JSON形式		5.264296052
+プロジェクト自身	project itself	5.264296052
+十字パッド中身	十字 controller content●	5.232343243
+実行状態	running state	5.208581374
 出現		5.196152423
-右回転		5.180040128
-敵キャラクタ		5.180040128
-false;//タッチ		5.139593174
-左クリック		5.09145979
-音楽作成ソフト		5.084605814
-//左上		5.037574325
-//メニュー		5.037574325
-実行速度		5.029733719
-文字A		5.027767827
-属性名		5.009970139
-等価		5
-時点		5
-スプライト		5
-後述		5
-配置		5
-最後		5
-注釈		5
-ファイルサイズ		5
-正		5
-影響		5
-パン		5
-即座		5
-添字		5
-;//★		5
-同等		5
-エラーメッセージ		5
-連続		5
-//↑		5
+右回転	clockwise-rotation	5.180040128
+敵キャラクタ	enemy object●	5.180040128
+false;//タッチ	false;// touch●	5.139593174
+左クリック	left click●	5.09145979
+音楽作成ソフト	sound 楽作成ソフト●	5.084605814
+//メニュー	// menu●	5.037574325
+//左上	// upper-left●	5.037574325
+実行速度	run 速度●	5.029733719
+文字A	text A●	5.027767827
+属性名	attribute name●	5.009970139
+描画	drawing	5
 //→		5
-実行例		4.965647592
-角度r		4.949232004
-並行処理		4.945102478
-並列処理		4.945102478
-デコード機能		4.936812252
-描画横位置		4.935160586
-トップレベルスコープ		4.932424149
-Midi再生		4.898979486
-回転力		4.898979486
-プログラム自身		4.898979486
-複数指定可		4.873125245
-描画縦位置		4.853522045
-//ロード完了		4.841567345
-コンストラクタ呼び出し		4.83654235
-分割数指定		4.783999465
-左右軸		4.775301928
-マクロ機能		4.716841683
-//---パターン		4.69525374
-アップロード		4.680694639
-onモード		4.680694639
-COMプレイヤー		4.636182186
-無名関数		4.621055778
-floor関数		4.621055778
-表示方法		4.579975651
-背景音用		4.57885697
-;//反発係数		4.57885697
-データd		4.56690854
-マウス操作		4.559014114
-改行文字		4.543101082
-属性値		4.543101082
-メインループ		4.49433086
-*.mzo形式		4.478079023
-矢印		4.472135955
+;//★		5
+エラーメッセージ	error message	5
+スプライト	sprite	5
+パン	pan	5
+ファイルサイズ	file size●	5
+影響		5
+後述		5
+最後		5
+時点		5
+正		5
+即座		5
+注釈		5
+添字	index	5
+等価		5
+同等		5
+配置		5
+連続		5
+実行例	example	4.965647592
+角度r	angle r	4.949232004
+並行処理	parallel processing	4.945102478
+並列処理	parallel processing	4.945102478
+デコード機能	decode feature	4.936812252
+描画横位置	horizontal position of the drawing	4.935160586
+トップレベルスコープ	top-level scope	4.932424149
+Midi再生	MIDI playback	4.898979486
+プログラム自身	program itself	4.898979486
+回転力	torque	4.898979486
+複数指定可	can be specifield 1 or more	4.873125245
+描画縦位置	vertical position of the drawing	4.853522045
+//ロード完了	//Load complete	4.841567345
+コンストラクタ呼び出し	constructor call	4.83654235
+分割数指定	Rows and Columns	4.783999465
+左右軸	horizontal axis	4.775301928
+マクロ機能	macro	4.716841683
+//---パターン	//--- pattern	4.69525374
+onモード	on mode	4.680694639
+アップロード	upload	4.680694639
+COMプレイヤー	COM player	4.636182186
+floor関数	floor function	4.621055778
+無名関数	anonymous function	4.621055778
+表示方法	display 方法●	4.579975651
+//反発係数	//reflection rate	4.57885697
+背景音用	background music	4.57885697
+データd	data d	4.56690854
+マウス操作	mouse operation	4.559014114
+改行文字	line feed	4.543101082
+属性値	attribute value	4.543101082
+メインループ	main loop	4.49433086
+*.mzo形式	*.mzo file type	4.478079023
 新規		4.472135955
-減衰率		4.426727679
-Samples欄		4.426727679
-プロジェクト設定		4.426727679
-横拡大率		4.37951914
-キャラクタごと		4.355877175
-{//ボタン		4.355877175
-縦拡大率		4.307072145
-描画位置		4.306650321
+矢印	arrow	4.472135955
+Samples欄	Samples	4.426727679
+プロジェクト設定	project settings	4.426727679
+減衰率	decay rate	4.426727679
+横拡大率	horizontal scaling rate	4.37951914
+//ボタン	// button	4.355877175
+キャラクタごと	by each object	4.355877175
+縦拡大率	vertical scaling rate	4.307072145
+描画位置	drawing position	4.306650321
+if文	if statement	4.281390286
+演奏開始	playback start	4.281390286
 送付先		4.281390286
 併用不可		4.281390286
-演奏開始		4.281390286
-if文		4.281390286
-キャンセル		4.242640687
-右端		4.242640687
-音色		4.242640687
-イメージ		4.242640687
-相当		4.242640687
-スワイプ		4.242640687
 //←		4.242640687
-物理エンジン		4.242640687
+イメージ	image	4.242640687
+キャンセル	cancel	4.242640687
+スワイプ	swipe	4.242640687
+右端	right edge	4.242640687
+音色	wave shape	4.242640687
+相当		4.242640687
+物理エンジン	physics engine	4.242640687
 //片方		4.236078192
-無限ループストップ		4.227964834
-最大値そのもの		4.224007908
-規定値		4.10515524
-もつ値		4.10515524
-Webページ		4.090623489
-幅d		4.090623489
-伸縮		4
-形状		4
-メッセージ		4
-あと		4
-空		4
-意味		4
-和音		4
+無限ループストップ	stop infinite loop	4.227964834
+最大値そのもの	maximum value itself	4.224007908
+もつ値	もつ value●	4.10515524
+規定値	default value	4.10515524
+Webページ	Web page	4.090623489
+幅d	width d	4.090623489
 ２つ		4
-繰り返し		4
-ジャンプ		4
+あと		4
+ジャンプ	jump	4
+メッセージ	message	4
+意味		4
+引数渡し	argument passing	4
+空	empty	4
+繰り返し	iteration	4
+形状	shape	4
+決定音	決定 sound●	4
+言語	language	4
+構文	grammar	4
 斜め		4
-言語		4
-構文		4
-切り替え		4
-引数渡し		4
-決定音		4
-残像効果		3.976353644
-あわらす値		3.956173699
-コンパイルエラー		3.935979343
-英数字キー		3.868672841
+伸縮	scaling	4
+切り替え	switching	4
+和音	harmony	4
+残像効果	残像 effect●	3.976353644
+あわらす値	あわらす value●	3.956173699
+コンパイルエラー	compile error	3.935979343
+英数字キー	alphabet or number key	3.868672841
 編集方法		3.851285107
-DL版Tonyu		3.838766207
-z要素		3.833658625
-左右反転		3.797657844
-省略記法		3.779266709
-最大角度		3.760603093
+DL版Tonyu	application version 	3.838766207
+z要素	z element●	3.833658625
+左右反転	left right 反転●	3.797657844
+省略記法	省略 記法●	3.779266709
+最大角度	maximum angle●	3.760603093
 注意点		3.760603093
-機能制限		3.751166123
-ポップアップブロック		3.722419436
-休符		3.722419436
-mzo形式		3.722419436
+機能制限	feature 制限●	3.751166123
 ，$player		3.722419436
+mzo形式		3.722419436
+ポップアップブロック	popup block	3.722419436
+休符		3.722419436
 //全休符		3.702465125
-透過色		3.67297394
-ボタン中身		3.662841501
-最小角度		3.662841501
-一括操作機能		3.652927667
-イメージデータ		3.631928683
-体力表示		3.55655882
-無限ループチェック		3.520555193
+透過色	透過 color●	3.67297394
+ボタン中身	button content●	3.662841501
+最小角度	minimum angle●	3.662841501
+一括操作機能	一括操作 feature●	3.652927667
+イメージデータ	image data●	3.631928683
+体力表示	体 force display●	3.55655882
+無限ループチェック	infinite loop check	3.520555193
 BGM共通		3.511243086
-区画数		3.487911275
-合計数		3.487911275
-タイトルバー		3.464101615
-音質劣化		3.464101615
-格子状		3.464101615
-節参照		3.464101615
-使い方...		3.464101615
-右側スピーカー		3.464101615
+区画数	区画 number●	3.487911275
+合計数	合計 number●	3.487911275
 ，*key		3.464101615
+コンパイル	compile	3.464101615
+タイトルバー	title bar	3.464101615
+ユーザインタフェース	user interface	3.464101615
+右側スピーカー	right speaker	3.464101615
+音質劣化	sound 質劣化●	3.464101615
+格子状		3.464101615
 格納順		3.464101615
-ユーザインタフェース		3.464101615
-コンパイル		3.464101615
+使い方...	usage …	3.464101615
+節参照		3.464101615
 組み込み		3.464101615
 追加インストール		3.464101615
 上下軸		3.408658099
 rotation度		3.376648375
-中心位置		3.370136005
-実行ダイアログ		3.363585661
+中心位置	center position●	3.370136005
+実行ダイアログ	run dialog●	3.363585661
 使用効率		3.350368959
-テキスト		3.31662479
-スワイプ動作		3.30975092
-動作制御		3.30975092
-{...処理...}		3.258030882
-ランタイム実行		3.237740814
-パラメタ指定		3.223709795
-無限ループストップ対策		3.215342747
-ランタイム作成		3.203100948
+テキスト	text	3.31662479
+スワイプ動作	swipe	3.30975092
+動作制御	behavior 制御●	3.30975092
+{...処理...}	{... behavior ...}●	3.258030882
+ランタイム実行	ラン tie ム run●	3.237740814
+パラメタ指定	parameter finger 定●	3.223709795
+無限ループストップ対策	infinite loop ストップ対策●	3.215342747
+ランタイム作成	Create Executables	3.203100948
 Twitterアカウント		3.201085873
-メインページ		3.201085873
-音長加算		3.174802104
+アカウント	account	3.201085873
+メインページ	メイン page●	3.201085873
+メイン	main	3.201085873
+音長加算	sound 長加算●	3.174802104
+unefined自身	unefined itself●	3.13016916
+ダイアログ設定	dialog 設定●	3.13016916
+フィールドargs	field args	3.13016916
 変換操作		3.13016916
-ダイアログ設定		3.13016916
-フィールドargs		3.13016916
-unefined自身		3.13016916
-スマートフォン用		3.096787682
+スマートフォン用	for smartphone	3.096787682
 関連アカウント		3.080070288
 描画方法		3.062814314
-上位置		3.045261646
+上位置	上 position●	3.045261646
 階層ネスト可		3.010200955
-カンマ		3
-タッチエミュレーション		3
-外側		3
-周り		3
-カスタム		3
-見かけ		3
-ブート		3
-末尾		3
-フェードアウト		3
-ドレミ		3
-線分		3
-任意		3
-箇所		3
-消音		3
-再開		3
-仕組み		3
-形		3
-削除		3
-ツール		3
-～～」		3
-玉		3
-ブラウザ・デバイス		3
 //★		3
 {//★		3
-タッチパネル・マルチタッチ対応		2.990697562
-キャラクタ単独		2.990697562
-演奏例		2.952591724
+～～」		3
+カスタム	custom	3
+カンマ	comma	3
+タッチエミュレーション	touch emulation	3
+ツール	tool	3
+ドレミ		3
+ブート	startup	3
+フェードアウト	fadeout	3
+ブラウザ・デバイス	browser ・ device●	3
+箇所		3
+外側	outside	3
+玉		3
+形		3
+見かけ		3
+再開		3
+削除		3
+仕組み		3
+周り		3
+消音	mute	3
+線分		3
+任意		3
+末尾		3
+キャラクタ単独	single object	2.990697562
+タッチパネル・マルチタッチ対応	touch panel/multitouch	2.990697562
+演奏例	playback example	2.952591724
+layerフィールド	layer field	2.91295063
 変換元		2.91295063
-layerフィールド		2.91295063
-整数部分		2.892507609
-ドット演算子		2.884499141
-シューティングゲーム		2.871621711
-ゲームスタート		2.871621711
-ZIPダウンロード		2.850269883
-リンク		2.828427125
-縮小		2.828427125
-範囲外		2.828427125
-完了		2.828427125
-ミ		2.828427125
-制限		2.828427125
-両方		2.828427125
-ベース		2.828427125
-角		2.828427125
-コンテキスト		2.828427125
-式		2.828427125
-上端		2.828427125
-コピー		2.828427125
-実行順序		2.828427125
-効率		2.828427125
+整数部分	integer part	2.892507609
+ドット演算子	dot operator	2.884499141
+ゲームスタート	game スタート●	2.871621711
+スタート	start	2.871621711
+シューティングゲーム	shooting game	2.871621711
+ZIPダウンロード	ZIP download	2.850269883
 mzo|○|○|○|○|○|		2.828427125
+コピー	copy	2.828427125
+コンテキスト	context	2.828427125
+ベース	base	2.828427125
+ミ		2.828427125
+リンク	link	2.828427125
+角		2.828427125
+完了		2.828427125
+効率		2.828427125
+式		2.828427125
+実行順序	run 順序●	2.828427125
+縮小		2.828427125
+上端		2.828427125
+制限		2.828427125
 発射		2.828427125
-マクロ定義		2.783157684
-ホイールボタン		2.783157684
-名前変更		2.783157684
-コピー先		2.7355648
-変換先		2.7355648
+範囲外	range 外●	2.828427125
+両方		2.828427125
+ホイールボタン	wheel button	2.783157684
+マクロ定義	macro definition	2.783157684
+名前変更	name 前変更●	2.783157684
+コピー先	destination	2.7355648
 描画先		2.7355648
+変換先		2.7355648
+Chromium製ブラウザ	Chromium製 browser●	2.714417617
 Screen（$Screen		2.714417617
-Chromium製ブラウザ		2.714417617
-//---スクロール		2.710806011
+//---スクロール	//--- scroll●	2.710806011
 deg度		2.685349614
-デコード完了		2.632148026
-該当フィールド		2.632148026
-乱数系列		2.575509577
-ドラッグ領域		2.545729895
-拡大縮小		2.545729895
-撮影完了		2.514866859
+デコード完了	decoded	2.632148026
+該当フィールド	該当 field●	2.632148026
+乱数系列	random value 系列●	2.575509577
+ドラッグ領域	drag area●	2.545729895
+拡大縮小	拡大 縮小●	2.545729895
 MIDI|○|○|○|○|○|		2.514866859
-音符分		2.514866859
-オクターブ変更記号		2.492882872
+音符分	sound 符分●	2.514866859
+撮影完了		2.514866859
+オクターブ変更記号	octave 変更記号●	2.492882872
+システム	system	2.449489743
+ソース	source code	2.449489743
+タイムライン	timeline	2.449489743
 関連		2.449489743
-タイムライン		2.449489743
+強制スクロール	強制 scroll●	2.449489743
 等		2.449489743
-強制スクロール		2.449489743
-システム		2.449489743
-ソース		2.449489743
 分割方法		2.396781727
-斜め右前		2.37841423
+プロジェクトボード	project ボード●	2.37841423
 呼び出し方		2.37841423
+斜め右前	斜め right 前●	2.37841423
 上位互換		2.37841423
-プロジェクトボード		2.37841423
 青枠		2.340347319
-中心部分		2.340347319
-チャンネルごと		2.279507057
-C言語ライク		2.244924097
-マクロ		2.236067977
-コンパイラオプション等		2.220906155
-複数タグ		2.213363839
-反発係数		2.213363839
-エンベロープ選択		2.213363839
-回転角		2.213363839
-ベースライン		2.213363839
-useRAFプロパティ		2.213363839
+中心部分	center part●	2.340347319
+チャンネルごと	channel ごと●	2.279507057
+C言語ライク	C language ライク●	2.244924097
+マクロ	macro	2.236067977
+コンパイラオプション等	compiler options	2.220906155
+useRAFプロパティ	useRAF property●	2.213363839
+エンベロープ選択	envelope 選択●	2.213363839
+ベースライン	baseline	2.213363839
+回転角	rotation 角●	2.213363839
+反発係数	反発係 number●	2.213363839
+複数タグ	multiple タグ●	2.213363839
 判断方法		2.165736771
-プロンプト部分		2.114742527
 Tonyu外部		2.114742527
+プロンプト部分	prompt part●	2.114742527
 JavaScript関連		2.059767144
 m未満		2.059767144
 両方元		2.059767144
-プラットフォーム		2
-アドレス		2
-投稿フォーム		2
+（-		2
+URL欄		2
+アイコ		2
+アドレス	address	2
+アニメーションGIF	animated GIF	2
+アルファベット	alphabet	2
+イテレータ	iterator	2
+オーバーライド	override	2
+カーネル	built-in	2
+カメラ	camera	2
+キャラ	object	2
+グラフィックス	graphics	2
+シャープ	sharp	2
+スラー	slur	2
+タイ	tie	2
+タイミング	timing	2
+フェードイン・フェードアウト完了	fadein ・ fadeout 完了●	2
+フォロワー	follower	2
+フラット	falt	2
+プラットフォーム	platform	2
+メニュー階層	menu 階層●	2
+ラ		2
+レ		2
+圧縮		2
+扱い		2
+音階	scale	2
 下記		2
-フォロワー		2
 下端		2
-内側		2
+階層		2
+外積		2
+概念		2
+楽譜		2
 割合		2
+間隔		2
 傾き		2
 現状		2
-変化		2
-飛行機		2
-左端		2
-比率		2
-摩擦係数		2
-長方形		2
-タイミング		2
-間隔		2
-白		2
-方式		2
-カメラ		2
-緑		2
-働き		2
 呼出		2
-フェードイン・フェードアウト完了		2
-アニメーションGIF		2
-シャープ		2
-フラット		2
-無音		2
-タイ		2
-スラー		2
-直前		2
-（-		2
-音階		2
-二つ		2
-アルファベット		2
-楽譜		2
-圧縮		2
-概念		2
-変位		2
-イテレータ		2
-出力		2
-グラフィックス		2
+行動		2
+左端	left 端●	2
 種		2
+出力	出 force●	2
+書き方		2
 説明		2
 速		2
-内積		2
-外積		2
-カーネル		2
-階層		2
-メニュー階層		2
-URL欄		2
-書き方		2
-オーバーライド		2
-アイコ		2
-背景代わり		2
-地面		2
-ー		2
-補足		2
+体力	体 force●	2
 帯		2
-無敵		2
-体力		2
-行動		2
-不要		2
-レ		2
-ラ		2
-扱い		2
-比較		2
+地面		2
+長方形		2
+直前		2
 通路		2
-キャラ		2
+投稿フォーム		2
+働き		2
+内積		2
+内側		2
+二つ		2
+背景代わり	background 代わり●	2
+白		2
+比較		2
+比率		2
+飛行機		2
+不要		2
+変位		2
+変化		2
+補足		2
+方式		2
+摩擦係数	friction rate	2
+無音	muted	2
+無敵	invincible	2
+緑		2
+ー		2
 JavaScript共有サイト		1.978602446
-あわらす次		1.944161297
-隣接領域		1.93433642
-保存先		1.93433642
-チャンネル共通		1.861209718
-ネスト構造		1.861209718
-iOS等		1.861209718
-√t		1.861209718
-生成アルゴリズム		1.861209718
-デコード失敗		1.861209718
-数値等		1.861209718
+あわらす次	あわらす next●	1.944161297
+保存先	save destination	1.93433642
+隣接領域	隣接 area●	1.93433642
 ，*target		1.861209718
-継承関係		1.861209718
-HTML生成		1.861209718
-Safari等		1.861209718
 ;//←奥		1.861209718
+√t		1.861209718
+HTML生成	HTML 生成●	1.861209718
+iOS等		1.861209718
+Safari等		1.861209718
+チャンネル共通	channel 共通●	1.861209718
+デコード失敗	decode failure	1.861209718
+ネスト構造	nested structure	1.861209718
+継承関係	inheritance 関係●	1.861209718
+数値等	number value 等●	1.861209718
+生成アルゴリズム	生成 アルゴリズム●	1.861209718
 obj*（通常		1.849311194
-撮影対象		1.77827941
 true相当		1.77827941
-リフレッシュレート		1.77827941
-分割		1.732050808
-順		1.732050808
-メモリ		1.732050808
+リフレッシュレート	refresh rate	1.77827941
+撮影対象		1.77827941
+メモリ	memory	1.732050808
 残り		1.732050808
+順		1.732050808
 真ん中		1.732050808
+分割		1.732050808
+//←手前	//← front●	1.681792831
 JSON表現		1.681792831
-width*，		1.681792831
-書式共通		1.681792831
-演奏自体		1.681792831
 scrollXドット		1.681792831
 WAV|○|○|○|○|○|		1.681792831
-//←手前		1.681792831
-間体力		1.681792831
+width*，		1.681792831
+演奏自体	playback 自体●	1.681792831
+間体力	間体 force●	1.681792831
+書式共通	format 共通●	1.681792831
 js）|Internet		1.587401052
 :「Ok		1.56508458
-:「キャンセル		1.56508458
-ハッシュタグ		1.56508458
+:「キャンセル	:「 cancel●	1.56508458
 frontLayer};//★		1.56508458
-ローディング		1.414213562
-片方		1.414213562
-キャンパスコンテキスト		1.414213562
-密度		1.414213562
-青		1.414213562
-フェードイン・フェードアウト		1.414213562
-音色エディット		1.414213562
-ポルタメント発声		1.414213562
-エディット		1.414213562
-ファソラドレミドレミドレミドレミ...」		1.414213562
-関係		1.414213562
-ラジアン		1.414213562
-最新バージョン		1.414213562
-グレースケール		1.414213562
-該当		1.414213562
-順序		1.414213562
-ピンボール		1.414213562
-MB程度		1.414213562
-Projectsフォルダ		1.414213562
-グレー		1.414213562
-プロンプト		1.414213562
-大文字小文字		1.414213562
-加算		1.414213562
-弾発射		1.414213562
-ソファミ		1.414213562
-残像		1.414213562
+ハッシュタグ	hashtag	1.56508458
+//（		1.414213562
+|○|○|		1.414213562
+};//重力	};// gravity●	1.414213562
 ※$panel		1.414213562
 AAC|○|		1.414213562
+MB程度		1.414213562
+Projectsフォルダ	Projects directory●	1.414213562
 Vorbis|○|○|		1.414213562
-|○|○|		1.414213562
-計算式		1.414213562
-//（		1.414213562
-};//重力		1.414213562
-参考リンク		1.414213562
-障害物		1.414213562
-計算		1.414213562
+エディット	edit	1.414213562
+キャンパスコンテキスト	キャンパスコン text●	1.414213562
+グレー	gray	1.414213562
+グレースケール	grayscale	1.414213562
+ソファミ		1.414213562
+ピンボール	pinball	1.414213562
+ファソラドレミドレミドレミドレミ...」		1.414213562
+フェードイン・フェードアウト	fadein ・ fadeout●	1.414213562
+プロンプト	prompt	1.414213562
+ポルタメント発声	portament 発声●	1.414213562
+ラジアン	radian	1.414213562
+ローディング	loading	1.414213562
+音色エディット	sound color edit●	1.414213562
+加算		1.414213562
+該当		1.414213562
 完成品		1.414213562
-タブレット		1
+関係		1.414213562
+計算		1.414213562
+計算式		1.414213562
+最新バージョン	最新 version●	1.414213562
+参考リンク	see also link●	1.414213562
+残像		1.414213562
+順序		1.414213562
+障害物		1.414213562
+青		1.414213562
+大文字小文字	大 text 小 text●	1.414213562
+弾発射	bullet 発射●	1.414213562
+片方		1.414213562
+密度		1.414213562
 #～		1
-「@～		1
-トップページ		1
-利用		1
-待ち時間		1
-反応		1
-疑似		1
-前方		1
-ロール		1
-バイク		1
-体		1
-ピッチ		1
-坂道		1
-車		1
-本体		1
-上記		1
-マウス・タッチイベント		1
-役割		1
-黒		1
-自動		1
-赤		1
-輝度		1
-色相		1
-明度		1
-メッセージダイアログ		1
-側		1
-フェードイン		1
-算出		1
-期間		1
-ドレミファソラシ		1
-ピアノ		1
-鍵盤		1
-逆		1
-ディチューン		1
-ビブラート		1
-振幅		1
-遅延		1
-気味		1
-回数		1
-永久		1
-ヴォーカル		1
-プロジェクトフォルダ		1
-正弦		1
-余弦		1
-ラジアン		1
-平方根		1
-とこ		1
-小数点		1
-差		1
-縦横		1
-限度		1
-試し		1
-サンプル		1
-進		1
-否定		1
-書き換え		1
-通り		1
-同数		1
-高速		1
-は種		1
-時刻		1
-個々		1
-演出		1
-作り		1
-組		1
-ジョイント		1
-シーソー		1
-フリッパー		1
-接続		1
-ユーティリティ		1
-実体		1
-束縛		1
-即時		1
-容量		1
-絵		1
-ドメイン		1
-違い		1
-一文		1
-準拠		1
-倍率		1
-推奨		1
-サーバ		1
-通信		1
-緑色		1
-ホームフォルダ		1
-オーバライド		1
-既存		1
-「～		1
-候補		1
-検索		1
-エクスプローラー		1
-リセット		1
-公開		1
-挙動		1
-作り方		1
-構成		1
-草地		1
-海		1
-穴		1
-木		1
-岩		1
-準備		1
-確認		1
-水色		1
 ;//☆		1
-往復		1
-手間		1
-ja		1
-ミファソ		1
-ミレド		1
-独立		1
-白色		1
-黒色		1
-非負		1
-マウス・タッチパネル		1
-モニタ		1
-アプリケーション		1
-更新		1
-キーワード		1
-様子		1
-加速度		1
-跳ねかえり		1
-タッチオブジェクト		1
-コントローラ		1
-一つ		1
-頭上		1
-|○|○|○|△|○※		1
-|○|△|		1
-おすすめ		1
-図		1
-応用		1
-上部		1
-ファ		1
-ソ		1
-シ		1
-英字		1
-エル		1
-ドレミファ		1
-星		1
-層		1
-復元		1
-アイテム		1
-一緒		1
-解説		1
-展開		1
-デバッグ		1
-視点		1
-余り		1
+{//↑		1
 {//↓		1
 {//←		1
-{//↑		1
-バリエーション		1
+|○|△|		1
+|○|○|○|△|○※		1
+「@～		1
+「～		1
+ja		1
+アイテム	item	1
+アプリケーション	application	1
+ヴォーカル	vocal	1
+エクスプローラー	explorer	1
+エル		1
+オーバライド	override	1
+おすすめ		1
+キーワード	key ワード●	1
+コントローラ	controller	1
+サーバ	server	1
+サンプル	sample	1
+シ		1
+シーソー	seesaw	1
+ジョイント	joint	1
+ソ		1
+タッチオブジェクト	touch object●	1
+タブレット	tablets	1
+ディチューン	detune	1
+デバッグ	debug	1
+とこ		1
+トップページ	トップ page●	1
+ドメイン	domain	1
+ドレミファ		1
+ドレミファソラシ		1
+バイク	motorcycle	1
+バリエーション	variations	1
+は種		1
+ピアノ	piano	1
+ピッチ	pitch	1
+ビブラート	vibrate	1
+ファ		1
+フェードイン	fadein	1
+フリッパー	flipper	1
+プロジェクトフォルダ	project directory	1
+ホームフォルダ	home directory	1
+マウス・タッチイベント	mouse / touch event	1
+マウス・タッチパネル	mouse / touch panel	1
+ミファソ		1
+ミレド		1
+メッセージダイアログ	message dialog	1
+モニタ	monitor	1
+ユーティリティ	utilities	1
+ラジアン	radian	1
+リセット	reset	1
+ロール	roll	1
+違い		1
+一つ		1
+一緒		1
+一文	one statement	1
+永久		1
+英字	alphabet	1
+演出		1
+往復		1
+応用		1
+加速度		1
+解説		1
+回数	times	1
+海		1
+絵		1
+確認		1
+岩		1
+既存		1
+期間		1
+気味		1
+輝度		1
+疑似		1
+逆		1
+挙動		1
+穴		1
+検索		1
+鍵盤		1
+限度		1
+個々		1
+候補		1
+公開		1
+更新		1
+構成		1
+高速		1
+黒		1
+黒色	black	1
+差		1
+坂道		1
+作り		1
+作り方		1
+算出		1
+視点		1
+試し		1
+時刻		1
+自動		1
+実体		1
+車		1
+手間		1
+縦横	vertical horizontal●	1
+準拠		1
+準備		1
+書き換え		1
+小数点	小 number 点●	1
+上記		1
+上部		1
+色相	Hue	1
+振幅	amplitude	1
+進		1
+図	figure	1
+推奨		1
+水色	cyan	1
+星		1
+正弦		1
+赤	red	1
+接続		1
+前方		1
+組		1
+層	layer	1
+草地		1
+側		1
+即時		1
+束縛	bounded	1
+体		1
+待ち時間	waiting time	1
+遅延	delay	1
+跳ねかえり	bounce	1
+通り		1
+通信	communication	1
+展開		1
+頭上	overhead	1
+同数	same number	1
+独立	independent	1
+倍率	rate	1
+白色	white	1
+反応		1
+否定		1
+非負	non-negative	1
+復元		1
+平方根	square root	1
+本体		1
+明度	Lightness	1
+木	tree	1
+役割	role	1
+余り	remainder	1
+余弦	cosign	1
+容量	capacity	1
+様子		1
+利用		1
 流れ		1
+緑色	green	1
+エディタ	editor	
+自身	itself	
+衝突	collision	
+衝突点	contact point	
+テキスト	text	
+ハンドラ	handler	
+非同期	asynchronous	
+モジュール	module	
+リスト	list	
+カーソル	cursor	
+サイズ	size	
+レート	rate	
+スキップ	skip	
+ダイアログ	dialog	
+		undefined
+		undefined

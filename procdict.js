@@ -32,7 +32,7 @@ function translate(str) {
     }
     str=str.replace(/ +/g," ").replace(/^ +/,"").replace(/ +$/,"");
     if (pre===str) return "";
-    return "●"+str;
+    return str+"●";
 }
 function ismb(str) {
     for (let i=0;i<str.length;i++) {
