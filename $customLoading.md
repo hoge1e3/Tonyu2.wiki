@@ -14,6 +14,7 @@
 
 ## 例
 
+Main
 ~~~
 //ロード中
 x=$screenHeight/2;

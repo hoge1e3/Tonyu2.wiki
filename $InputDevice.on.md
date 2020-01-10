@@ -15,6 +15,7 @@ $InputDevice.on(type) \(e) {
  - `e.finger` に タッチした・移動した・離れた指の[TouchFinger](TouchFinger)オブジェクトが格納されます。
 
 例：
+Main
 ~~~
 $Boot.setEconomyMode(true);
 x=100;
