@@ -22,23 +22,22 @@ e=waitEvent(オブジェクト, イベント名,[イベント引数...])
 
 ## 例1
 
-※[sendEvent](sendEvent)の例と組み合わせて使ってください。
-
-Receiver
+Main
 ~~~JS
-e=waitEvent("foo");
-print ("fooイベントが送られました: " + e);
+player=new Player{x=100,y=100};
+print ("Wait until player is dead");
+waitEvent(player,"die");
+print ("Player is Dead!");
+~~~
+
+Player
+~~~JS
+updateEx(60);
+die();
 ~~~
 
 ## 例2
-
-WaitDie
-~~~JS
-p=new Player;
-print ("Wait until player is dead");
-waitEvent(p,"die");
-print ("Player is Dead!");
-~~~
+※[sendEvent](sendEvent)を参照してください．
 
 # その他
 

@@ -28,7 +28,7 @@ native $;
 //asyncResultオブジェクトを作成
 a=asyncResult();
 //jqueryのgetメソッドを呼び出す．コールバック関数に a.receiverを指定
-$.get("http://tonyuedit.appspot.com/edit/", a.receiver);
+$.get("http://tonyu.jp/", a.receiver);
 //getメソッドが終わるまで待つ
 waitFor(a);
 //結果がa[0]に返される

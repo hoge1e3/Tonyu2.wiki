@@ -19,12 +19,19 @@ ctxに，描画先のcanvasオブジェクトのコンテキスト(canvas.getCon
 drawメソッドをオーバーライドすると，オブジェクトの表示方法をカスタマイズできます．
 
 例
+Main
 ~~~JS
 \draw(ctx) {
    // この中では、ctxを用いて画面への描画が可能。描画方法はHTML5のCanvasに準拠。
    // 例：赤い四角形を表示
    ctx.fillStyle="red";
    ctx.fillRect(x,y,20,20);
+}
+x=100;y=100;
+while(true) {
+    x++;
+    rotation++; // draw内でrotationを使っていないので，描画結果には影響を与えない
+    update();
 }
 ~~~
 

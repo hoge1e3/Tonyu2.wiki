@@ -6,7 +6,7 @@
 - 画面内をスクロールさせても，画面の左上を(0,0)と見なすため，スクロールとマウス・タッチ操作を併用するゲームでは座標がずれてしまうことがあります．
 - 次のプログラムのように，プログラム開始時に[$InputDevice.defaultLayer]($InputDevice.defaultLayer)を `$mainLayer`にすることで，この問題を解決できます．
 
-Main
+
 ~~~JS
 $InputDevice.defaultLayer=$mainLayer;
 ~~~

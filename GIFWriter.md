@@ -6,9 +6,15 @@
 
 ## 例
 
+Main
 ~~~JS
 // 5フレーム後から撮影開始，撮影長さ30フレーム，終了後"anim.gif"というファイル名でダウンロード
 g=new GIFWriter{delay=5,length=30,after="download",filename="anim.gif"};
+x=100;y=100;
+while(true) {
+    x++;
+    update();
+}
 ~~~
 
 ## コンストラクタ
@@ -48,6 +54,7 @@ paramには，次の値をもつオブジェクトを渡します．
 - save, download の各メソッドは，呼び出しが完了してもそれぞれの動作は完了しません．動作の完了を待つには[waitFor](waitFor)を利用してください．
 
 例：
+
 ~~~JS
 g=new GIFWriter{manual=true};
 for (i=0; i<30; i++) {

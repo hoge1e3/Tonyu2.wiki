@@ -20,8 +20,8 @@ TimeStopperオブジェクトは、止めた時間をふたたび動かす時に
 
 ## 例
 
-Ball.tonyu
-~~~
+Ball
+~~~JS
 while (x<$screenWidth){
     x+=2;
     update();
@@ -29,8 +29,8 @@ while (x<$screenWidth){
 die();
 ~~~
 
-Stop.tonyu
-~~~
+Main
+~~~JS
 x=20;y=30;
 while (true) {
     if (t==null) {// まだ時間をとめていなければ

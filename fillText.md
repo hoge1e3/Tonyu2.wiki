@@ -28,6 +28,8 @@ panel.fillText(text,x,y,size,align,baseline);
 
 ## 例
 
+Main
 ~~~JS
-panel.fillText("text",50,50,30,"center");
+$panel.fillStyle="yellow";
+$panel.fillText("text",50,50,30,"center");
 ~~~

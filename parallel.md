@@ -30,10 +30,70 @@ parallel(methodName, args...)
 obj.parallel("foo");
 ~~~
 
-##  実行例
+##  例
 
-- [往復＋拡大縮小＋弾発射](http://tonyuexe.appspot.com/exe/hoge1e4/ParaTest) 
+Char
+~~~JS
+x=100;y=100;
+// go, scale, shot の各メソッドを並行に実行
+parallel("go",3);
+parallel("scale",0.1);
+parallel("shot");
+\go(speed) {
+    while(true) {
+        print("Go Left");
+        while(x<300) {
+            x+=speed;
+            update();
+        }
+        print("Go Right");
+        while(x>100) {
+            x-=speed;
+            update();
+        }
+    }
+}
+\scale(speed) {
+    var i;
+    while(true) {
+        print("Bigger");
+        for (i=0;i<17;i++) {
+            scaleX+=speed;
+            update();
+        }
+        print("Smaller");
+        for (i=0;i<17;i++) {
+            scaleX-=speed;
+            update();
+        }
+    }
+}
+\shot() {
+    var i;
+    while(true) {
+        for (i=0;i<3;i++) {
+            print("Shot");
+            new Bullet{x,y};
+            updateEx(10);
+        }
+        updateEx(30);
+    }
+}
+~~~
+
+Bullet
+~~~JS
+while(y<$screenHeight) {
+    y+=10;
+    update();
+}
+die();
+~~~
+
+- [往復＋拡大縮小＋弾発射](http://tonyuexe.appspot.com/exe/hoge1e4/ParaTest)
   - [ソース](http://tonyuexe.appspot.com/exe/hoge1e4/ParaTest/view-source)
+
+## 参考
+
 - [ボタンが押されたとき，複数フレームにまたがる動作を行なう](ボタンが押されたとき，複数フレームにまたがる動作を行なう)
 - [キャラクターを歩いているように見せる](キャラクターを歩いているように見せる)
-.

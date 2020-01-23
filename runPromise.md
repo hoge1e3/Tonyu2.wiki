@@ -26,6 +26,7 @@ runPromise \(success,error) {
 
 ## 例
 
+Main
 ~~~JS
 native setTimeout;
 \test(x) {
@@ -43,7 +44,6 @@ print(t);
 // 待機不能モードでの呼び出し．waitForを組み合わせると終わるまで待つことができる．
 t=waitFor(this.test(10));
 print(t);
-
 ~~~
 
 # Backlink

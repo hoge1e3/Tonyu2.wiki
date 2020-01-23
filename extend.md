@@ -15,6 +15,7 @@ extend(obj)
 
 ## 例
 
+Main
 ~~~JS
 extend{x:5, y:10, score:20};
 // x=5 y=10 score=20 になる
@@ -22,4 +23,3 @@ print (x);
 print (y);
 print (score);
 ~~~
-

@@ -66,7 +66,6 @@
 
 ## 描いたマップをプログラム内で使用する
 
-Main
 ~~~JS
 $map=new Map;
 $map.load("stage1.json");

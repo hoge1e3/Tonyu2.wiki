@@ -14,26 +14,28 @@ ${scripts.join("\n")}$
 <body><div id='splash' style='position:relative; height: 100%;'>
 Loading...    <div class='progress'></div>
 </div></body></html>```;
-
+/*global require,process*/
 const FS=require("./SoyFS");
 const cur=FS.get(process.cwd());
 
-
-files=cur.listFiles().filter(f=>f.endsWith(".md"));
+const noexe="<!-- noexe -->";
+const noautogen="<!-- noautogen -->";
+const partOf=/[（\(]一部[\)）]/;
+const files=cur.listFiles().filter(f=>f.endsWith(".md"));
 for (let f of files) procFile(f);
 
 function procFile(f) {
 	const codeEnd=/^((:?~~~)|(:?```))/;
     const codeStart=/^((:?~~~)|(:?```))([a-z0-9A-Z]+)?/;
     const fnReg=/^[\w\d]+/;
-    let m,pre, files={}, filename,code;
+    let m,pre, files={}, fileExistence={}, filename,code;
     for (let line of f.lines()) {
     	if (!code) {
             m=codeStart.exec(line);
             if (m) {
                 code=[];
                 m=fnReg.exec(pre);
-                if (m) {
+                if (m && !pre.match(partOf)) {
                     filename=m[0];
                 } else {
                 	//filename=pre;
@@ -41,13 +43,14 @@ function procFile(f) {
                     filename="unknown";
                 }
             } else {
-            
+
             }
         } else {
             m=codeEnd.exec(line);
             if (m) {
             	if (filename!=="unknown") {
-            	    if (files[filename]) out();
+            	    if (fileExistence[filename]) out();
+					fileExistence[filename]=1;
             	    files[filename]=code.join("\n");
             	}
             	code=null;
@@ -58,13 +61,15 @@ function procFile(f) {
         pre=line;
     }
     let notempty;
-    for (let k in files) notempty=true;
+    for (let k in fileExistence) notempty=true||k;
     if (notempty) out();
     function out() {
+		/*for (let k in files) {
+			files[k].replace(/map\.load[^"]*"([a-zA-Z0-9]+\.json)/g, (_,name)=>{
+				console.log("Warning: map file ", name);
+			});
+		}*/
     	console.log(f.name(), files);
-    	files={};
+    	fileExistence={};
     }
 }
-
-
-

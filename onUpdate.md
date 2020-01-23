@@ -11,16 +11,10 @@
 # 書式
 
 ~~~JS
-onUpdate();
-~~~
-※onUpdateは[update](update)メソッドから自動的に呼び出されます．ユーザが直接呼び出す必要はありません．
-
-# 例1
-~~~JS
-function onUpdate(){
-    print("onUpdate");
+function onUpdate() {
+    //update()が呼ばれたときに行う処理
 }
 ~~~
-このように書くと、[update](update)の度に"onUpdate"という文字列がコンソールに表示されます．
+※onUpdateは[update](update)メソッドから自動的に呼び出されます．ユーザが直接呼び出す必要はありません．
 
 [実例](onUpdate-実例)

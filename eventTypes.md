@@ -7,6 +7,7 @@
 ##  "die"
 - オブジェクトに[die](die)メソッドが呼ばれたときに発生します
 
+Main
 ~~~JS
 p=new Player;
 p.on("die") \{
@@ -14,10 +15,18 @@ p.on("die") \{
 };
 ~~~
 
+Player
+~~~JS
+x=100;y=100;
+updateEx(60);
+die();
+~~~
+
 ##  "screenOut"
 - オブジェクトが画面外に出たときに発生します
 - 画面外から何ピクセル出たときにイベントが発生するか([screenOut](screenOut)の第1引数)をイベント引数として指定します。
 
+Main
 ~~~JS
 on("screenOut",0) \{
    die();

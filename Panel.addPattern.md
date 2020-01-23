@@ -18,6 +18,7 @@ panel.addPattern(x,y,width,height)
 
 ## 例
 
+Main
 ~~~JS
 panel=new Panel;//パネルの作成
 panel.alpha=0;//パネル自身を表示しない

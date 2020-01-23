@@ -7,7 +7,7 @@
 画面に表示されるオブジェクトの基本クラスです．実際には[Actor](Actor)を継承してクラスを作成してください．
 使用例は[用途別リファレンス](用途別リファレンス)などを参照してください．
 
-#  コンストラクタ(1)
+#  コンストラクタ(オブジェクトの生成方法)
 
 ~~~JS
 \new(params)
@@ -16,11 +16,17 @@
 paramsにはオブジェクトを指定します．paramsの値をフィールドに書き込みます
 
 例：
+Main
 ~~~JS
-// MyActorはBaseActorの子クラスとする
 a=new MyActor{x:50,y:30, power:20, hp:50};
 // a.x=50  a.y=30 a.power=20  a.hp=50 となる
 ~~~
+
+MyActor
+~~~JS
+// デフォルトのプロジェクト設定では，MyActorはBaseActorの子クラスになる
+print(x, y, power, hp);
+~~
 
 #  コンストラクタ(2)
 
@@ -29,6 +35,13 @@ a=new MyActor{x:50,y:30, power:20, hp:50};
 ~~~
 
 x,y,pの値をフィールドに書き込みます
+
+例：
+Main
+~~~JS
+new MyActor(100,200,$pat_neko);
+// x=100  y=200 p=$pat_nekoとなる
+~~~
 
 #  フィールドと表示モード
 

@@ -4,7 +4,7 @@
 
 # applyForceメソッド
 
-オブジェクトに継続的な力を加えます
+オブジェクトに緩やかな力を加えます
 
 ~~~JS
 applyForce(fx, fy)
@@ -12,7 +12,7 @@ applyForce(fx, fy)
 - fx: 力のx方向
 - fy: 力のy方向
 
-.
+力を加え続けるには，毎フレームapplyForceを呼ぶ必要があります．
 
 # Backlink
 

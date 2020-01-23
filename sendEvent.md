@@ -18,21 +18,21 @@ sendEvent(イベント名,イベントオブジェクト)
 [イベントの種類一覧](eventTypes)
 
 ## 例
+※[waitEvent](waitEvent)も参照してください．
 
-※[waitEvent](waitEvent)の例と組み合わせて使ってください。
-
-Sender
+Main
 ~~~JS
 receiver=new Receiver;
 updateEx(60);
-print ("fooイベントを送信します...");
+print ("send foo event...");
 receiver.sendEvent("foo","hello");
 ~~~
 
-
-
-
-.
+Receiver
+~~~JS
+e=waitEvent("foo");
+print ("foo event received: " + e);
+~~~
 
 # Backlink
 

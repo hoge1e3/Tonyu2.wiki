@@ -8,6 +8,7 @@
 `template`を設定することで、グローバル変数の内容を常に更新しながら表示することができます。
 
 例
+Main
 ~~~JS
 //$scoreの内容を表示
 new Label{x:200,y:200,template:"Score=$score" };

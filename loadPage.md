@@ -41,6 +41,19 @@ while(true) {
   update();
 }
 ~~~
+
+Player,Enemyは適当に実装します．
+
+Player
+~~~JS
+p=$pat_neko;
+~~~
+
+Enemy
+~~~JS
+p=$pat_neko+48;
+~~~
+
 ## 例
 
 - [場面の切り替え](loadPage-実例)

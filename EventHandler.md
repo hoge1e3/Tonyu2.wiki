@@ -53,8 +53,9 @@ native clearInterval;
 }
 ~~~
 
-MyActor
+Main
 ~~~JS
+x=100;y=100;
 registerEventHandler("intervalMsec", new IntervalEventHandler);
 on("intervalMsec",500) \{
     x+=10;

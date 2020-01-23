@@ -28,21 +28,26 @@ runAsync \(success,error) {
 
 ## 例
 
+Main
 ~~~JS
-native $;
-
+native setTimeout;
 try {
     res=runAsync \(success,error) {
-        $.ajax{
-            url:"http://tonyuedit.appspot.com/",
-            success,error
-        };
+        if (rnd(3)>0) {
+            setTimeout(\{
+                success(10);
+            },1000);            
+        } else {
+            setTimeout(\{
+                error("Fail");
+            },1000);
+        }
     };
     print("Success");
     print(res[0]);
 } catch (e) {
     print("Error");
-    print(e.args[0].statusText);
+    print(e.args[0]);
 }
 ~~~
 

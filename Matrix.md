@@ -6,6 +6,7 @@
 
 ## 例
 
+Main
 ~~~JS
 m=new Matrix;
 m.set(3,5,"test");
