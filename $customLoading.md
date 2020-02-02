@@ -1,3 +1,4 @@
+<!-- noexe -->
 [api](api)
 
 # $customLoading

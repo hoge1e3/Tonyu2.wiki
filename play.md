@@ -66,7 +66,8 @@ while (true) {
     play("cdefgfedc");
 }
 ~~~
-CurTimeDisp
+
+Main
 ~~~JS
 c=new BGMObj;
 while (true) {

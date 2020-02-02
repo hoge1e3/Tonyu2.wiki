@@ -9,8 +9,7 @@
 - [waitEvent](waitEvent)
 - [sendEvent](sendEvent)
 - [registerEventHandler](registerEventHandler)
-
-.
+- [findEventHandlerClass](findEventHandlerClass)
 
 # Backlink
 
