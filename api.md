@@ -78,6 +78,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [$customLoading]($customLoading)
 - [$soundLoadAndDecode]($soundLoadAndDecode)
 - [$InputDevice]($InputDevice)
+- [$GamePad](GamePad)
 - [printに関する変数](print)
 - [無限ループストップに関する設定](limitations)
 
