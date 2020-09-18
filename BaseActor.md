@@ -16,6 +16,7 @@
 paramsにはオブジェクトを指定します．paramsの値をフィールドに書き込みます
 
 例：
+
 Main
 ~~~JS
 a=new MyActor{x:50,y:30, power:20, hp:50};
@@ -37,6 +38,7 @@ print(x, y, power, hp);
 x,y,pの値をフィールドに書き込みます
 
 例：
+
 Main
 ~~~JS
 new MyActor(100,200,$pat_neko);
