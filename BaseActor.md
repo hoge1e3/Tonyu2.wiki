@@ -26,7 +26,7 @@ MyActor
 ~~~JS
 // デフォルトのプロジェクト設定では，MyActorはBaseActorの子クラスになる
 print(x, y, power, hp);
-~~
+~~~
 
 #  コンストラクタ(2)
 
