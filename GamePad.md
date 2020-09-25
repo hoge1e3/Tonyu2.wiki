@@ -10,6 +10,7 @@
   - `no`何番目のゲームパッドの情報を取得するのかを指定します(0:１個目のゲームパッド、1:２個目、...)
 - padsCount()
   - 現在接続中のゲームパッドの個数を返します
+  - Tonyu2ダウンロード版やChrome系のブラウザでは、最大4つまでゲームパッドが認識されました。(2020年9月現在)
 - getGamepads()
   - JavaScriptのGamePad APIのnavigator.getGamepads()の戻り値をそのまま返します
 
