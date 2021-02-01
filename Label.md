@@ -24,6 +24,11 @@ while(true) {
 
 このオブジェクトはデフォルトでは[$frontLayer]($frontLayer) に配置されます．
 
+消去など，一斉操作をするときは次のようにします．
+~~~
+$frontLayer.all(Label).die();
+~~~
+
 # Backlink
 
 - [座標系とレイヤー](座標系とレイヤー)
