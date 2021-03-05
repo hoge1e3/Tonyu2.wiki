@@ -4,6 +4,8 @@
 
 色情報を扱うクラスです．RGB値（赤・緑・青の輝度）←→HSL値(色相・彩度・明度）への変換をサポートします．
 
+[ソースコード](https://github.com/hoge1e3/Tonyu2/blob/master/www/Kernel/graphics/Color.tonyu)
+
 ## コンストラクタ
 
 ~~~JS
