@@ -20,6 +20,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 ## グラフィックス
 
 - [Map](Map)
+- [Map2](Map2)
 - [Screen](ScaledCanvas)
 - [Camera3D](Camera3D)
 - [Sprites](Sprites)
