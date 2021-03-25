@@ -74,6 +74,9 @@
     - 指定した位置（ピクセル単位）にあるチップが「壁」かどうかを返します。
 - crashTo(actor)
     - 指定したactorがこのマップの「壁」にぶつかっていれば、壁と判定されたMapChipオブジェクトを返します。MapChipオブジェクトのlayersに当たった「壁」のレイヤーが格納されます
+- crashTo(actor, chipFilter)
+    - 指定したactorがぶつかっているチップがchipFilterで指定された条件を満たせば、そのチップのMapChipオブジェクトを返します。
+    - chipFilterは、MapChipオブジェクトを受け取り、true/falseを返す関数です。次項のchipFilterで生成できます。
 - [chipFilter(options)](Map2.chipFilter)
 - range(options)
     - optionsで指定した領域内にある[MapChip](MapChip)を配列で返します。
