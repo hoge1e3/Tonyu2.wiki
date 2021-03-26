@@ -7,7 +7,7 @@
 
 - [on](on)
 - [waitEvent](waitEvent)
-- [sendEvent](sendEvent)
+- [sendEvent](sendEvent) / fireEvent
 - [registerEventHandler](registerEventHandler)
 - [findEventHandlerClass](findEventHandlerClass)
 
