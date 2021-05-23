@@ -18,8 +18,17 @@ loadPage(Class, args, options);
 - `options`（省略可）には，次のいずれかの属性をもつオブジェクトを指定します．
    - `push` trueを指定すると，一旦現在のページを停止・保存してからページを読み込みます．現在のページに戻るには書式（2）を参照してください．
    - `pass` Actorの配列を指定すると，それらのActorを読み込んだページに引き継ぎます．
+   - `onLoad` 読み込みが完了した場合に実行される関数を指定します．
+
+書式1には，次のような省略記法があります．
+
+- `loadPage(Class, true)`
+   - `loadPage(Class, undefined, {push: true})`と等価
+- `loadPage(Class, func)`
+   - `loadPage(Class, undefined, {onLoad: func})`と等価．`func`は関数．
 
 ## 書式(2)
+
 
 ~~~JS
 loadPage();
