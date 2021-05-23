@@ -25,6 +25,7 @@ loadPage(Class, args, options);
 loadPage();
 ~~~
 
+`options`に`{push: true}`を指定した場合に，元のページに戻ります．
 
 ## ページオブジェクトの作り方
 
