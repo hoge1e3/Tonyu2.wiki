@@ -27,6 +27,13 @@ function a(x,y) {
 onComplete=\(evt) { alert("Complete") };
 ~~~
 
+引数のない関数の場合は()を省略できます．
+
+~~~
+new Button{top:100, text:"test", onClick:\{print("TEST");}};
+~~~
+
+
 ## 引数渡しにおける()の省略
 
 関数・メソッド呼び出し時に，引数がオブジェクトリテラルまたは関数リテラルのみで構成される場合，()を省略できます．
