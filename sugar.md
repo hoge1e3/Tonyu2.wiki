@@ -42,8 +42,8 @@ new Button{top:100, text:"test", onClick:\{print("TEST");}};
 $("a").attr{target:"_top"};
 // $("a").attr({target:"_top"}); と等価
 
-$("a").click \(e) { alert("click"); };
-// $("a").click(\(e) { alert("click"); }); と等価
+$("a").click \{ alert("click"); };
+// $("a").click(\{ alert("click"); }); と等価
 
 ~~~
 
