@@ -27,7 +27,7 @@ function a(x,y) {
 onComplete=\(evt) { alert("Complete") };
 ~~~
 
-引数のない関数の場合は()を省略できます．
+- 引数のない関数の場合は()を省略できます．
 
 ~~~
 new Button{top:100, text:"test", onClick:\{print("TEST");}};
