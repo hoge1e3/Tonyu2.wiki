@@ -18,3 +18,12 @@ new Random(seed)
   - 0から1までの実数乱数を返します。
 - `nextInt(min,max)`
   - `min`以上`max`未満の整数乱数を返します。
+
+## 例
+
+~~~
+r=new Random(5);
+for (var i=0; i<10; i++) {
+    print(r.nextInt(0,100));
+}
+~~~
