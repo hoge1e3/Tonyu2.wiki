@@ -10,7 +10,7 @@ WebSocketを利用するためには，まずAPIの設定を行ってくださ�
 
 API設定の「WebSocket」の項目を設定します．
 
--「サービス」
+- 「サービス」は次の2つから選べます
   - Scaledrone   
     - https://www.scaledrone.com/ からユーザ登録を行い，チャンネルを作成してください
     - APIキーの欄に，Channed IDを設定します
