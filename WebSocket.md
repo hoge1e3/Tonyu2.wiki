@@ -19,4 +19,23 @@ API設定の「WebSocket」の項目を設定します．
     - APIキーは自動生成されます．（APIキーを空欄の状態で，T2WebSocketを選択する）
 
 ※APIキーは，プロジェクトをzipでダウンロードしても保存されません．プロジェクト名ごとに紐づけられています．プロジェクト名を変更した場合も再設定が必要です．
+
 ※現状，プロジェクトボードにアップロードしたプログラムではWebSocketを利用できません（今後対応する予定です）．「クイックアップロード」（公開→HTML生成）でアップロードしたもののみが対応しています．
+
+
+## 使用方法
+
+~~~
+//WebSocketオブジェクト作成
+w=new WebSocket();
+// ルームに入室
+room=waitFor(w.enterRoom("myroom"));
+// ルームからメッセージを受け取る
+room.on("message") \(evt) {
+   var data=evt.data;
+   print(evt.clientId, data.content);
+};
+// ルームにメッセージを送る
+room.send{content:"Hello"};
+~~~
+
