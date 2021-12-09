@@ -39,3 +39,9 @@ room.on("message") \(evt) {
 room.send{content:"Hello"};
 ~~~
 
+## WebSocketクラス
+
+- コンストラクタ：引数なしでWebSocetオブジェクトを作成します．
+- enterRoom(`ルーム名`): 指定したルームに入ります（指定されたルームがない場合は新規作成されます）
+  - 戻り値は RoomオブジェクトのPromiseになります．Roomオブジェクト自身はwaitForで受け取ってください．
+
