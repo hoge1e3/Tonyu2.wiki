@@ -52,6 +52,10 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [Matrix](Matrix)
 - [Random](Random)
 
+# 通信
+
+- [WebSocket](WebSocket)
+
 ## [Tonyu1互換クラス](t1compats)
 
 - [PlainChar](PlainChar)
