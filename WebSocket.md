@@ -17,6 +17,7 @@ API設定の「WebSocket」の項目を設定します．
   - T2WebSocket
     - https://www.tonyu.jp/project/viewProject.cgi?mainkey=897 のサービスを利用します
     - APIキーは自動生成されます．（APIキーを空欄の状態で，T2WebSocketを選択する）
+    - 送信を行わない状態が30秒間続くと接続が切断されます
 
 ### 注意点
 
