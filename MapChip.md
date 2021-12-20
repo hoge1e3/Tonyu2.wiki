@@ -35,7 +35,7 @@
 - toWorld()
     - このチップをワールド座標に変換します
 - getBuffer()
-    - このチップが描かれているCanvasオブジェクトについてについての情報を次の形式で返します
+    - このチップが描かれているCanvasオブジェクトについての情報を次の形式で返します
         - canvas: Canvasオブジェクト
         - context: Canvasオブジェクトのコンテキスト
         - left, top ,width, height: 描画範囲
