@@ -28,6 +28,7 @@ pad = new Pad{
     buttonCnt:4, // ボタンの数（１から４,デフォルトは1）
     version:2, // 最新バージョン(v2)にする場合は2を指定。旧バージョン(v1)は1。(画像リストに$pat_inputPadがある場合、省略するとv1になる)
     jujiPadDiagonalEnable:true, // false:十字パッド斜め入力無効、true:十字パッド斜め入力有効
+    layer:$frontLayer, // $uiLayerを指定すると$uiLayer(画面全体のレイヤー)に表示します
 
     button1Text:"1", // ボタン1の文字
     button2Text:"2", // ボタン2の文字
