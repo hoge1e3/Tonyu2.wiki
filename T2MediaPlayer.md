@@ -24,6 +24,7 @@ Tonyu2では以下の音声ファイルに対応しています。
 - MP3 (.mp3)
 - AAC (.mp4 .m4a)
 - Ogg Vorbis (.ogg)
+- FLAC (.flac .fla)
 - WAV (.wav)
 - MIDIファイル (.mid .midi)
 - mzoファイル (.mzo)
