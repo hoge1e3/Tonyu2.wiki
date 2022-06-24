@@ -14,7 +14,7 @@ loadPage(Class, args, options);
 
 - `Class` には、ページオブジェクト（後述）のクラスを指定します。
 - `args` （省略可）には ページオブジェクトを生成するときに渡す引数を指定します。
-   - `options`を指定した場合，`args`は省略できません．特に渡すものがない場合は`undefined`や`{}`などを渡してください．
+   - `options`にオブジェクトを指定した場合，`args`は省略できません．特に渡すものがない場合は`undefined`や`{}`などを渡してください．
 - `options`（省略可）には，次のいずれかの属性をもつオブジェクトを指定します．
    - `push` trueを指定すると，一旦現在のページを停止・保存してからページを読み込みます．現在のページに戻るには書式（2）を参照してください．
    - `pass` Actorの配列を指定すると，それらのActorを読み込んだページに引き継ぎます．
@@ -26,6 +26,10 @@ loadPage(Class, args, options);
    - `loadPage(Class, undefined, {push: true})`と等価
 - `loadPage(Class, func)`
    - `loadPage(Class, undefined, {onLoad: func})`と等価．`func`は関数．
+- `loadPage(Class, args, true)`
+   - `loadPage(Class, args, {push: true})`と等価
+- `loadPage(Class, args, func)`
+   - `loadPage(Class, args, {onLoad: func})`と等価．`func`は関数．
 
 ## 書式(2)
 
