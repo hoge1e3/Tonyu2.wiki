@@ -15,7 +15,7 @@ for my $md (@mds) {
     my $htmlm=&mod($html);
     #print "$md($mdm) $html($htmlm)\n";
     if ($mdm>$htmlm) {
-        my $cmd="markdown \"$md\" > \"$html\" \n";
+        my $cmd="marked \"$md\" -o \"$html\" \n";
         print $cmd;
         system $cmd;
         push @htmls,$html;

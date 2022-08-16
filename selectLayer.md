@@ -1,6 +1,6 @@
 <!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[Screen](Screen)
+[Screen](ScaledCanvas)
 
 # selectLayerメソッド
 
@@ -17,5 +17,4 @@ $Screen.selectLayer(layer);
 
 # Backlink
 
-- [Screenクラス](ScaledCanvas)
 - [座標系とレイヤー](座標系とレイヤー)

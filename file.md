@@ -22,8 +22,10 @@ file(path)
 FSオブジェクトには，次のメソッドが提供されます
 
 - [text](FS.text)
+- [appendText](FS.text)
 - [obj](FS.obj)
 - [each](FS.each)
+- [listFiles](FS.listFiles)
 - [recursive](FS.recursive)
 - [rel](FS.rel)
 - [exists](FS.exists)
