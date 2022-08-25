@@ -17,3 +17,6 @@ new HTMLUI{content, left, top, width, height}
   - `name`指定されたname属性をもつ要素の値(value属性)を返します．
 - setValue(name, value)
   - `name`指定されたname属性をもつ要素に値`value`を設定します．
+- copyToClipboard(name)
+  - `name`指定されたname属性をもつ要素の値(value属性)をクリップボードにコピーします．
+  
