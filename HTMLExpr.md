@@ -21,8 +21,16 @@
 ## 例
 
 ~~~JS
-["div", 
-   ["h1", "Welcome"],
-     ["button, {onclick: function () { print ("World");  }}, "Hello"]
+["div", {style:"background:white;"},
+  ["h1", "Welcome"],
+  ["button", {onclick: function () { print ("World");  }}, "Hello"]
 ]
 ~~~
+
+~~~HTML
+<div style="background:white;">
+  <h1>Welcome</h1>
+  <button>Hello</button>
+</div>
+~~~
+※buttonにはclick時のイベントが割り当てられています
