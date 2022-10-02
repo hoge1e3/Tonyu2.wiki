@@ -29,7 +29,9 @@ panel=new Panel();
 - x,y
   - パネルの中心のx,y座標（ゲーム画面内の座標）をあらわします．
 - fillStyle
-  - 値`f`を代入することで，[setFillStyle](setFillStyle)(`f`)と同じ効果があります
+  - 塗りつぶし色`f`を代入することで，[setFillStyle](setFillStyle)(`f`)と同じ効果があります
+- strokeStyle
+  - 線画の色を指定します．
 - context
   - Canvasオブジェクトのコンテキストに直接アクセスします．（パネルはHTML5のCanvasオブジェクトで実装しています．）
 - imageSmoothingEnabled
