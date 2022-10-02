@@ -47,6 +47,7 @@ panel=new Panel();
 - [clearRect](clearRect)
 - [getPixel](getPixel)
 - [drawSprite](drawSprite)
+- [drawLine](Panel.drawLine)
 - [copy](Panel.copy)
 - [save](Panel.save)
 - [load](Panel.load)
