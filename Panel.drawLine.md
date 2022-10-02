@@ -12,4 +12,4 @@ drawLine(x,y,tx,ty)
 - `x`, `y`  始点の座標
 - `tx`, `ty`  終点の座標
 
-※色は[strokeStyle](Panel.strokeStyle)で設定します．
+※色はstrokeStyleで設定します．
