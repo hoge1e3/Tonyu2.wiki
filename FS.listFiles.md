@@ -15,6 +15,12 @@ fs.listFiles()
 *fs*があらわすディレクトリ直下のすべてのファイルまたはディレクトリを，fileオブジェクトの配列で返します．
 
 
-
+## 例
+~~~JS
+dir=file("data/");
+for (let n of dir.listFiles()) {
+    print(n.name());
+}
+~~~
 
 
