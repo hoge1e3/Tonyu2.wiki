@@ -16,7 +16,18 @@ fs.listFiles()
 
 
 ## 例
+
 ~~~JS
+// filesフォルダのファイル名一覧を表示
+dir=file("./");
+for (let n of dir.listFiles()) {
+    print(n.name());
+}
+~~~
+
+~~~JS
+// filesフォルダ内のサブフォルダ data/ のファイル名一覧を表示
+// (data/フォルダがない場合，何も表示されない）
 dir=file("data/");
 for (let n of dir.listFiles()) {
     print(n.name());
