@@ -27,7 +27,7 @@ for (let n of dir.listFiles()) {
 
 ~~~JS
 // filesフォルダ内のサブフォルダ data/ のファイル名一覧を表示
-// (data/フォルダがない場合，何も表示されない）
+// (data/フォルダがない場合，dir.listFiles()は空の配列になり，何も表示されない）
 dir=file("data/");
 for (let n of dir.listFiles()) {
     print(n.name());
