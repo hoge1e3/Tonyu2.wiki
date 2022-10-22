@@ -7,7 +7,7 @@
 他のWebページを開くためのオブジェクトです。
 
 - $WebPage.param(name, default)
-  - query string（アドレスに付与されたパラメータ）の値を取得します．
+  - Query string（アドレスに付与されたパラメータ．例：?x=10&y=20 ）の値を取得します．
   - nameにパラメータの名前を指定します
   - nameで指定されたパラメータが存在しない場合，defaultで指定された値（defaultを省略した場合はundefined）を返します．
 - $WebPage.openPage(url)
