@@ -10,10 +10,12 @@ Promiseオブジェクトの結果を受け取るには，次の2つの方法が
 ## [waitFor](waitFor)を使う
 - この方法は，[待機可能モード](waitmode)でのみ使えます．
 ~~~
-waitFor($panel.load("test.png"));
+let e=waitFor($panel.load("test.png"));
 print("test.png が読み込まれました");
 ~~~
-
+- JavaScriptのawaitに近いですが，次のような違いがあります．
+  - awaitは直後の(  )が省略できますが，waitFor(  ) は省略できません．
+  - 式の途中では使用できません．
 
 ## thenメソッドを使う（JavaScriptと同じ方法）
 - この方法は，[待機可能モード](waitmode)でも[待機不能モード](waitmode)でも使えます．
