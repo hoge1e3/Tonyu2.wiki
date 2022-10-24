@@ -16,9 +16,9 @@ r=waitFor(promise);
 
 `promise`には，[スレッド](thread)またはJavaScript/jQueryの[Promiseオブジェクト](Promise)を指定します．例えば，[Panel.load](Panel.load)，[HTMLUI.getFile](HTMLUI)，[WebSocket.enterRoom](WebSocket)などの戻り値はPromiseオブジェクトです．
 
-`promise`が結果を返す（スレッドが正常終了する，または`promise` がresolvedになる）と，waitForメソッドは終了し，スレッドの戻り値または`f`に渡された第1引数の値が戻り値として返されます．
+`promise`が結果を返す（スレッドが正常終了する，または`promise` がresolvedになる）と，waitForメソッドは終了し，スレッドの戻り値またはresolveされた値が戻り値として返されます．
 
-`promise`が失敗する（スレッドが例外を投げるか，killメソッドで停止させられる，promise がrejectedになる）と，waitForメソッドは例外を投げます．例外オブジェクト`e`の`e.original`に，`f`に渡された第1引数が格納されます
+`promise`が失敗する（スレッドが例外を投げるか，killメソッドで停止させられる，promise がrejectedになる）と，waitForメソッドは例外を投げます．例外オブジェクト`e`の`e.original`に，rejectされた値が格納されます
 
 例
 ~~~JS
