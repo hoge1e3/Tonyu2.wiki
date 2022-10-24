@@ -7,8 +7,8 @@ Tonyu2 の命令の中には，JavaScriptのPromiseオブジェクトを返す�
 
 Promiseオブジェクトの結果を受け取るには，次の2つの方法があります．
 
-* waitForを使う
-- この方法は，待機可能モードでのみ使えます．
+* [waitFor](waitFor)を使う
+- この方法は，[待機可能モード](waitMode)でのみ使えます．
 ~~~
 waitFor($panel.load("test.png"));
 print("test.png が読み込まれました");
