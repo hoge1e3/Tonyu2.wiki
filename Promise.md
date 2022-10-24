@@ -1,7 +1,7 @@
 
 # Tonyu2におけるPromiseオブジェクトの扱いについて
 
-Tonyu2 の命令の中には，JavaScriptのPromiseオブジェクトを返すものがいくつかあります．（例：[Panel.load](Panel.load)，[HTMLUI.getFile](HTMLUI)など）
+Tonyu2 の命令の中には，JavaScriptのPromiseオブジェクトを返すものがいくつかあります．（例：[Panel.load](Panel.load)，[HTMLUI.getFile](HTMLUI)，[WebSocket.enterRoom](WebSocket)など）
 
 ※Promiseオブジェクトは，非同期処理（時間のかかる処理や，通信を必要とする処理など）の結果を受け取るための仕組みです．詳しくは「JavaScript Promise」などで調べててみてください．
 
