@@ -26,7 +26,7 @@ $panel.load("test.png").then(function (e) {
 });
 ~~~
 
-Tonyuでは次のように省略して書くことができます．[詳細...](lang)
+Tonyuでは次のように省略して書くことができます．[詳細...](sugar)
 
 ~~~
 $panel.load("test.png").then \(e) {
