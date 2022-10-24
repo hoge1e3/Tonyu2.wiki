@@ -15,7 +15,7 @@ print("test.png が読み込まれました");
 ~~~
 
 
-* thenメソッドを使う（JavaScriptと同じ方法）
+## thenメソッドを使う（JavaScriptと同じ方法）
 - この方法は，[待機可能モード](waitmode)でも[待機不能モード](waitmode)でも使えます．
 
 ~~~
