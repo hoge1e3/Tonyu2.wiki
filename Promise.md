@@ -21,6 +21,14 @@ print("test.png が読み込まれました");
 - この方法は，[待機可能モード](waitmode)でも[待機不能モード](waitmode)でも使えます．
 
 ~~~
+$panel.load("test.png").then(function (e) {
+    print("test.png が読み込まれました");
+});
+~~~
+
+Tonyuでは次のように省略して書くことができます．[詳細...](lang)
+
+~~~
 $panel.load("test.png").then \(e) {
     print("test.png が読み込まれました");
 };
