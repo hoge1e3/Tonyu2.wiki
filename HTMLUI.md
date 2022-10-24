@@ -24,15 +24,4 @@ new HTMLUI{content, left, top, width, height}
   - `name`指定されたname属性をもつ要素(type="file")にファイルが設定されているかどうかを返します．
 - getFile(name)
   - `name`指定されたname属性をもつ要素(type="file")からファイルを読み出します．
-  - 戻り値は，`{name: "ファイル名",  dataURL:"内容のDataURL"}`を返すPromiseオブジェクトです．
-
-** getFileの例
-~~~
-h=new HTMLUI{
-    content: [
-    "div",["input",{type:"file",name:"file",multiple:true}]
-    ],left:10, top:10, width:300, height:300,
-};
-let c=waitFor( h.getFile("file") );
-print(c.name, c.dataURL);
-~~~
+  - 戻り値は，`{name: "ファイル名",  dataURL:"内容のDataURL"}`を返すPromiseオブジェクトです．waitForを使って受け取ってください．[例](HTMLUI.getFileの例)
