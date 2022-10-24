@@ -14,7 +14,7 @@
 r=waitFor(promise);
 ~~~
 
-`promise`には，[スレッド](thread)またはJavaScript/jQueryのPromiseオブジェクトを指定します（例：`$.get(...)`，[Panel.load](Panel.load)など． )．
+`promise`には，[スレッド](thread)またはJavaScript/jQueryのPromiseオブジェクトを指定します（例：`$.get(...)`，[Panel.load](Panel.load)，[HTMLUI.getFile](HTMLUI)など． )．
 
 `promise`が結果を返す（スレッドが正常終了する，または`promise.done(f)` の関数`f`が呼び出される）と，waitForメソッドは終了し，スレッドの戻り値または`f`に渡された第1引数の値が戻り値として返されます．
 
