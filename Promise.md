@@ -1,0 +1,27 @@
+
+* Tonyu2におけるPromiseオブジェクトの扱いについて
+
+Tonyu2 の命令の中には，JavaScriptのPromiseオブジェクトを返すものがいくつかあります．（例：
+
+※Promiseオブジェクトは，非同期処理（時間のかかる処理や，通信を必要とする処理など）の結果を受け取るための仕組みです．詳しくは「JavaScript Promise」などで調べててみてください．
+
+Promiseオブジェクトの結果を受け取るには，次の2つの方法があります．
+
+* waitForを使う
+- この方法は，待機可能モードでのみ使えます．
+~~~
+waitFor($panel.load("test.png"));
+print("test.png が読み込まれました");
+~~~
+
+
+* thenメソッドを使う（JavaScriptと同じ方法）
+- この方法は，待機可能モードでも待機不能モードでも使えます．
+
+~~~
+$panel.load("test.png").then \(e) {
+    print("test.png が読み込まれました");
+};
+~~~
+
+
