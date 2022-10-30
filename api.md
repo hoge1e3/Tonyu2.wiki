@@ -38,6 +38,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [$InputBox]($InputBox)
 - [DialogMod](DialogMod)
 - [HTMLUI](HTMLUI)
+- [ConsolePanel2](ConsolePanel2)
 
 ## サウンド
 - [T2MediaPlayer](T2MediaPlayer)
