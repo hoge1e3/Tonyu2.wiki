@@ -50,6 +50,8 @@ for (let i=0;i<25;i++) {
 let c=new ConsolePanel2{size:30, left:100, top:100, row:5, col:10};
 
 c.print("これは");
+c.color("red");
 c.print("TEST");
+c.color("white");
 c.print("です");
 ~~~
