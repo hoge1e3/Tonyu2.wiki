@@ -24,6 +24,7 @@ $consolePanel=new ConsolePanel2;
 ## 使用例
 
 ~~~
+$consolePanel=new ConsolePanel2;
 for (let i=0;i<25;i++) {
     $consolePanel.locate(rnd(40),rnd(25));
     $consolePanel.color("white", new Color(rnd(128),rnd(128),rnd(128)));
