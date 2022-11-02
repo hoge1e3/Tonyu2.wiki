@@ -20,4 +20,8 @@ new HTMLUI{content, left, top, width, height}
   - `name`指定されたname属性をもつ要素に値`value`を設定します．
 - copyToClipboard(name)
   - `name`指定されたname属性をもつ要素の値(value属性)をクリップボードにコピーします．
-  
+- hasFile(name)
+  - `name`指定されたname属性をもつ要素(type="file")にファイルが設定されているかどうかを返します．
+- getFile(name)
+  - `name`指定されたname属性をもつ要素(type="file")からファイルを読み出します．
+  - 戻り値は，`{name: "ファイル名",  dataURL:"内容のDataURL"}`を返す[Promiseオブジェクト](Promise)です．[例...](HTMLUI.getFileの例)

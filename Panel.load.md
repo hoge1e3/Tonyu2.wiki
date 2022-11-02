@@ -13,7 +13,7 @@ panel.load(fn)
 
 ## 戻り値
 
-読み込み完了時に解決されるJavaScriptのPromiseオブジェクト．（次の「注意」参照）
+読み込み完了時に解決されるJavaScriptの[Promise](Promise)オブジェクト．（次の「注意」参照）
 
 ## 注意
 

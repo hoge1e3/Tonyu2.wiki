@@ -44,9 +44,9 @@ room.send{content:"Hello"};
 
 ## WebSocketクラス
 
-- コンストラクタ：引数なしでWebSocetオブジェクトを作成します．
+- コンストラクタ：引数なしでWebSocketオブジェクトを作成します．
 - enterRoom(`ルーム名`): 指定したルームに入ります（指定されたルームがない場合は新規作成されます）
-  - 戻り値は RoomオブジェクトのPromiseになります．Roomオブジェクト自身はwaitForで受け取ってください．
+  - 戻り値は Roomオブジェクトの[Promiseオブジェクト](Promise)になります．Roomオブジェクト自身はwaitForで受け取ってください．
   - 異なるルーム名でenterRoomを複数回呼び出すことも可能です．複数のルームに同時に入ることができます．
 
 ## Roomオブジェクト

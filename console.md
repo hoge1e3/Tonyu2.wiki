@@ -4,9 +4,6 @@
 
 # コンソール
 
-Tonyu2のコンソールは，JavaScriptのコンソールと同じです．次のキーで表示できます．
+Tonyu2のコンソールは，JavaScriptのコンソールと同じです．主要ブラウザではF12またはCtrl+Shift+Jで表示できます．
 
-- Chrome/Firefox: Ctrl+Shift+J
-- IE/ダウンロード版: F12
-
-[print](print)メソッドを使うとコンソールに出力できます．
+[print](print)メソッドを使うとコンソールと画面に同時に出力できます．

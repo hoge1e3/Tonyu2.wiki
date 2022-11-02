@@ -4,7 +4,7 @@
 
 # printメソッド
 
-[コンソール](console)に値を表示します．(JavaScriptのconsole.logと同じ)
+[コンソール](console)と画面に値を表示します．
 
 ## 書式
 
@@ -26,6 +26,8 @@ $printColor="#0f0";
 $printSize=30;
 print("文字色：緑、文字サイズ：30");
 ~~~
+
+- 表示位置を設定したり，色を指定したり，すでにコンソールに表示した文字を取得したい場合は，[ConsolePanel2](ConsolePanel2)を使います．
 
 # Backlink
 

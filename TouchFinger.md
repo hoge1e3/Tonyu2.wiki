@@ -22,7 +22,7 @@
 
 - `update`
   - `touched`, `vx`,`vy`を再計算します。通常はフレーム毎に呼ばれるので呼び出す必要はありません。
-  - [$InputDevice.on]($InputDevice.on) を用いた`touchemove`イベントの処理において`vx`,`vy`の値を参照する場合、参照する前に明示的に呼び出さないと値が正確ではなくなります。
+  - [$InputDevice.on]($InputDevice.on) を用いた`touchmove`イベントの処理において`vx`,`vy`の値を参照する場合、参照する前に明示的に呼び出さないと値が正確ではなくなります。
 
 # Backlink
 
