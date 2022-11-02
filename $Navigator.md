@@ -15,3 +15,9 @@
 - `isWindows()`   Windows
 - `isAndroid()`   Android
 - `isIOS()`   iOS
+
+次のメソッドは，アプリケーションがダウンロード版（nw.js）で動いているかどうかを返します．
+
+- `isNW()`
+
+
