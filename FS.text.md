@@ -29,7 +29,7 @@ fs.text(t)
 
 ~~~
 fs=file("test.txt");
-fs.text("test");//test.txtに保存
+fs.text("Hello!!");//test.txtに保存
 content=fs.text();//test.txtから読み出し
 print(content);
 ~~~
