@@ -6,7 +6,7 @@
 Main
 ~~~JS
 //ランキングファイルのオブジェクトを作成
-rankFile=file("rank.txt");
+rankFile=file("rank.json");
 //rank.txtが存在していれば
 if (rankFile.exists()) {
     $ranking=rankFile.obj();//$rankingに読み込む
