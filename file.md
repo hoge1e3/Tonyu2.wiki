@@ -28,7 +28,7 @@ file(path)
   - ブラウザ版では，フォルダは直接作成できないので、上記のように`static/`フォルダを作成してください．
   - すでに`files/`フォルダに作ってしまったファイルを移動させたい場合は，次のような命令を一度だけ実行する必要があります
 ~~~
-file("data.csv").moveTo(file("../static/"));
+file("data.txt").moveTo(file("../static/"));
 ~~~
 
 
