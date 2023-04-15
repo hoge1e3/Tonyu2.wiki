@@ -79,3 +79,4 @@ new Color(imageData, x, y);
 - [setFillStyleメソッド](setFillStyle)
 - [BaseActor](BaseActor)
 - [Buttonクラス](Button)
+- [colorメソッド](color_method)
