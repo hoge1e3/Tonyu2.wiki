@@ -1,3 +1,4 @@
+[BaseActor](BaseActor)
 # colorメソッド
 
 色を表す文字列を生成します．
