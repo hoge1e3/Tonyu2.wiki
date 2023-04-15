@@ -141,7 +141,7 @@ new MyActor(100,200,$pat_neko);
   - [show](show)
   - [draw](draw)
   - [print](print)
-  - [color](color)
+  - [color](color_method)
   - [drawLine](drawLine)
   - [drawText](drawText)
 - 音声
