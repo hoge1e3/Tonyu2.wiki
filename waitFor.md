@@ -20,7 +20,7 @@ r=waitFor(promise);
 
 `promise`が失敗する（スレッドが例外を投げるか，killメソッドで停止させられる，promise がrejectedになる）と，waitForメソッドは例外を投げます．例外オブジェクト`e`の`e.original`に，rejectされた値が格納されます
 
-例
+## Promiseに対してwaitForを使った例
 ~~~JS
 native $;
 try {
@@ -33,7 +33,7 @@ try {
 }
 ~~~
 
-Main
+## スレッドに対してwaitForを使った例
 ~~~JS
 try {
     // okを実行し，その結果がrに入る
