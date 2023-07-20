@@ -12,3 +12,5 @@
   - `$imageList[p].image` : このキャラクタを定義している要素（ImageまたはCanvas）
   - `$imageList[p].x` : このキャラクタの要素内の左上の位置（横）
   - `$imageList[p].y` : このキャラクタの要素内の左上の位置（縦）
+
+キャラクタパターンを動的に追加には，[Panel.addPattern](Panel.addPattern)を使ってください．
