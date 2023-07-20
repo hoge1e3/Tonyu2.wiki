@@ -37,7 +37,7 @@ for (e of all(Enemy)) {
 - [die](TQuery.die)
 - [alive](TQuery.alive)
 - [attr](TQuery.attr)
-- [find](TQuery.find)
+- [filter](TQuery.filter)
 - [find1](TQuery.find1)
 - [withins](TQuery.withins)
 - [within](TQuery.within)
