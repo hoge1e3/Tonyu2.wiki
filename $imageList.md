@@ -14,3 +14,5 @@
   - `$imageList[p].y` : このキャラクタの要素内の左上の位置（縦）
 
 キャラクタパターンを動的に追加には，[Panel.addPattern](Panel.addPattern)を使ってください．
+
+.
