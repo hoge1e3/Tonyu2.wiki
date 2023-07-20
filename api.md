@@ -88,6 +88,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 - [$GamePad](GamePad)
 - [printに関する変数](print)
 - [無限ループストップに関する設定](limitations)
+- JavaScriptの標準オブジェクトへのショートカット： `$Math` , `$JSON`
 
 標準クラスの具体的な使い方は、[用途別リファレンス](用途別リファレンス)を参照してください。
 
