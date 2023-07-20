@@ -3,7 +3,7 @@
 
 Tonyu2 の命令の中には，JavaScriptのPromiseオブジェクトを返すものがいくつかあります．（例：[Panel.load](Panel.load)，[HTMLUI.getFile](HTMLUI)，[WebSocket.enterRoom](WebSocket)など）
 
-※Promiseオブジェクトは，非同期処理（時間のかかる処理や，通信を必要とする処理など）の結果を受け取るための仕組みです．詳しくは「JavaScript Promise」などで調べててみてください．
+※Promiseオブジェクトは，非同期処理（時間のかかる処理や，通信を必要とする処理など）の結果を受け取るための仕組みです．詳しくは「Javascript Promise」などで調べてみてください．
 
 Promiseオブジェクトの結果を受け取るには，次の2つの方法があります．
 
@@ -17,7 +17,7 @@ print("test.png が読み込まれました");
   - awaitは直後の(  )が省略できますが，waitFor(  ) は省略できません．
   - 式の途中では使用できません．
 
-## thenメソッドを使う（JavaScriptと同じ方法）
+## thenメソッドを使う
 - この方法は，[待機可能モード](waitmode)でも[待機不能モード](waitmode)でも使えます．
 
 ~~~
