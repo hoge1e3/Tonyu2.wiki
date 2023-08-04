@@ -128,6 +128,7 @@ new MyActor(100,200,$pat_neko);
   - [runPromise](runPromise)
   - [waitFor](waitFor)
   - [timeStop](timeStop)
+  - [enableDrag](enableDrag)
 - 衝突判定
   - [crashTo](crashTo)
   - [crashTo1](crashTo1)
