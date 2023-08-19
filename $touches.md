@@ -14,7 +14,7 @@
 - `$touches.findWithin(obj,dist)`メソッドは，オブジェクト`obj`から距離`dist`以内にタッチしている指があれば，それをオブジェクトで返します．
   - 返されたオブジェクトは，指が離れたときに`ended`がtrueにセットされます．例：[特定の位置をクリックした時に動作をする](特定の位置をクリックした時に動作をする)，[オブジェクトをドラッグする](オブジェクトをドラッグする)
 
-※[座標系](座標系とレイヤー)は[$InputDevice.defaultLayer]($InputDevice.defaultLayer)で指定します。デフォルトでは[$Screen](ScaledCanvas)の左上を(0,0)としています
+※[座標系](座標系とレイヤー)は[$InputDevice.defaultLayer]($InputDevice.defaultLayer)で指定します。デフォルトでは[$Screen](Screen)の左上を(0,0)としています
 
 
 ## マウス操作によるタッチエミュレーション

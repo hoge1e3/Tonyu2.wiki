@@ -1,6 +1,6 @@
 <!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[Screen](ScaledCanvas)
+[Screen](Screen)
 
 # selectLayerメソッド
 

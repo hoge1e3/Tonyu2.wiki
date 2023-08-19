@@ -21,7 +21,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 
 - [Map](Map)
 - [Map2](Map2)
-- [Screen](ScaledCanvas)
+- [Screen](Screen)
 - [Camera3D](Camera3D)
 - [Sprites](Sprites)
 - [Panel](Panel)
@@ -72,7 +72,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 # グローバル変数
 
 - [$Boot](Boot)
-- [$Screen](ScaledCanvas)
+- [$Screen](Screen)
 - [$camera3D](Camera3D)
 - [$mouseX,$mouseY]($mouseX,$mouseY)
 - [$touches]($touches)

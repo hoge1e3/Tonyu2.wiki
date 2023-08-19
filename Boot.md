@@ -37,4 +37,4 @@
 # Backlink
 
 - [プロジェクト オプション](options)
-- [Screenクラス](ScaledCanvas)
+- [Screenクラス](Screen)
