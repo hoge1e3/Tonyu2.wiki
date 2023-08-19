@@ -1,7 +1,7 @@
 
 # Screen.setDefaultLayerメソッド
 
-new で[Actor](Actor)をlayerを指定せずに作成したときに配置される[レイヤー](座標系とレイヤー)を設定します．
+new で[Actor](Actor)をlayerを指定せずに作成したときに配置される[レイヤー](座標系とレイヤー)を設定します．(ただし，defaultLayerプロパティを再定義していないクラスに限ります)
 
 ## 書式
 
