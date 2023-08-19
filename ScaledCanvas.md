@@ -22,6 +22,7 @@
 - [setPivot](setPivot)
 - [selectLayer](selectLayer)
 - [convert](convert)
+- [setDefaultLayer](setDefaultLayer)
 
 .
 
