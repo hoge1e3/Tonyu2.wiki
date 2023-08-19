@@ -1,6 +1,6 @@
 <!-- Konbaatiddo from Tonyu2 non-md document -->
 
-[ScaledCanvas](ScaledCanvas)
+[Screen](Screen)
 
 # $Screen.resizeメソッド
 
