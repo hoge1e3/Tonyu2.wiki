@@ -6,7 +6,7 @@
 
 - 作成するオブジェクトのパラメータに`layer=$frontLayer`を設定することで、表示されるオブジェクトだけスクロールの影響を受けないようになります．
 - 他のオブジェクトより後ろに表示する場合は`layer=$backLayer`を指定してください．
-- ButtonとLabelはデフォルトで`$frontLayer`に置かれるので，指定の必要はありません．逆にButtonとLabelをスクロールさせたい場合は，`layer=$mainLayer`
+- ButtonとLabelはデフォルトで`$frontLayer`に置かれるので，指定の必要はありません．逆にButtonとLabelをスクロールさせたい場合は，`layer=$mainLayer`を指定してください．
 
 Main
 ~~~JS
