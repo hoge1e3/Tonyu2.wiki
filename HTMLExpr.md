@@ -20,17 +20,18 @@
 
 ## 例
 
+このように書いたHTML式は，
 ~~~JS
 ["div", {style:"background:white;"},
   ["h1", "Welcome"],
   ["button", {onclick: function () { print ("World");  }}, "Hello"]
 ]
 ~~~
-
+このようなHTMLに解釈されます．
+※buttonにはclick時のイベントが割り当てられています
 ~~~HTML
 <div style="background:white;">
   <h1>Welcome</h1>
   <button>Hello</button>
 </div>
 ~~~
-※buttonにはclick時のイベントが割り当てられています
