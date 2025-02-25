@@ -42,7 +42,7 @@ Tonyu2で標準で使えるクラス群（Kernelクラス）です．
 
 ## サウンド
 - [T2MediaPlayer](T2MediaPlayer)
-
+- [Beep](Beep)
 ## イベント
 - [EventHandler](EventHandler)
 - [EventMod](EventMod)
