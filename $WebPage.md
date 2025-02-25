@@ -16,10 +16,10 @@
   - 指定したアドレスを別ウィンドウで開きます。
   - クリック動作に反応して呼び出してください。（ポップアップブロックを避けるためです）
 - $WebPage.openShareTweet(text, url, hashtags, via, related, tl)
-  - Twitterへの投稿フォームを開きます。
+  - Twitter(X)への投稿フォームを開きます。
   - (2017/11/09 引数を(url, text)から変更。なお後方互換性あり)
   - クリック動作に反応して呼び出してください。（ポップアップブロックを避けるためです）
-  - `text` ：ツイートする内容
+  - `text` ：ツイート（ポスト）する内容
   - `url (省略可)` ：ツイートに埋め込むURLを指定します。`url`を省略した場合は現在のページが埋め込まれます。
   - `hashtags (省略可)` ：ツイートにハッシュタグ(#～)を含めます。複数タグを含める場合はカンマ(,)で区切ります。
   - `via (省略可)` ：ツイートに「@～さんより」を含めます。Twitterアカウント名を指定します。
@@ -27,6 +27,17 @@
   - `tl(省略可)` ：`true`にするとツイート後、Twitterのトップページ(タイムライン)に遷移します。省略すると、ツイート後自動的にウィンドウが閉じられるか、または`related`で指定した場合はツイートを投稿した旨のページが表示されます。
 - $WebPage.openTweet(text, url, hashtags, via, related, tl)
   - $WebPage.openShareTweetとほぼ同じですが、urlを省略するとツイートにURLを埋め込みません。
+- $WebPage.openSharePost(text, url, hashtags, .left, top, width, height, fontsize)
+  - ポストする内容を含んだテキストボックスを表示します。テキストのコピーボタン、閉じるボタンを含みます。
+  - すべての（文字が投稿可能な）SNSに投稿可能です。
+  - text , url, hashtagは上記メソッドと同じです。
+  - それ以降の引数は省略可能です。
+    - left, top, width, height　テキストボックスのサイズなど
+    - fontsize　テキストボックスの文字の大きさ
+  - 引数はオブジェクトリテラルを用いて指定することもできます。
+    - `$WebPage.openSharePost("test") {fontsize: 20, height:300};`
+  - 戻り値は[HTMLUI](HTMLUI)オブジェクトです。
+
 
 Twitter投稿の例1：
 
