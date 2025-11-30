@@ -128,6 +128,17 @@ decodeSoundメソッドで再生する前にあらかじめデコードするこ
 - getPlayingBGMName()
   - 再生中のBGMの名前を取得します（"$se_bgm1"のように文字列が返ります）
   - BGMを停止している場合、nullが返ります
+- getBGMPicoAudio()
+  - Midiファイルの再生に使っているpicoAudioオブジェクトを取得します
+  - 例↓
+```
+// Midiファイルの音が変わります
+$sound.getBGMPicoAudio().settings.soundQuality=0; // ピコピコ音源
+$sound.getBGMPicoAudio().settings.soundQuality=1; // FM音源
+// ウィンドウ→プロジェクト オプション→グローバル変数→
+// 変数名：$picoAudioSoundQuality　値：1
+// を入れると初期の音源を設定できます。（新しいプロジェクトでは自動で $picoAudioSoundQuality 1 が設定されます。古いプロジェクトでは未定義で0と同じ音源）
+```
 
 ## BGMプレイヤー番号指定版メソッド
 
@@ -154,6 +165,7 @@ decodeSoundメソッドで再生する前にあらかじめデコードするこ
 - getBGMCurrentTimeID(id)
 - getBGMLengthID(id)
 - getPlayingBGMNameID(id)
+- getBGMPicoAudioID(id)
 
 ## BGMプレイヤー全体のメソッド
 
